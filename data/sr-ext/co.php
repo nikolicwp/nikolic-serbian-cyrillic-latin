@@ -1,0 +1,30 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return array(
+'cocić'=>'437,1291',
+'cogoljević'=>'437,1291',
+'cohacopulos'=>'3,1221',
+'cohadzopulos'=>'3,1221',
+'cojić'=>'437,1291',
+'cokić'=>'437,1291',
+'cokla'=>'1',
+'coklin'=>'7,1235',
+'coknuti'=>'1341',
+'cokot'=>'18',
+'cokotanje'=>'6',
+'cokotati'=>'1359',
+'coković'=>'437,1291',
+'cokoviće'=>'53,564,812,1079',
+'coktanje'=>'6',
+'coktati'=>'1359',
+'cokula'=>'1',
+'cokulaš'=>'62,1237',
+'cokulaški'=>'745',
+'cokuletina'=>'4',
+'col'=>'164',
+'colić'=>'437,1291',
+'colović'=>'437,1291',
+'cone'=>'115,1241',
+'conić'=>'437,1291',
+'conjić'=>'437,1291'
+);

@@ -1,0 +1,32 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return array(
+'gdanjsk'=>'141,649,895,1145',
+'gde'=>'',
+'gdegde'=>'',
+'gdegod'=>'',
+'gdekad'=>'',
+'gdekada'=>'',
+'gdeko'=>'1887',
+'gdekoji'=>'750',
+'gdekud'=>'',
+'gdečeg'=>'1888',
+'gdečega'=>'',
+'gdečiji'=>'750',
+'gdešta'=>'1889',
+'gdešto'=>'',
+'gdin'=>'',
+'gdje'=>'',
+'gdjegdje'=>'',
+'gdjegod'=>'',
+'gdjekad'=>'',
+'gdjekada'=>'',
+'gdjeko'=>'1887',
+'gdjekoji'=>'750',
+'gdjekud'=>'',
+'gdječeg'=>'1888',
+'gdječega'=>'',
+'gdječiji'=>'750',
+'gdješta'=>'1889',
+'gdješto'=>''
+);

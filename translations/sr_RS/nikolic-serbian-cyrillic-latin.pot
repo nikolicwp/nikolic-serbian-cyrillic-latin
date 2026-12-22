@@ -1,0 +1,3381 @@
+# Copyright (C) 2026 NikolicWP
+# This file is distributed under the GPL-3.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Nikolic Serbian Cyrillic and Latin 2.0.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nikolic-serbian-cyrillic-latin/\n"
+"POT-Creation-Date: 2026-12-15T06:47:19+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: nikolic-serbian-cyrillic-latin\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: nikolic-serbian-cyrillic-latin.php
+msgid "Nikolic Serbian Cyrillic and Latin"
+msgstr ""
+
+#. Description of the plugin
+#: nikolic-serbian-cyrillic-latin.php
+msgid ""
+"Serbian Cyrillic and Latin on the whole site: accurate transliteration "
+"(Serbian dictionary, exceptions), SEO-friendly URLs, script switcher, "
+"WooCommerce support and WordPress translations in Latin."
+msgstr ""
+
+#. Author of the plugin
+#: nikolic-serbian-cyrillic-latin.php
+msgid "NikolicWP"
+msgstr ""
+
+#. Author URI of the plugin
+#: nikolic-serbian-cyrillic-latin.php
+msgid "https://profiles.wordpress.org/nikolicwp/"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:32
+#: includes/class-nwp-pismo-admin-dictionary.php:308
+msgid "My dictionary"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:33
+#: includes/class-nwp-pismo-admin-dictionary.php:346
+msgid "Check words on your site"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:34
+#: includes/class-nwp-pismo-admin-dictionary.php:407
+msgid "Import / export (CSV)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:57
+msgid "Number of items per page:"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:104
+#: includes/class-nwp-pismo-admin-dictionary.php:153
+#: includes/class-nwp-pismo-admin-dictionary.php:168
+#: includes/class-nwp-pismo-admin.php:539
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:194
+#: includes/class-nwp-pismo-admin.php:144
+msgid "Dictionary"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:220
+msgid "The word is added. The site is updated."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:221
+msgid "The word is changed. The site is updated."
+msgstr ""
+
+#. translators: %d: number of words
+#: includes/class-nwp-pismo-admin-dictionary.php:223
+#, php-format
+msgid "%d word deleted."
+msgid_plural "%d words deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of words
+#: includes/class-nwp-pismo-admin-dictionary.php:225
+#, php-format
+msgid "Decision saved for %d word. The site is updated."
+msgid_plural "Decision saved for %d words. The site is updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: imported words, 2: skipped words
+#: includes/class-nwp-pismo-admin-dictionary.php:227
+#, php-format
+msgid "Imported: %1$d, skipped: %2$d"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:230
+#: includes/class-nwp-pismo-dictionary.php:175
+msgid "Choose what to do with the word."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:231
+#: includes/class-nwp-pismo-dictionary.php:178
+msgid "Enter one word (a name of several words only as a protected name)."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:232
+#: includes/class-nwp-pismo-dictionary.php:185
+#: includes/class-nwp-pismo-scan.php:442
+msgid "Enter the Cyrillic form."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:233
+#: includes/class-nwp-pismo-dictionary.php:381
+msgid "No valid rows found. Expected columns: word, type, cyrillic."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:234 assets/js/tools.js:167
+msgid "Choose a file first."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:269
+msgid "Edit word"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:269
+msgid "Add a word"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:270
+msgid ""
+"Your decisions about words, used on the whole site: exceptions (how a Latin "
+"word is written in Cyrillic), words that stay in Latin, names that are never"
+" transliterated and words you checked."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:279
+#: includes/class-nwp-pismo-list-scan.php:139
+#: includes/class-nwp-pismo-list-words.php:120
+msgid "Word"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:280
+msgid "e.g. Nikolic"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:283
+msgid "What to do"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:285
+msgid "Exception: write it in Cyrillic like this"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:286
+#: includes/class-nwp-pismo-list-words.php:52
+msgid "Stays in Latin"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:287
+msgid "Protected name (exact, may have several words)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:288
+msgid "Checked: correct as it is"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:292
+#: includes/class-nwp-pismo-admin-settings.php:275
+#: includes/class-nwp-pismo-admin-settings.php:323
+#: includes/class-nwp-pismo-admin-tools.php:79
+msgid "Cyrillic"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:293
+msgid "e.g. Николић"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:294
+msgid "Only for an exception: how the word is written in Cyrillic."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:297
+msgid "Update"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:297
+msgid "Add"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:299 assets/js/editor.js:369
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:312
+msgid "Search the dictionary"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:349
+msgid ""
+"Scans all published content, menus, categories and the home page (theme "
+"texts) and lists Latin words that are not in the Serbian dictionary: words "
+"that will be transliterated although unknown (names, typos, words without "
+"diacritics) and words that stay in Latin (English and foreign words)."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:351
+msgid "Decide once per word. The site is updated immediately."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:355
+msgid "Scan again"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:355
+msgid "Scan the site"
+msgstr ""
+
+#. translators: 1: date and time, 2: number of words
+#: includes/class-nwp-pismo-admin-dictionary.php:360
+#, php-format
+msgid "Last scan: %1$s · words to review: %2$d"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:372
+msgid "Search words"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:375
+msgid ""
+"Words found in the Serbian dictionary are not listed. They are always "
+"transliterated correctly. \"It is correct\" marks a word you checked (a "
+"name, a new word): it moves to My decisions and is not offered again. The "
+"result is saved, so the list is here the next time you open this page."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:395
+msgid "Home page, menu or categories"
+msgstr ""
+
+#. translators: %d: number of places
+#: includes/class-nwp-pismo-admin-dictionary.php:399
+#, php-format
+msgid "Placeholder text (Lorem ipsum) found in %d places."
+msgstr ""
+
+#. translators: %d: number of places
+#: includes/class-nwp-pismo-admin-dictionary.php:399
+msgid ""
+"It stays in Latin and is not listed below. Replace it with your own text "
+"before the site goes live:"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:408
+msgid ""
+"A CSV file opens in Excel or Google Sheets. Columns: word, type, cyrillic. "
+"Types: izuzetak (exception), latinica (stays in Latin), zasticen (protected "
+"name), provereno (checked). Lines like \"Nikolic = Николић\" are also "
+"accepted."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:412
+msgid "Download CSV"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:414
+#: includes/class-nwp-pismo-admin-dictionary.php:423
+#: includes/class-nwp-pismo-admin-tools.php:110
+msgid "Import"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:419
+msgid "CSV file to import"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-dictionary.php:422
+msgid "Replace the whole dictionary (otherwise the file is added)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:40
+msgid "1. Quick start"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:42
+msgid ""
+"Cyrillic and Latin → Settings: choose the basics and click \"Save Changes\"."
+" Until the first save nothing on the site changes."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:43
+msgid ""
+"The floating switcher is on from the start, at the bottom left: move it or "
+"turn it off in Settings. Other ways to show a switcher: Appearance → Menus "
+"(the \"Script switcher\" box, also in the Customizer), the \"Script "
+"switcher\" block or the widget."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:44
+msgid ""
+"Cyrillic and Latin → Dictionary → Check words on your site: click \"Scan the"
+" site\" and decide about unknown words (only needed for content written in "
+"Latin)."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:45
+msgid ""
+"Cyrillic and Latin → Tools: click \"Check fonts\" to make sure your theme "
+"fonts support both scripts."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:49
+msgid "Works with any theme."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:51
+msgid ""
+"Fully tested on both scripts with Blocksy, Astra, Hello Elementor (with "
+"Elementor) and Twenty Twenty-Five (block theme: add the \"Script switcher\" "
+"block to the Navigation block): menus, footer, blog, search, WooCommerce "
+"shop, cart, checkout and My account, Customizer and Site Editor."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:56
+msgid ""
+"Custom post types and fields (Meta Box Custom Post Type, Advanced Custom "
+"Fields): everything follows the visitor's script on the site and in the REST"
+" API. A Cyrillic post type or taxonomy slug gets a Latin address (the old "
+"one redirects, see Tools → Page addresses → Address bases)."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:58
+msgid ""
+"\"Transliterate stored content\" can convert ACF text fields too, and "
+"\"Check words\" reads them. Field groups and post type settings are never "
+"changed."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:62
+msgid "2. How it works"
+msgstr ""
+
+#. translators: %s: URL prefix such as /lat
+#: includes/class-nwp-pismo-admin-help.php:67
+#, php-format
+msgid ""
+"Your content stays as you wrote it. The other script is created "
+"automatically when a page is shown, at its own address (%s…), which Google "
+"indexes as a separate language version (hreflang)."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:70
+msgid ""
+"Cyrillic → Latin is always 100% correct. Latin → Cyrillic uses rules, the "
+"Serbian dictionary (3,200,000+ word forms) and your exceptions; English and "
+"foreign words stay in Latin."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:73
+msgid ""
+"Sport and fitness: the dictionary knows exercises with and without weights "
+"(čučanj, potisak, mrtvo dizanje, sklekovi, zgibovi, nathvat), equipment, "
+"muscles, supplements and sports, also the words trainers write as they sound"
+" (dedlift, benč, strečing, superserija)."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:75
+msgid ""
+"English names of exercises stay in Latin as a whole (hip thrust, biceps "
+"curl, Romanian deadlift, farmer walk), and so do AMRAP, EMOM, WOD, HIIT and "
+"a personal record (novi PR na čučnju)."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:78
+msgid ""
+"A Serbian case ending after a hyphen is written in the script of the text, "
+"as the Serbian orthography asks: iPhone-а, SMS-ом and hip thrust-у on the "
+"Cyrillic version, iPhone-a on the Latin one."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:79
+msgid ""
+"Texts of WordPress, WooCommerce, the theme and plugins (Serbian translation)"
+" appear in Latin on the Latin version and in Cyrillic on the Cyrillic "
+"version. The \"Srpski prevod na latinici\" plugin is not needed."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:80
+msgid ""
+"Search finds content in both scripts, and a returning visitor sees the "
+"script they chose last time."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:81
+msgid ""
+"Page builders (Elementor, Divi, Beaver Builder, Bricks, Oxygen, Breakdance, "
+"WPBakery, Flatsome …) and the Customizer: their editors are never "
+"transliterated, so the text you edit is saved exactly as you wrote it."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:82
+msgid ""
+"Tools → Site Health shows whether the plugin has everything it needs and "
+"warns if another transliteration plugin is active."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:85
+msgid "Page addresses (URL) and email addresses"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:86
+msgid ""
+"In this plugin \"addresses\" always means web addresses of pages (URL): the "
+"part after the domain, e.g. sajt.rs/usluge/."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:88
+msgid ""
+"Where to change them: Tools → Page addresses (URL). There you also see how "
+"many addresses are still in Cyrillic and how many old addresses redirect, "
+"and you can restore the previous addresses."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:89
+msgid "3. Switcher"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:91
+msgid "Floating button:"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:91
+msgid ""
+"Settings → Floating switcher (position, look, hide on phones or computers; "
+"\"Off\" removes it). On from the start, at the bottom left. Its colors come "
+"from the theme."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:92
+msgid "Floating button and bars at the bottom:"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:94
+msgid ""
+"a cookie notice or a shortcuts bar (e.g. in Blocksy) no longer covers the "
+"switcher, nor the switcher them: with \"Move above bars and windows at the "
+"bottom of the screen\" it stands just above them and goes back down when "
+"they close."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:96
+msgid ""
+"At the end of the page it also moves clear of the texts and links of the "
+"footer."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:98
+msgid ""
+"The distance from the bottom can be set separately for computers and phones,"
+" and \"Middle of the left / right edge\" keeps it away from the bottom "
+"altogether."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:101
+msgid "Menu:"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:101
+msgid ""
+"Appearance → Menus → Custom link with URL #pismo (toggles), #pismo-lat or "
+"#pismo-cir."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:102
+msgid "Block:"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:102
+msgid "add the \"Script switcher\" block anywhere (header, footer, sidebar)."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:103
+msgid "Elementor and Bricks:"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:103
+msgid ""
+"the \"Script switcher (Cyrillic and Latin)\" widget (Elementor, category "
+"NikolicWP) or element (Bricks), with style, separator and alignment; labels "
+"and colours come from Settings → Switcher."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:104
+msgid "Shortcode:"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:105
+msgid "Link:"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:105
+msgid "add ?nwp_pismo=lat or ?nwp_pismo=cir to any address."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:108
+msgid "Converter for visitors"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:109
+msgid ""
+"Add the block \"Cyrillic ↔ Latin converter\" or the shortcode "
+"[nwp_pismo_konvertor] to any page: visitors paste text and get it in the "
+"other script, with the same dictionary as the site. Optional: smer=\"cir\" "
+"or smer=\"lat\" for a fixed direction."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:112
+msgid ""
+"The converter takes the look of your theme: its buttons, fields and text "
+"size."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:114
+msgid ""
+"Shortcode options: boja=\"#c0392b\" sets your own accent color, primer=\"0\""
+" hides \"Try an example\". The block has the same options, plus colors, font"
+" size, spacing and border in its Styles tab."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:117
+msgid ""
+"\"Try an example\" fills in sample texts (brands and apps, a shop text, a "
+"text without diacritics) and under the result the visitor sees which words "
+"stayed in Latin and why. This makes a ready-made \"try before you buy\" "
+"page: put the shortcode on a public page of your site."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:118
+msgid "4. Controlling transliteration"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:120
+msgid ""
+"My dictionary: add a word and choose what to do with it, e.g. Nikolic → "
+"exception → Николић. The list shows how every word is written on the site "
+"now."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:121
+msgid "Settings → Words that stay in Latin: brands and foreign words."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:124
+msgid ""
+"Foreign names are built in: about 500 brands, apps, companies and products "
+"stay in Latin with their case forms (or are written by pronunciation: "
+"Settings → Script → Foreign names)."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:126
+msgid ""
+"About 460 names of people, cities, clubs, car models and dishes plus 480 "
+"multi-word names are written as Serbian texts write them (Barcelona → "
+"Барселона, Octavia → Октавија, Real Madrid → Реал Мадрид, Air Serbia stays)."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:129
+msgid "never transliterated."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:130
+msgid "different text for each script."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:131
+msgid "content shown only in one script."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:132
+msgid ""
+"Scripts, styles, code examples, text typed into fields, templates of scripts"
+" (template) and text drawn inside SVG images are never transliterated. For a"
+" logo or drawing with text, upload a version for each script in the Media "
+"Library."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:133
+msgid ""
+"Block editor: Advanced → Additional CSS class \"nwp-pismo-skip\" keeps a "
+"block unchanged."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:136
+msgid ""
+"The \"Cyrillic and Latin\" box on a post, page or product: \"Do not "
+"transliterate this page\" shows it as written on both versions."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:138
+msgid ""
+"Your own title, excerpt and meta description for the Cyrillic and the Latin "
+"version replace the automatic text on that page (page title, heading, Open "
+"Graph, Yoast SEO / Rank Math / SEOPress / AIOSEO description), for SEO-"
+"critical pages."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:141
+msgid ""
+"Settings → Comments and reviews: transliterate them, convert only Cyrillic →"
+" Latin, or show them exactly as the visitor wrote them."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:142
+msgid ""
+"Block editor toolbar: the \"Ћ/L\" button converts the selected blocks; the ⋮"
+" menu has \"Transliterate whole post\"."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:143
+msgid ""
+"While you write, the \"Check words\" panel in the block editor (icon ЋL in "
+"the top bar, also shown before publishing) lists the words of that post the "
+"plugin is not sure about, and you decide with one click."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:146
+msgid ""
+"Images with text (banners, product images with a label) and files (a price "
+"list or a catalogue in PDF) can have a version for each script: \"Image and "
+"file versions per script in the Media Library\" is on from the start "
+"(Settings → Content, store and emails)."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:148
+msgid ""
+"Then open the item in the Media Library, choose its script (\"Cyrillic "
+"version\" or \"Latin version\") and pick the version for the other script. "
+"The pairing is saved on both, the partner gets the other script, and the "
+"right one is shown everywhere on each version of the site, links to files "
+"included."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:150
+msgid ""
+"A pair without a chosen script does nothing: the fields show it in red and "
+"the dashboard lists it. Items without a mark are shown as they are."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:155
+msgid "5. WooCommerce"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:157
+msgid ""
+"Shop, cart, checkout (classic and block) and AJAX updates follow the "
+"visitor's script."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:158
+msgid ""
+"The script is saved with each order, so customer emails (also those sent "
+"later from the dashboard) are in the customer's script."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:159
+msgid "Product search finds products in both scripts."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:160
+msgid ""
+"After paying on the bank's page (NestPay / Banca Intesa, PayPal …) the "
+"customer returns to the page in their own script, and messages such as "
+"\"payment declined\" are not lost."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:161
+msgid ""
+"Cart and Checkout blocks and the mini cart get product names, variations and"
+" messages in the visitor's script directly from the server (Store API)."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:162
+msgid ""
+"PDF invoices and packing slips (PDF Invoices & Packing Slips for "
+"WooCommerce) are in the customer's script, like the emails."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:165
+msgid "Emails"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:167
+msgid ""
+"Emails to visitors (contact form confirmations, registration, password "
+"reset) are sent in the script the visitor used on the site. It works with "
+"every form plugin that sends mail the standard WordPress way."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:168
+msgid ""
+"Emails to you (administrators, editors, shop managers) are never changed."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:171
+msgid "6. Cache and speed"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:173
+msgid ""
+"Every script has its own URL, so every page-cache plugin stores both "
+"versions. Saving the settings clears the cache of known cache plugins; "
+"otherwise clear it yourself."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:174
+msgid ""
+"Transliteration takes a few milliseconds per page and nothing when the page "
+"comes from the cache."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:175
+msgid ""
+"The second script has its own sitemap (nwp-pismo-sitemap.xml, listed in "
+"robots.txt and in Yoast SEO) and its own RSS feed (/lat/feed/ or "
+"/cir/feed/)."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:178
+msgid ""
+"Structured data for Google (JSON-LD of Yoast SEO, Rank Math, SEOPress, All "
+"in One SEO and WooCommerce: titles, descriptions, breadcrumbs, products) and"
+" sharing previews (Open Graph, X cards) follow the script of the page, and "
+"their links point to the same script."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:180
+msgid "Identifiers, prices, codes and image addresses are never changed."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:183
+msgid ""
+"Text that scripts add after the page loads (pop-ups, filters, \"load more\","
+" chats) is transliterated in the visitor's browser."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:186
+msgid "Multilingual sites"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:188
+msgid ""
+"WPML, Polylang, TranslatePress, Weglot, GTranslate and qTranslate-XT are "
+"detected automatically. The plugin works only on pages in Serbian: English "
+"and other languages are never transliterated, have no switcher and no /lat/ "
+"addresses."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:189
+msgid ""
+"Addresses combine: /lat/ + the Serbian page. Links to other languages keep "
+"their own addresses, and hreflang tags of both plugins work together."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:190
+msgid ""
+"Pages whose address starts with another language code (/en/, /de/, /ru/ …) "
+"are ignored completely: no switcher, no transliteration, no /lat/ or /cir/ "
+"addresses, even if the multilingual plugin is not recognized. An address "
+"like /cir/en/… redirects to /en/…."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:191
+msgid ""
+"TranslatePress and Weglot: when Serbian is a translated language, the "
+"translated page is transliterated too. Visual translation editors are never "
+"transliterated."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:192
+msgid ""
+"An English site with Serbian as a translation (TranslatePress): the Serbian "
+"pages are at /sr/ and /sr/lat/, with the switcher, hreflang and the sitemap,"
+" and English pages stay as they are. \"Check words\" reads the saved "
+"translations; the tools that change saved content are not shown."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:193
+msgid ""
+"Loco Translate: edit the Serbian (Cyrillic) translation as usual: the Latin "
+"version follows automatically. Do not create a separate Latin translation."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:194
+msgid ""
+"Do not use two languages \"Serbian Cyrillic\" and \"Serbian Latin\" in a "
+"multilingual plugin together with this plugin. The plugin replaces that "
+"setup."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:197
+msgid "7. Updating the plugin"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:198
+msgid ""
+"Update like any other plugin (Dashboard → Updates). Settings, exceptions and"
+" backups are kept. Serbian translations of WordPress and other plugins are "
+"updated by WordPress itself; The plugin converts whatever is installed, so "
+"nothing has to be updated by hand."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:200
+msgid "8. Deactivating and deleting"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:202
+msgid ""
+"If you used \"Transliterate stored content\", decide whether to keep the "
+"converted text. To go back, use \"Restore previous versions\" (Tools) before"
+" deleting."
+msgstr ""
+
+#. translators: 1: URL prefix such as /lat/, 2: redirect pattern such as ^/lat
+#: includes/class-nwp-pismo-admin-help.php:206
+#, php-format
+msgid ""
+"After deactivation the addresses under %1$s no longer exist. If Google has "
+"already indexed them, add a 301 redirect from %2$s(.*) to /$1 (for example "
+"with the Redirection plugin), so visitors are not lost."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:209
+msgid ""
+"Remove the switcher menu item, block or widget; shortcodes of this plugin "
+"would otherwise show as plain text."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:210
+msgid ""
+"Plugins → Nikolic Serbian Cyrillic and Latin → Deactivate → Delete. Your "
+"settings and dictionary stay, so a reinstalled plugin works as before. To "
+"delete everything, first turn on \"Delete all data when the plugin is "
+"deleted\" under Settings → Advanced."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:211
+msgid "Clear the page cache."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:214
+msgid "9. For developers"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:217
+msgid "Filters:"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:217
+msgid "Action:"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:219
+msgid "REST routes of the plugin:"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:220
+msgid ""
+"Body class: nwp-pismo-lat / nwp-pismo-cir. Cookie: nwp_pismo (the chosen "
+"script, no personal data)."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:221
+msgid ""
+"REST API: add ?nwp_pismo=lat or ?nwp_pismo=cir to any public GET request "
+"(e.g. /wp-json/wp/v2/posts?nwp_pismo=lat), or send the header \"Accept-"
+"Language: sr-Latn\" / \"sr-Cyrl\": titles, content, names and links come in "
+"that script. Useful for headless sites and mobile apps."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:222
+msgid ""
+"WP-CLI check: wp nwp-pismo check --format=csv lists the questionable words "
+"of the whole site (the same as Dictionary → Check words on your site) for a "
+"spreadsheet or a CI step; --reason=unknown and --min-count=3 narrow it down."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-help.php:246
+msgid "Chapters of the user guide"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:31
+#: includes/class-nwp-pismo-admin-settings.php:95
+#: includes/class-nwp-pismo-admin-settings.php:108
+#: includes/class-nwp-pismo-media.php:421
+#: includes/class-nwp-pismo-switcher.php:94
+#: includes/class-nwp-pismo-switcher.php:628 assets/js/editor.js:234
+#: assets/js/editor.js:235
+msgid "Script"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:33
+msgid ""
+"All switchers disappear at once: floating, menu item, block, widget, "
+"shortcode, Elementor and Bricks, admin bar and login page. There is no "
+"second version of the pages: /lat/ addresses and ?nwp_pismo= links lead to "
+"the normal address."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:34
+msgid ""
+"Texts, theme, plugins, shop and emails are still converted into this script."
+" Your switcher settings are kept and work again when you choose \"Yes\"."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:35
+msgid ""
+"About 500 names of apps, brands, companies, products, car makes, airlines, "
+"hotel chains, shops and media (Viber, WhatsApp, Instagram, Nike, Samsung, "
+"Toyota, Lidl, IKEA, Netflix, Booking, Hilton …) with their case forms."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:36
+msgid "Only in Cyrillic text; in Latin text the names stay as written."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:37
+msgid ""
+"Names that Serbian texts always write by pronunciation are written in "
+"Cyrillic regardless of this setting: people, cities, clubs, car models and "
+"dishes (Barcelona → Барселона, Octavia → Октавија, Mozart → Моцарт), and "
+"abbreviations too (EPS, NIS, UEFA, NATO)."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:38
+msgid ""
+"\"telegram\" and \"signal\" in lower case are ordinary words (послао сам "
+"телеграм). A name you add to \"Stay in Latin\" or as an exception in the "
+"Dictionary always wins."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:42
+#: includes/class-nwp-pismo-admin-settings.php:96
+#: includes/class-nwp-pismo-admin-settings.php:203
+msgid "Switcher and visitors"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:44
+msgid ""
+"Other ways to show the switcher: Appearance → Menus (the \"Script switcher\""
+" box), the \"Script switcher\" block, the Elementor widget and the Bricks "
+"element \"Script switcher (Cyrillic and Latin)\", the [nwp_pismo_prekidac] "
+"shortcode or the widget."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:45
+msgid ""
+"When a cookie notice, a shortcuts bar, an \"Add to cart\" bar or a chat "
+"button appears at the bottom of the screen, the switcher moves just above it"
+" and goes back down when it closes. Works with any theme and plugin, nothing"
+" has to be set up."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:46
+msgid ""
+"Developers can add selectors with the nwp_pismo_floating_avoid_selectors "
+"filter, move the switcher with the CSS variables --nwp-pismo-bottom and "
+"--nwp-pismo-side, and ask for a new check with the event nwp-pismo:floating-"
+"update."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:47
+msgid ""
+"Browsers in Croatian, Bosnian, Montenegrin, sr-Latn and foreign languages "
+"(also English, common in Serbia too) get Latin; Russian, Macedonian, "
+"Bulgarian and sr-Cyrl get Cyrillic; Serbian (sr) keeps the default script."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:48
+msgid ""
+"Under the login form (also lost password and registration), next to the "
+"WordPress language selector. Shown only when the login page is in Serbian; "
+"the choice is remembered like on the site."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:52
+#: includes/class-nwp-pismo-admin-settings.php:97
+#: includes/class-nwp-pismo-admin-settings.php:296
+msgid "Page addresses and SEO"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:54
+msgid ""
+"These parts of an address come from the Serbian translation or from the "
+"Permalinks settings, not from your content, so they are changed "
+"automatically in both scripts."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:55
+msgid ""
+"The Latin bases are also written into the WooCommerce Permalinks settings, "
+"so the addresses stay the same even when the plugin is deactivated."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:56
+msgid ""
+"A shop that already has Cyrillic addresses is never changed by itself: you "
+"decide in Tools → Page addresses. The old Cyrillic addresses keep working "
+"and redirect (301) to the Latin ones."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:60
+#: includes/class-nwp-pismo-admin-settings.php:98
+msgid "Content, store and emails"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:60
+#: includes/class-nwp-pismo-admin-settings.php:98
+msgid "Content and emails"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:62
+msgid ""
+"Every image and file (PDF, document …) gets the fields \"Script\" (both, "
+"Cyrillic, Latin) and \"Version for the other script\"; images also what to "
+"do without a pair (show or hide). Choose the script of each item by hand: a "
+"pair without it does nothing."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:63
+msgid ""
+"The counterpart is shown on the other version of the site wherever the item "
+"appears: featured image, WooCommerce gallery, content, sharing image, "
+"backgrounds, links to the file and embedded files. Items without a mark and "
+"pages in other languages are not touched."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:64
+msgid ""
+"Confirmations of contact forms (Contact Form 7, WPForms, Fluent Forms, "
+"Forminator, Gravity Forms, Ninja Forms, Elementor forms …), registration and"
+" password reset. Emails to the site's administrators, editors and shop "
+"managers are never changed."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:65
+msgid ""
+"The script is saved with the order at checkout, so emails sent later from "
+"the dashboard (order completed, notes, refunds) also use it. Addresses and "
+"names typed by the customer are not changed."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:69
+#: includes/class-nwp-pismo-admin-settings.php:99
+#: includes/class-nwp-pismo-admin-settings.php:435
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:71
+msgid ""
+"Themes and plugins that load Google Fonts the old way get only the basic "
+"Latin letters; Cyrillic and č ć š ž đ are then shown in another font. This "
+"adds the missing parts. The browser downloads them only on pages that use "
+"those letters, so the site is not slower."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:110
+msgid ""
+"The site language is not Serbian, so the plugin changes nothing on the site."
+" If your content is in Serbian, choose \"Serbian\" under Site language."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:115
+#: includes/class-nwp-pismo-admin-settings.php:117
+msgid "Site language"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:118
+msgid "Automatic (WordPress language)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:119
+msgid "Serbian"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:120
+msgid "Another language"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:122
+msgid ""
+"The plugin works only on a site in Serbian. Choose \"Serbian\" if your "
+"content is in Serbian and WordPress is in another language."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:129
+#: includes/class-nwp-pismo-admin-settings.php:131
+msgid "Visitors first see"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:135
+msgid ""
+"The default script of the site. The other script is created automatically."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:139
+#: includes/class-nwp-pismo-admin-settings.php:141
+msgid "Visitors can switch the script"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:142
+msgid "Yes: the site in both scripts, visitors choose"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:142
+#: includes/class-nwp-pismo-admin-settings.php:153
+msgid "(recommended)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:143
+msgid ""
+"Switcher, a Latin address for every page (/lat/) for search engines, the "
+"visitor's choice remembered."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:144
+msgid "No: the whole site only in the script chosen above"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:145
+msgid ""
+"Every switcher disappears and /lat/ addresses lead to the normal address. "
+"The whole site is shown in the chosen script."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:150
+#: includes/class-nwp-pismo-admin-settings.php:152
+msgid "Texts on the site are written"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:153
+msgid "Mixed: in Cyrillic and in Latin"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:154
+msgid ""
+"Texts written in the other script are converted on the default version too, "
+"so every page looks uniform."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:155
+msgid "Only in the script chosen above"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:156
+msgid ""
+"The default version is shown exactly as written; only the other version is "
+"converted."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:161
+#: includes/class-nwp-pismo-admin-settings.php:163
+msgid "Diacritics"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:164
+msgid "Latin text is written without diacritics: restore č, ć, š, ž and đ"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:164
+msgid ""
+"Uses the Serbian dictionary and word frequency: zivot → живот, sta → шта, "
+"medju → међу, Djordje → Ђорђе, while podjednako stays подједнако. Enable "
+"only if your Latin content is written without diacritics."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:169
+#: includes/class-nwp-pismo-admin-settings.php:171
+msgid "Foreign names"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:172
+msgid "Stay in Latin, in every case form (recommended)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:174
+msgid "Cyrillic by pronunciation"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:177
+msgid ""
+"About 500 names of apps, brands and shops, only in Cyrillic text. A word in "
+"My dictionary always wins."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:181
+#: includes/class-nwp-pismo-admin-settings.php:183
+msgid "Words and names"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:184
+msgid "Keep the site title as written (never transliterate it)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:184
+msgid ""
+"For a site title that is a brand written in Latin (e.g. \"Fitnes Trener "
+"Pro\"): it stays as written in page titles, email subjects and texts on the "
+"Cyrillic version too. Leave off when the title is a Serbian name you want in"
+" both scripts."
+msgstr ""
+
+#. translators: 1: exceptions, 2: words in Latin, 3: protected names, 4:
+#. checked words
+#: includes/class-nwp-pismo-admin-settings.php:189
+#, php-format
+msgid ""
+"Exceptions: %1$d · Stay in Latin: %2$d · Protected names: %3$d · Checked "
+"words: %4$d"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:196
+msgid "Open My dictionary"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:205
+msgid ""
+"The whole site is only in Latin (Script → Visitors can switch the script: "
+"No), so these settings do nothing now. They are kept for when you switch "
+"back."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:205
+msgid ""
+"The whole site is only in Cyrillic (Script → Visitors can switch the script:"
+" No), so these settings do nothing now. They are kept for when you switch "
+"back."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:205
+#: includes/class-nwp-pismo-admin-settings.php:298
+msgid "Change"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:209
+msgid "Floating switcher"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:212
+msgid "Off"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:213
+msgid "Bottom left"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:214
+msgid "Bottom right"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:215
+msgid "Middle of the left edge"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:216
+msgid "Middle of the right edge"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:218
+msgid ""
+"Other ways to show the switcher: Appearance → Menus, a block, a widget or a "
+"shortcode."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:222 assets/js/block.js:67
+msgid "Look"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:225
+msgid "Both scripts"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:226
+#: includes/class-nwp-pismo-admin.php:66 assets/js/block.js:24
+msgid "Pill buttons"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:227
+msgid "Only the other script"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:229
+msgid ""
+"The switcher takes its colors from the theme's palette and follows the "
+"theme's dark mode; its text has the size of the theme's."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:233
+#: includes/class-nwp-pismo-admin-settings.php:235
+msgid "Distance in pixels"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:236
+msgid "From the side"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:237
+msgid "From the bottom (computer)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:238
+msgid "From the bottom (phone)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:240
+msgid ""
+"Empty distance fields: the bottom distance is the same as from the side, and"
+" on phones the same as on computers."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:244
+msgid "Hide on"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:247
+msgid "Never"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:248
+msgid "Phones"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:249
+msgid "Computers"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:254
+#: includes/class-nwp-pismo-admin-settings.php:256
+msgid "Place on the page"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:258
+msgid ""
+"Also on the cart and checkout pages (raised, so it never covers the \"Place "
+"order\" button)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:259
+msgid "Move above bars and windows at the bottom of the screen (recommended)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:265
+msgid "Also stay above these elements (CSS class or id, one per line)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:268
+msgid ""
+"Only needed in rare cases, e.g. an element that lets clicks pass through it."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:272
+#: includes/class-nwp-pismo-admin-settings.php:274
+msgid "Switcher labels"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:276
+#: includes/class-nwp-pismo-admin-settings.php:322
+msgid "Latin"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:281
+#: includes/class-nwp-pismo-admin-settings.php:283
+msgid "Visitors"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:285
+msgid "Remember each visitor's choice"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:285
+msgid ""
+"A visitor who chose Latin and later comes from Google or a link is taken to "
+"the Latin version automatically. Search engines are not affected."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:286
+msgid "First visit: choose the script from the browser language"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:286
+msgid ""
+"Only on the first visit, never over the visitor's own choice; search engines"
+" always get the default script."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:287
+msgid "Show a \"switch script\" link in the admin bar on the site"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:288
+msgid "Show the script switcher on the login page"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:298
+msgid ""
+"The whole site is in one script: the second version of the addresses "
+"(/lat/), hreflang, the extra sitemap and the second feed are not made. Latin"
+" page addresses and the shop bases below still apply."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:300
+msgid ""
+"\"Addresses\" here always means web addresses of pages (URL). Email "
+"addresses, links in texts, phone numbers and codes are never changed."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:303
+#: includes/class-nwp-pismo-admin-settings.php:305
+msgid "Address of the Cyrillic version"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:303
+#: includes/class-nwp-pismo-admin-settings.php:305
+msgid "Address of the Latin version"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:306
+msgid "Separate URLs (recommended)"
+msgstr ""
+
+#. translators: %s: example URL
+#: includes/class-nwp-pismo-admin-settings.php:310
+#, php-format
+msgid ""
+"The other script lives under its own address, e.g. %s. Best for SEO (Google "
+"indexes both versions) and works with every cache plugin."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:313
+msgid "Same URL, remembered in a cookie"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:314
+msgid ""
+"Simpler URLs, but search engines only see the default script and page "
+"caching must support cookie variations."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:319
+#: includes/class-nwp-pismo-admin-settings.php:321
+msgid "URL prefixes"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:325
+msgid "Only the non-default script uses its prefix."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:329
+#: includes/class-nwp-pismo-admin-settings.php:331
+#: includes/class-nwp-pismo-admin-tools.php:138
+msgid "Page addresses (URL)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:332
+msgid ""
+"New pages, posts, products and categories get Latin addresses (Услуге → "
+"/usluge/)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:333
+msgid ""
+"Address bases are always Latin: WooCommerce /proizvod/, /kategorija-"
+"proizvoda/, /oznaka-proizvoda/, the category and tag base (производ → "
+"proizvod)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:335
+msgid ""
+"Existing Cyrillic addresses are never changed automatically. Change them "
+"(with 301 redirects, and undo if needed) in Tools → Page addresses (URL)."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:336
+msgid "Open Page addresses (URL)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:341
+#: includes/class-nwp-pismo-admin-settings.php:343
+msgid "File names"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:344
+msgid "Newly uploaded files get Latin names (слика.jpg → slika.jpg)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:345
+msgid ""
+"Files that are already uploaded are never renamed, so no image or link "
+"breaks."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:350
+#: includes/class-nwp-pismo-admin-settings.php:352
+msgid "Search engines"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:354
+msgid "Add hreflang tags (sr-Cyrl / sr-Latn) so Google knows both versions"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:355
+msgid "Set <html lang> to sr-Cyrl or sr-Latn"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:356
+msgid ""
+"Sitemap of the second script with hreflang (added to robots.txt and Yoast "
+"SEO)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:358
+msgid "submit it in Google Search Console as well."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:360
+msgid "RSS feed in both scripts (/lat/feed/)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:361
+msgid ""
+"Structured data (Yoast SEO, Rank Math, WooCommerce …) and sharing previews "
+"(Facebook, Viber, X) in the script of the page"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:367
+msgid "Paths without prefix"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:370
+msgid ""
+"Links starting with these paths keep their original URL. Admin, login, "
+"files, feeds and the REST API are always excluded."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:379
+#: includes/class-nwp-pismo-admin-settings.php:381
+msgid "What is transliterated"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:383
+msgid ""
+"Also transliterate image alt text, titles, placeholders and meta description"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:384
+msgid "Image and file versions per script in the Media Library"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:385
+msgid ""
+"Transliterate AJAX responses (WooCommerce cart, \"load more\" buttons, "
+"filters)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:386
+msgid ""
+"Also transliterate text that scripts add later (pop-ups, filters, \"load "
+"more\", chats)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:387
+msgid ""
+"Search finds content written in either script (\"trening\" also finds "
+"\"тренинг\")"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:393
+#: includes/class-nwp-pismo-admin-settings.php:395
+msgid "Comments and reviews"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:398
+msgid "Only Cyrillic → Latin (recommended for visitors' texts)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:399
+msgid "Transliterate like the rest of the page"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:400
+msgid "Do not transliterate: show them exactly as written"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:412
+msgid ""
+"Visitors write with slang, typos and without diacritics, so Latin → Cyrillic"
+" can make mistakes. Cyrillic → Latin is always correct. Applies to comments,"
+" WooCommerce reviews and the names of their authors."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:417
+#: includes/class-nwp-pismo-admin-settings.php:419
+msgid "Emails to visitors"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:420
+msgid "Send emails to visitors in the script they used on the site"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:428
+msgid "Send order emails in the script the customer used on the site"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:438
+#: includes/class-nwp-pismo-admin-settings.php:440
+msgid "Fonts"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:441
+msgid "Google Fonts: also load Cyrillic and č ć š ž đ"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:446
+msgid "CSS classes to skip"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:449
+msgid ""
+"Elements with these classes are never transliterated. Always skipped: nwp-"
+"pismo-skip, notranslate, translate=\"no\", lang=\"en\", code, pre, scripts "
+"and styles."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:453
+msgid "Other languages"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:456
+msgid ""
+"Language codes in addresses (/en/, /de/ …) where the plugin does nothing at "
+"all. Leave empty to ignore all common language codes automatically."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:460
+msgid "Serbian dashboard"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:463
+msgid "default translation"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:466
+msgid ""
+"The official Serbian WordPress translation is in Cyrillic. Choose Latin to "
+"show the whole dashboard in Latin. Every user can override this in their "
+"profile."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:470
+#: includes/class-nwp-pismo-admin-settings.php:472
+msgid "Deleting the plugin"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:474
+msgid "Delete all data when the plugin is deleted"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-settings.php:474
+msgid ""
+"Off (recommended): deleting the plugin keeps the settings, your dictionary, "
+"image pairs, post backups and the records that redirect old addresses, so a "
+"reinstalled plugin works as before. On: all of it is deleted together with "
+"the plugin. Your posts and pages are never changed."
+msgstr ""
+
+#. translators: %s: plugin name such as WPML
+#: includes/class-nwp-pismo-admin-tools.php:39
+#, php-format
+msgid "%s is active: the tools below process only content in Serbian."
+msgstr ""
+
+#. translators: %1$s: plugin name such as TranslatePress
+#: includes/class-nwp-pismo-admin-tools.php:41
+#, php-format
+msgid ""
+"This site is written in another language and %1$s translates it into "
+"Serbian. The plugin works on the Serbian pages. The tools that change saved "
+"content are not shown here: the translations are edited in %1$s."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:51
+msgid "Test transliteration"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:52
+msgid ""
+"Type or paste any text (HTML allowed) and check the result with your current"
+" settings."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:54
+msgid "Text to test"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:55
+msgid "\"dj\" → \"đ\""
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:57
+#: includes/class-nwp-pismo-admin-tools.php:211
+#: includes/class-nwp-pismo-converter.php:118
+#: includes/class-nwp-pismo-converter.php:169 assets/js/block.js:59
+msgid "Latin → Cyrillic"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:58
+#: includes/class-nwp-pismo-admin-tools.php:210
+#: includes/class-nwp-pismo-converter.php:119
+#: includes/class-nwp-pismo-converter.php:170 assets/js/block.js:60
+msgid "Cyrillic → Latin"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:60
+#: includes/class-nwp-pismo-converter.php:182
+msgid "Result"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:61
+msgid "Copy result"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:64
+#: includes/class-nwp-pismo-admin-tools.php:70
+#: includes/class-nwp-pismo-admin.php:622
+msgid "Check fonts"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:65
+msgid ""
+"Checks whether the fonts your theme uses contain Cyrillic letters and Latin "
+"letters with diacritics (č, ć, š, ž, đ). A font without them is replaced by "
+"a fallback font, and that version of the site looks different."
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-nwp-pismo-admin-tools.php:74
+#, php-format
+msgid "Last check: %s"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:79
+msgid "Font"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:79
+msgid "Used for"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:79
+msgid "Latin č ć š ž đ"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:86 assets/js/fonts.js:162
+msgid "not loaded: cannot check"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:88
+#: includes/class-nwp-pismo-admin-tools.php:89 assets/js/fonts.js:166
+#: assets/js/fonts.js:167
+msgid "missing"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:102
+msgid ""
+"Tip: fonts with full support include Roboto, Open Sans, Montserrat, Inter, "
+"Noto Sans, PT Sans and Source Sans 3. With Google Fonts, the \"cyrillic\" "
+"and \"latin-ext\" subsets must be loaded."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:104
+msgid "Export / import settings"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:105
+msgid "Move settings, your exceptions and words to another site."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:106
+msgid "Download settings (JSON)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:107
+msgid "Settings file to import"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:109
+msgid "Only add exceptions and words (keep this site's other settings)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:112
+msgid "Page cache"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:113
+msgid "If a page still shows the old script, clear the page cache."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:117
+msgid "Clear page cache"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:121
+msgid "Done."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:139
+msgid ""
+"The address of a page is the part after the domain: sajt.rs/usluge/ or "
+"sajt.rs/услуге/. Latin addresses are easier to share, type and read in every"
+" program."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:147
+msgid "Change existing Cyrillic addresses to Latin"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:149
+#: includes/class-nwp-pismo-admin-tools.php:184
+#: includes/class-nwp-pismo-admin-tools.php:186
+msgid "Content types:"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:156
+msgid "Count"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:157
+msgid "Change post and page addresses"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:160
+msgid "Count category / tag addresses"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:161
+msgid "Change category / tag addresses"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:166
+msgid "Restore previous addresses"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:169
+msgid "Restore post addresses"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:170
+msgid "Restore category / tag addresses"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:172
+msgid ""
+"Puts back the Cyrillic addresses that the plugin changed. The Latin "
+"addresses keep working and redirect to them."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:179
+msgid "Transliterate stored content"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:180
+msgid ""
+"Permanently changes the script of titles, content and excerpts in the "
+"database. Not needed for showing the site in both scripts. Use it when you "
+"want to change the script your content is written in. The previous version "
+"of every post is saved and can be restored below."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:194
+#: includes/class-nwp-pismo-admin-tools.php:196
+msgid "Fields:"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:197
+#: includes/class-nwp-pismo-post.php:92
+msgid "Title"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:198
+msgid "Content"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:199
+#: includes/class-nwp-pismo-post.php:93
+msgid "Excerpt"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:201
+msgid "ACF fields (text, text area, editor)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:207
+#: includes/class-nwp-pismo-admin-tools.php:209
+msgid "Direction:"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:217
+msgid "Count posts to change"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:218 assets/js/editor.js:342
+msgid "Transliterate"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:219
+msgid "Restore previous versions"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:225
+msgid ""
+"Block builders (GreenShift, Stackable and other blocks that keep text in "
+"their settings) are converted together with the text, so the editor shows "
+"them without errors."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:227
+msgid ""
+"Page builders that store content outside the editor (Elementor, Divi data) "
+"are shown correctly on the site, but are not changed by this tool. Single "
+"posts can also be converted from the posts list (row and bulk actions) and "
+"inside the block editor."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:251
+msgid ""
+"The shop addresses are Latin now. The old Cyrillic addresses redirect (301) "
+"to them while the plugin is active."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:253
+msgid ""
+"The shop keeps its Cyrillic addresses. You can switch them to Latin here at "
+"any time."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:255
+msgid "Shop addresses (WooCommerce)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:257
+msgid "Your shop already uses Cyrillic addresses:"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:264
+msgid ""
+"The plugin has not changed them: search engines, links in emails, ads and "
+"other sites know these addresses. If you switch to Latin, the old addresses "
+"redirect (301) to the new ones while the plugin is active, and the Latin "
+"addresses stay even after the plugin is deactivated."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:266
+msgid ""
+"Should you remove the plugin one day, keep the redirects with another plugin"
+" or switch back to Cyrillic here before removing it."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:272
+msgid "Switch the shop addresses to Latin (recommended)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:273
+msgid "Keep Cyrillic"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:276
+msgid ""
+"The shop keeps its Cyrillic addresses (your choice). The Latin version of "
+"the site uses them too."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:280
+msgid "Switch the shop addresses to Latin"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:283
+msgid ""
+"The shop addresses are Latin; the previous Cyrillic ones redirect (301) "
+"while the plugin is active."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:284
+msgid ""
+"Put the Cyrillic shop addresses back? The Latin addresses stop working."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:287
+msgid "Restore the Cyrillic shop addresses"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:303
+msgid "Address bases"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:304
+msgid ""
+"Fixed parts of addresses that come from the translation or the Permalinks "
+"settings. They are always Latin; the Cyrillic form, where there was one, "
+"redirects (301) to the Latin one."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:306
+msgid ""
+"The WooCommerce bases are the exception: they stay as they are until you "
+"choose above."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:309
+msgid "Base"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:309
+msgid "Address"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin-tools.php:309
+msgid "Old address (redirects)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:65 assets/js/block.js:23
+msgid "Links (Ћирилица | Latinica)"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:67 assets/js/block.js:25
+msgid "Single link to the other script"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:68 assets/js/block.js:26
+msgid "Dropdown"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:76
+#: includes/class-nwp-pismo-nav-menus.php:147
+#: includes/class-nwp-pismo-nav-menus.php:161
+#: includes/class-nwp-pismo-nav-menus.php:187
+#: includes/class-nwp-pismo-post.php:79
+msgid "Cyrillic and Latin"
+msgstr ""
+
+#. translators: %s: cache plugin names
+#: includes/class-nwp-pismo-admin.php:143
+#: includes/class-nwp-pismo-admin.php:191
+#: includes/class-nwp-pismo-admin.php:592
+msgid "Settings"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:145
+#: includes/class-nwp-pismo-admin.php:823
+msgid "Tools"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:146
+#: includes/class-nwp-pismo-admin.php:365
+#: includes/class-nwp-pismo-admin.php:822
+msgid "User guide"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:350
+msgid ""
+"Choose the script of the site, the switcher for visitors, page addresses and"
+" what is transliterated, then click \"Save Changes\". Nothing on the site "
+"changes before the first save."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:351
+msgid ""
+"My dictionary holds your decisions about words: exceptions, words that stay "
+"in Latin, protected names and checked words. Check words on your site lists "
+"the words of your content that are not in the Serbian dictionary, so you can"
+" decide about each one."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:352
+msgid ""
+"Change Cyrillic page addresses to Latin, transliterate stored content, test "
+"the transliteration, check the fonts of your theme, move settings to another"
+" site and clear the page cache."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:353
+msgid "The complete user guide of the plugin, chapter by chapter."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:359
+msgid "Overview"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:364
+msgid "For more information:"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:366
+msgid "Support forum"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:419
+msgid "Dashboard script"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:422
+msgid "Show the Serbian dashboard in"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:425
+msgid "Site default"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:429
+msgid ""
+"Applies when your language is Serbian (sr_RS), whose translation is written "
+"in Cyrillic."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:498
+msgid "View the site in Latin"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:498
+msgid "View the site in Cyrillic"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:521
+msgid "Hide this notice"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:525
+msgid "Nikolic Serbian Cyrillic and Latin does not work on the site yet."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:526
+msgid ""
+"Review its settings and save them: nothing on your site changes before that."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:528
+msgid "Open settings"
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/class-nwp-pismo-admin.php:581
+#, php-format
+msgid ""
+"%s is active as well. Two transliteration plugins cause double conversion. "
+"Deactivate it."
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/class-nwp-pismo-admin.php:581
+#: includes/class-nwp-pismo-admin.php:584
+#: includes/class-nwp-pismo-admin.php:587
+msgid "Plugins"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:584
+msgid ""
+"\"Srpski prevod na latinici\" (srlatin) is active. This plugin already does "
+"this. Deactivate it."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:587
+msgid "The Serbian dictionary is missing. Reinstall the plugin."
+msgstr ""
+
+#. translators: %s: cache plugin names
+#: includes/class-nwp-pismo-admin.php:592
+#, php-format
+msgid ""
+"%s serves one cached copy of the page to everyone, so in cookie mode "
+"visitors get the other script. Switch to \"Separate URLs\" under Settings → "
+"Script."
+msgstr ""
+
+#. translators: %s: example address such as /производ
+#: includes/class-nwp-pismo-admin.php:597
+#, php-format
+msgid ""
+"The shop addresses are Cyrillic (%s…): choose in Tools → Page addresses "
+"whether to switch them to Latin."
+msgstr ""
+
+#. translators: %s: example address such as /производ
+#: includes/class-nwp-pismo-admin.php:597
+msgid "Page addresses"
+msgstr ""
+
+#. translators: 1: number of pairs, 2: links to the items
+#: includes/class-nwp-pismo-admin.php:610
+#, php-format
+msgid ""
+"%1$d pair of images or files has no script chosen and does nothing until you"
+" choose \"Cyrillic version\" or \"Latin version\" in the Media Library: %2$s"
+msgid_plural ""
+"%1$d pairs of images or files have no script chosen and do nothing until you"
+" choose \"Cyrillic version\" or \"Latin version\" in the Media Library: %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-nwp-pismo-admin.php:614
+msgid "Media Library"
+msgstr ""
+
+#. translators: %d: number of pages
+#: includes/class-nwp-pismo-admin.php:628
+#, php-format
+msgid "%d page still contains placeholder text (Lorem ipsum)."
+msgid_plural "%d pages still contain placeholder text (Lorem ipsum)."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of pages
+#: includes/class-nwp-pismo-admin.php:628 assets/js/editor.js:496
+#: assets/js/editor.js:505 assets/js/editor.js:506 assets/js/editor.js:507
+msgid "Check words"
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:668
+msgid ""
+"New pages, posts, products and categories automatically get Latin addresses:"
+" Услуге → /usluge/."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:669
+msgid ""
+"Existing Cyrillic addresses are never changed automatically, only when you "
+"choose it in Tools → Page addresses."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:670
+msgid ""
+"A changed address keeps working: the old address redirects (301) to the new "
+"one, so links, bookmarks and Google rankings are kept. It can be undone."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:671
+msgid ""
+"If you change the address of a page by hand, the old address redirects to "
+"the new one as well."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:672
+msgid ""
+"The Latin version of the site uses the same addresses with /lat/ in front: "
+"/lat/usluge/ (the Cyrillic version /cir/ when Latin is the default)."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:673
+msgid ""
+"Email addresses, links in texts, phone numbers and codes are never changed."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:751
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:774
+msgid "Cyrillic and Latin:"
+msgstr ""
+
+#. translators: %s: example address such as /производ
+#: includes/class-nwp-pismo-admin.php:776
+#, php-format
+msgid ""
+"your shop uses Cyrillic addresses (%s…). They stay as they are until you "
+"choose whether to switch them to Latin."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:778
+msgid "Decide"
+msgstr ""
+
+#. translators: %d: number of addresses
+#: includes/class-nwp-pismo-admin.php:790
+#, php-format
+msgid "%d address is still in Cyrillic."
+msgid_plural "%d addresses are still in Cyrillic."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-nwp-pismo-admin.php:797
+msgid "All page addresses are in Latin."
+msgstr ""
+
+#. translators: %d: number of addresses
+#: includes/class-nwp-pismo-admin.php:801
+#, php-format
+msgid "%d old address redirects (301) to its new Latin address."
+msgid_plural "%d old addresses redirect (301) to their new Latin addresses."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-nwp-pismo-admin.php:809
+msgid ""
+"This site can be read in Cyrillic and Latin script. The chosen script is "
+"remembered in the cookie \"nwp_pismo\" (value \"lat\" or \"cir\", valid for "
+"one year)."
+msgstr ""
+
+#: includes/class-nwp-pismo-admin.php:809
+msgid ""
+"It contains no personal data and is not shared with anyone. For shop orders,"
+" the script used at checkout is saved with the order so that emails are sent"
+" in the same script."
+msgstr ""
+
+#: includes/class-nwp-pismo-bases.php:541
+msgid "Product"
+msgstr ""
+
+#: includes/class-nwp-pismo-bases.php:542
+msgid "Product category"
+msgstr ""
+
+#: includes/class-nwp-pismo-bases.php:543
+msgid "Product tag"
+msgstr ""
+
+#: includes/class-nwp-pismo-bases.php:544
+msgid "Product attribute"
+msgstr ""
+
+#: includes/class-nwp-pismo-bases.php:550
+msgid "Category"
+msgstr ""
+
+#: includes/class-nwp-pismo-bases.php:551
+msgid "Tag"
+msgstr ""
+
+#: includes/class-nwp-pismo-bases.php:555
+msgid "Taxonomy"
+msgstr ""
+
+#: includes/class-nwp-pismo-bases.php:555
+msgid "Post type"
+msgstr ""
+
+#: includes/class-nwp-pismo-bricks-element.php:34
+#: includes/class-nwp-pismo-elementor-widget.php:30
+#: includes/class-nwp-pismo-widget.php:21
+msgid "Script switcher (Cyrillic and Latin)"
+msgstr ""
+
+#: includes/class-nwp-pismo-bricks-element.php:52
+#: includes/class-nwp-pismo-elementor-widget.php:74 assets/js/block.js:19
+msgid "Style"
+msgstr ""
+
+#: includes/class-nwp-pismo-bricks-element.php:55
+#: includes/class-nwp-pismo-elementor-widget.php:78
+msgid "Two links (Ћирилица | Latinica)"
+msgstr ""
+
+#: includes/class-nwp-pismo-bricks-element.php:56
+#: includes/class-nwp-pismo-elementor-widget.php:79
+msgid "Pill with two halves"
+msgstr ""
+
+#: includes/class-nwp-pismo-bricks-element.php:57
+#: includes/class-nwp-pismo-elementor-widget.php:80
+msgid "One link to the other script"
+msgstr ""
+
+#: includes/class-nwp-pismo-bricks-element.php:58
+#: includes/class-nwp-pismo-elementor-widget.php:81
+msgid "Drop-down list"
+msgstr ""
+
+#: includes/class-nwp-pismo-bricks-element.php:65
+#: includes/class-nwp-pismo-elementor-widget.php:88
+msgid "Separator"
+msgstr ""
+
+#: includes/class-nwp-pismo-bricks-element.php:74
+#: includes/class-nwp-pismo-elementor-widget.php:120
+msgid ""
+"Labels and colours come from Cyrillic and Latin → Settings → Switcher. The "
+"switcher is shown only on pages in Serbian."
+msgstr ""
+
+#: includes/class-nwp-pismo-content.php:84
+msgid "Post not found."
+msgstr ""
+
+#: includes/class-nwp-pismo-content.php:88
+msgid "Someone is editing this post right now."
+msgstr ""
+
+#: includes/class-nwp-pismo-content.php:165
+msgid ""
+"Not changed: your account may not save all the markup this content contains "
+"(iframes, SVG, forms), so part of it would be lost. Ask an administrator to "
+"run the tool."
+msgstr ""
+
+#. translators: %s: plugin name such as TranslatePress
+#: includes/class-nwp-pismo-content.php:735
+#, php-format
+msgid ""
+"The original content of this site is not in Serbian (%s translates it). "
+"Content tools work only on content written in Serbian."
+msgstr ""
+
+#: includes/class-nwp-pismo-content.php:781 assets/js/tools.js:67
+msgid "Select at least one content type."
+msgstr ""
+
+#: includes/class-nwp-pismo-content.php:842 assets/js/tools.js:176
+msgid "This is not a settings file of this plugin."
+msgstr ""
+
+#: includes/class-nwp-pismo-content.php:940
+msgid "→ Latin"
+msgstr ""
+
+#: includes/class-nwp-pismo-content.php:941
+msgid "→ Cyrillic"
+msgstr ""
+
+#: includes/class-nwp-pismo-content.php:944
+#: includes/class-nwp-pismo-content.php:983
+msgid "Undo transliteration"
+msgstr ""
+
+#: includes/class-nwp-pismo-content.php:961
+msgid "You are not allowed to edit this post."
+msgstr ""
+
+#: includes/class-nwp-pismo-content.php:981 assets/js/editor.js:224
+msgid "Transliterate to Latin"
+msgstr ""
+
+#: includes/class-nwp-pismo-content.php:982 assets/js/editor.js:218
+msgid "Transliterate to Cyrillic"
+msgstr ""
+
+#. translators: %d: number of posts
+#: includes/class-nwp-pismo-content.php:1023
+#, php-format
+msgid ""
+"Cyrillic and Latin: %d post updated. The previous version is saved and can "
+"be restored."
+msgid_plural ""
+"Cyrillic and Latin: %d posts updated. Previous versions are saved and can be"
+" restored."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-nwp-pismo-content.php:1026
+msgid "Cyrillic and Latin: nothing to change."
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:120
+msgid "Copied."
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:121
+msgid "The text is too long. Maximum number of characters:"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:122
+msgid "Conversion failed. Please try again."
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:123
+msgid "Too many requests. Please wait a minute."
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:124
+msgid "characters"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:125
+msgid "words"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:126
+msgid "Detected:"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:127
+msgid "Stayed in Latin:"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:129
+#: includes/class-nwp-pismo-converter.php:130
+msgid "brand or app"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:131
+msgid "English word"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:132
+msgid "foreign letters or code"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:133
+msgid "brand name"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:134
+msgid "Roman numeral"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:135
+msgid "placeholder text"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:136
+msgid "exception"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:137
+msgid "link, email or code"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:138
+msgid "name or English phrase"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:167 assets/js/block.js:54
+msgid "Direction"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:168 assets/js/block.js:58
+msgid "Automatic"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:173
+msgid "Try an example"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:177
+msgid "Your text"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:178
+msgid "Type or paste text in Latin or Cyrillic…"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:185
+msgid "Copy"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:186
+msgid "Swap"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:187
+msgid "Download .txt"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:188
+msgid "Clear"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:193
+msgid "Latin text is written without diacritics"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:195
+msgid "Uses a Serbian dictionary:"
+msgstr ""
+
+#: includes/class-nwp-pismo-converter.php:195
+msgid "English words, brands, links and email addresses stay in Latin."
+msgstr ""
+
+#: includes/class-nwp-pismo-dictionary.php:182
+msgid "An exception starts from the word in Latin."
+msgstr ""
+
+#: includes/class-nwp-pismo-dictionary.php:476
+msgid "in the Serbian dictionary"
+msgstr ""
+
+#: includes/class-nwp-pismo-dictionary.php:477
+msgid "diacritics restored"
+msgstr ""
+
+#: includes/class-nwp-pismo-dictionary.php:478
+msgid "not in the dictionary: transliterated by rules"
+msgstr ""
+
+#: includes/class-nwp-pismo-dictionary.php:479
+msgid "transliterated by rules"
+msgstr ""
+
+#: includes/class-nwp-pismo-dictionary.php:480
+msgid "your exception"
+msgstr ""
+
+#: includes/class-nwp-pismo-dictionary.php:481
+msgid "stays in Latin (your list or built-in list)"
+msgstr ""
+
+#: includes/class-nwp-pismo-dictionary.php:482
+msgid "English word: stays in Latin"
+msgstr ""
+
+#: includes/class-nwp-pismo-dictionary.php:483
+msgid "foreign letters, currency or brand: stays in Latin"
+msgstr ""
+
+#: includes/class-nwp-pismo-dictionary.php:484
+msgid "brand name (CamelCase): stays in Latin"
+msgstr ""
+
+#: includes/class-nwp-pismo-dictionary.php:485
+msgid "Roman numeral: stays in Latin"
+msgstr ""
+
+#: includes/class-nwp-pismo-dictionary.php:486
+msgid "foreign name: stays Latin"
+msgstr ""
+
+#: includes/class-nwp-pismo-dictionary.php:487
+msgid "foreign name: Cyrillic by pronunciation"
+msgstr ""
+
+#: includes/class-nwp-pismo-dictionary.php:488
+msgid "foreign name: written by pronunciation"
+msgstr ""
+
+#: includes/class-nwp-pismo-dictionary.php:489
+msgid "protected name: never changes"
+msgstr ""
+
+#: includes/class-nwp-pismo-dictionary.php:490
+msgid "several words"
+msgstr ""
+
+#: includes/class-nwp-pismo-dictionary.php:491
+msgid "nothing to transliterate"
+msgstr ""
+
+#: includes/class-nwp-pismo-elementor-widget.php:67
+msgid "Switcher"
+msgstr ""
+
+#: includes/class-nwp-pismo-elementor-widget.php:97
+msgid "Alignment"
+msgstr ""
+
+#: includes/class-nwp-pismo-elementor-widget.php:101
+msgid "Left"
+msgstr ""
+
+#: includes/class-nwp-pismo-elementor-widget.php:105
+msgid "Center"
+msgstr ""
+
+#: includes/class-nwp-pismo-elementor-widget.php:109
+msgid "Right"
+msgstr ""
+
+#: includes/class-nwp-pismo-elementor-widget.php:129 assets/js/fonts.js:13
+msgid "Text"
+msgstr ""
+
+#: includes/class-nwp-pismo-elementor-widget.php:143
+msgid "Text colour"
+msgstr ""
+
+#: includes/class-nwp-pismo-elementor-widget.php:151
+msgid "Current script colour"
+msgstr ""
+
+#: includes/class-nwp-pismo-fonts.php:199
+msgid "Cyrillic is not loaded (the font has it)"
+msgstr ""
+
+#: includes/class-nwp-pismo-fonts.php:199
+msgid "no Cyrillic letters"
+msgstr ""
+
+#. translators: %s: missing letters, e.g. č ć š ž đ
+#: includes/class-nwp-pismo-fonts.php:203
+#, php-format
+msgid "%s not loaded"
+msgstr ""
+
+#. translators: %s: missing letters, e.g. č ć š ž đ
+#: includes/class-nwp-pismo-fonts.php:203
+#, php-format
+msgid "no %s"
+msgstr ""
+
+#: includes/class-nwp-pismo-fonts.php:206
+msgid ""
+"Turn on Cyrillic and Latin Extended (latin-ext) where the fonts are loaded "
+"(theme settings or \"load fonts locally\")."
+msgstr ""
+
+#: includes/class-nwp-pismo-fonts.php:208
+msgid ""
+"Choose a font that has them, e.g. Roboto, Open Sans, Montserrat, Inter or "
+"Noto Sans."
+msgstr ""
+
+#. translators: 1: font name, 2: where it is used, 3: what is missing, 4: what
+#. to do
+#: includes/class-nwp-pismo-fonts.php:212
+#, php-format
+msgid "Font %1$s%2$s: %3$s. These letters are shown in another font. %4$s"
+msgstr ""
+
+#: includes/class-nwp-pismo-frontend.php:1444
+msgid "Switch script"
+msgstr ""
+
+#: includes/class-nwp-pismo-health.php:91
+msgid ""
+"Another plugin that transliterates the site or its permalinks is active. Two"
+" such plugins convert the same text twice, slow the site down and can break "
+"links. Please deactivate:"
+msgstr ""
+
+#: includes/class-nwp-pismo-health.php:94
+#: includes/class-nwp-pismo-health.php:253
+msgid "Go to Plugins"
+msgstr ""
+
+#: includes/class-nwp-pismo-health.php:139
+msgid "Cyrillic and Latin settings"
+msgstr ""
+
+#: includes/class-nwp-pismo-health.php:155
+msgid "The plugin has everything it needs"
+msgstr ""
+
+#: includes/class-nwp-pismo-health.php:155
+msgid "The plugin is missing something it needs"
+msgstr ""
+
+#: includes/class-nwp-pismo-health.php:156
+msgid ""
+"The PHP mbstring extension and the Serbian and English dictionaries are "
+"available."
+msgstr ""
+
+#: includes/class-nwp-pismo-health.php:156
+msgid "Dictionary files are missing. Reinstall the plugin."
+msgstr ""
+
+#: includes/class-nwp-pismo-health.php:156
+msgid "The PHP mbstring extension is missing. Ask your host to enable it."
+msgstr ""
+
+#: includes/class-nwp-pismo-health.php:171
+msgid "Two plugins transliterate the site"
+msgstr ""
+
+#: includes/class-nwp-pismo-health.php:171
+msgid "No other transliteration plugin is active"
+msgstr ""
+
+#: includes/class-nwp-pismo-health.php:172
+msgid "Deactivate:"
+msgstr ""
+
+#: includes/class-nwp-pismo-health.php:172
+msgid "Only this plugin converts between Cyrillic and Latin."
+msgstr ""
+
+#: includes/class-nwp-pismo-health.php:226
+msgid ""
+"Each script has its own address, so cached pages are always in the right "
+"script."
+msgstr ""
+
+#. translators: %s: cache plugin names
+#: includes/class-nwp-pismo-health.php:229
+#, php-format
+msgid ""
+"In cookie mode both scripts share one address, and %s serves one cached copy"
+" of the page to everyone: visitors get the other script. Switch to the "
+"recommended \"separate addresses\" mode (/lat/), which works with every "
+"cache."
+msgstr ""
+
+#: includes/class-nwp-pismo-health.php:231
+msgid ""
+"In cookie mode both scripts share one address; a page cache may show a "
+"visitor the wrong script unless it varies by the nwp_pismo cookie. The "
+"recommended \"separate addresses\" mode (/lat/) works with every cache."
+msgstr ""
+
+#: includes/class-nwp-pismo-health.php:236
+msgid "Both scripts work with the page cache"
+msgstr ""
+
+#: includes/class-nwp-pismo-health.php:236
+msgid "Cookie mode with a page cache"
+msgstr ""
+
+#: includes/class-nwp-pismo-health.php:251
+msgid ""
+"The plugin already shows the Serbian translation of WordPress, WooCommerce, "
+"themes and plugins in Latin (on the Latin version of the site and, if "
+"chosen, in the dashboard). Please deactivate \"Srpski prevod na latinici\" "
+"(srlatin), otherwise the Cyrillic version of the site also gets Latin texts."
+msgstr ""
+
+#: includes/class-nwp-pismo-list-scan.php:140
+msgid "Times"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-scan.php:141
+msgid "Where"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-scan.php:142
+msgid "In Cyrillic it is shown as"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-scan.php:167
+msgid "Unknown words (transliterated)"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-scan.php:168
+#: includes/class-nwp-pismo-list-words.php:149 assets/js/editor.js:450
+msgid "Stay in Latin"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-scan.php:169
+msgid "My decisions"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-scan.php:170
+msgid "Only new since the previous scan"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-scan.php:195
+#: includes/class-nwp-pismo-list-scan.php:257 assets/js/editor.js:338
+msgid "Keep in Latin"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-scan.php:196
+#: includes/class-nwp-pismo-list-scan.php:260
+msgid "It is correct"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-scan.php:197
+#: includes/class-nwp-pismo-list-scan.php:262
+msgid "Reset"
+msgstr ""
+
+#. translators: %s: word
+#: includes/class-nwp-pismo-list-scan.php:212
+#: includes/class-nwp-pismo-list-words.php:200
+#, php-format
+msgid "Select %s"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-scan.php:255
+msgid "Save as exception"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-scan.php:264
+msgid "new"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-scan.php:289
+msgid "(no title)"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-scan.php:301
+msgid "checked: correct"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-scan.php:310
+msgid "The site has not been scanned yet. Click \"Scan the site\"."
+msgstr ""
+
+#: includes/class-nwp-pismo-list-scan.php:312
+msgid "Nothing here."
+msgstr ""
+
+#: includes/class-nwp-pismo-list-words.php:51
+msgid "Exception"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-words.php:53
+msgid "Protected name"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-words.php:54
+msgid "Checked"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-words.php:121
+msgid "Decision"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-words.php:122
+msgid "On the site in Cyrillic"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-words.php:147
+msgid "All"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-words.php:148
+msgid "Exceptions"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-words.php:150
+msgid "Protected names"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-words.php:151
+msgid "Checked words"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-words.php:176
+#: includes/class-nwp-pismo-list-words.php:231
+msgid "Delete"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-words.php:230
+msgid "Edit"
+msgstr ""
+
+#: includes/class-nwp-pismo-list-words.php:261
+msgid ""
+"No words yet. Words you add here or decide about in \"Check words\" are "
+"listed here."
+msgstr ""
+
+#: includes/class-nwp-pismo-media.php:415
+msgid "Both scripts (as it is)"
+msgstr ""
+
+#: includes/class-nwp-pismo-media.php:416 includes/class-nwp-pismo-post.php:97
+msgid "Cyrillic version"
+msgstr ""
+
+#: includes/class-nwp-pismo-media.php:417 includes/class-nwp-pismo-post.php:98
+msgid "Latin version"
+msgstr ""
+
+#: includes/class-nwp-pismo-media.php:419
+msgid ""
+"The pair does not work until you choose the script of this item: \"Cyrillic "
+"version\" or \"Latin version\"."
+msgstr ""
+
+#: includes/class-nwp-pismo-media.php:425
+msgid ""
+"Mark the version only for images that differ by script (a banner with text, "
+"a product image with a label). Images without a mark are shown everywhere."
+msgstr ""
+
+#: includes/class-nwp-pismo-media.php:426
+msgid ""
+"Mark the version only for files that differ by script (a price list or a "
+"catalogue in PDF). Links to the file and the embedded file are swapped on "
+"the other version of the site; files without a mark are the same everywhere."
+msgstr ""
+
+#: includes/class-nwp-pismo-media.php:439
+msgid "Choose image"
+msgstr ""
+
+#: includes/class-nwp-pismo-media.php:439
+msgid "Choose file"
+msgstr ""
+
+#: includes/class-nwp-pismo-media.php:440
+msgid "Remove"
+msgstr ""
+
+#: includes/class-nwp-pismo-media.php:443 assets/js/media.js:77
+msgid "Version for the other script"
+msgstr ""
+
+#: includes/class-nwp-pismo-media.php:447
+msgid ""
+"Shown instead of this image on the other version of the site. The pairing is"
+" saved on both images."
+msgstr ""
+
+#: includes/class-nwp-pismo-media.php:448
+msgid ""
+"Linked and shown instead of this file on the other version of the site: a "
+"file of the same type. The pairing is saved on both files."
+msgstr ""
+
+#: includes/class-nwp-pismo-media.php:455
+msgid "Show this image"
+msgstr ""
+
+#: includes/class-nwp-pismo-media.php:456
+msgid "Hide this image"
+msgstr ""
+
+#: includes/class-nwp-pismo-media.php:459
+msgid "On the other version without a pair"
+msgstr ""
+
+#: includes/class-nwp-pismo-nav-menus.php:42
+#: includes/class-nwp-pismo-nav-menus.php:72
+#: includes/class-nwp-pismo-nav-menus.php:160
+msgid "Script switcher"
+msgstr ""
+
+#: includes/class-nwp-pismo-nav-menus.php:43
+msgid "Switcher: link to the other script"
+msgstr ""
+
+#. translators: %s: label of the Cyrillic link, e.g. Ћирилица
+#: includes/class-nwp-pismo-nav-menus.php:48
+#, php-format
+msgid "Always Cyrillic: %s"
+msgstr ""
+
+#. translators: %s: label of the Latin link, e.g. Latinica
+#: includes/class-nwp-pismo-nav-menus.php:53
+#, php-format
+msgid "Always Latin: %s"
+msgstr ""
+
+#: includes/class-nwp-pismo-nav-menus.php:106
+msgid ""
+"Adds the script switcher to this menu. On the site the item links to the "
+"same page in the other script."
+msgstr ""
+
+#: includes/class-nwp-pismo-nav-menus.php:128
+msgid "Select All"
+msgstr ""
+
+#: includes/class-nwp-pismo-nav-menus.php:131
+msgid "Add to Menu"
+msgstr ""
+
+#: includes/class-nwp-pismo-post.php:94
+msgid "Meta description"
+msgstr ""
+
+#: includes/class-nwp-pismo-post.php:101
+msgid "Do not transliterate this page"
+msgstr ""
+
+#: includes/class-nwp-pismo-post.php:102
+msgid ""
+"The page is shown as written on both versions of the site (e.g. a page in "
+"another language, a legal text, a page with lots of code)."
+msgstr ""
+
+#: includes/class-nwp-pismo-post.php:104
+msgid ""
+"Your own text instead of the automatic transliteration, for the version of "
+"the site in that script. Leave empty to keep the automatic text."
+msgstr ""
+
+#: includes/class-nwp-pismo-post.php:119
+msgid ""
+"On that page the title replaces the automatic one (page title, heading, Open"
+" Graph); the excerpt only when the post has a hand-written excerpt; the meta"
+" description with Yoast SEO, Rank Math, SEOPress or AIOSEO."
+msgstr ""
+
+#: includes/class-nwp-pismo-scan.php:306
+msgid "Sorry, you are not allowed to edit this post."
+msgstr ""
+
+#: includes/class-nwp-pismo-scan.php:419
+msgid "Invalid word."
+msgstr ""
+
+#: includes/class-nwp-pismo-widget.php:22
+msgid "Links for switching between Cyrillic and Latin."
+msgstr ""
+
+#: includes/class-nwp-pismo-widget.php:56
+msgid "Title:"
+msgstr ""
+
+#: includes/class-nwp-pismo-widget.php:60
+msgid "Style:"
+msgstr ""
+
+#: includes/load.php:14
+msgid ""
+"Nikolic Serbian Cyrillic and Latin requires the PHP mbstring extension. "
+"Please ask your host to enable it."
+msgstr ""
+
+#: assets/js/block.js:68
+msgid ""
+"Accent color (active direction, focus). Empty = the theme's main color."
+msgstr ""
+
+#: assets/js/dictionary.js:19
+msgid "Scanning…"
+msgstr ""
+
+#. translators: 1: posts scanned, 2: all posts
+#: assets/js/dictionary.js:45
+#, js-format
+msgid "Scanning… %1$d of %2$d"
+msgstr ""
+
+#: assets/js/dictionary.js:49
+msgid "Saving…"
+msgstr ""
+
+#: assets/js/editor.js:154
+msgid "Nothing to transliterate."
+msgstr ""
+
+#: assets/js/editor.js:185
+msgid "Transliterated to Latin. Use Undo to revert."
+msgstr ""
+
+#: assets/js/editor.js:185
+msgid "Transliterated to Cyrillic. Use Undo to revert."
+msgstr ""
+
+#: assets/js/editor.js:256
+msgid "Transliterate whole post to Cyrillic"
+msgstr ""
+
+#: assets/js/editor.js:262
+msgid "Transliterate whole post to Latin"
+msgstr ""
+
+#: assets/js/editor.js:333
+msgid "Undo decision"
+msgstr ""
+
+#: assets/js/editor.js:342
+msgid "Correct"
+msgstr ""
+
+#: assets/js/editor.js:348
+msgid "OK"
+msgstr ""
+
+#: assets/js/editor.js:362
+msgid "Cyrillic form"
+msgstr ""
+
+#: assets/js/editor.js:366
+msgid "Save"
+msgstr ""
+
+#: assets/js/editor.js:409
+msgid "Saved. The decision applies to the whole site."
+msgstr ""
+
+#: assets/js/editor.js:426
+msgid "This post is not in Serbian, so it is not transliterated."
+msgstr ""
+
+#: assets/js/editor.js:439 assets/js/editor.js:492
+msgid "All words are fine."
+msgstr ""
+
+#: assets/js/editor.js:442
+msgid "Only an administrator can save decisions."
+msgstr ""
+
+#: assets/js/editor.js:445
+msgid "Check: unknown words"
+msgstr ""
+
+#: assets/js/editor.js:446
+msgid ""
+"These words are not in the dictionary (names, typos, new words). This is how"
+" they will be written in Cyrillic."
+msgstr ""
+
+#: assets/js/editor.js:451
+msgid ""
+"English and foreign words, brands and names stay in Latin on the Cyrillic "
+"version too."
+msgstr ""
+
+#: assets/js/editor.js:455
+msgid "Your decisions"
+msgstr ""
+
+#: assets/js/editor.js:462
+msgid ""
+"Words in this post that the plugin is not sure about. Decisions apply to the"
+" whole site."
+msgstr ""
+
+#: assets/js/editor.js:463
+msgid "Check again"
+msgstr ""
+
+#: assets/js/editor.js:495
+msgid "1 word is not in the dictionary."
+msgstr ""
+
+#: assets/js/editor.js:495
+msgid "Words not in the dictionary:"
+msgstr ""
+
+#: assets/js/fonts.js:14
+msgid "Headings"
+msgstr ""
+
+#: assets/js/fonts.js:15
+msgid "Menu"
+msgstr ""
+
+#: assets/js/fonts.js:16
+msgid "Buttons"
+msgstr ""
+
+#: assets/js/fonts.js:124
+msgid "Loading the site…"
+msgstr ""
+
+#: assets/js/fonts.js:128
+msgid "The site could not be opened for checking."
+msgstr ""
+
+#: assets/js/fonts.js:149
+msgid ""
+"The theme uses the system fonts of the device: they support both scripts."
+msgstr ""
+
+#: assets/js/fonts.js:174
+msgid "Some fonts are missing letters."
+msgstr ""
+
+#: assets/js/fonts.js:176
+msgid ""
+"Some fonts could not be checked because they are not loaded on the home "
+"page."
+msgstr ""
+
+#: assets/js/fonts.js:178
+msgid "All fonts support both scripts."
+msgstr ""
+
+#: assets/js/media.js:78
+msgid "Use this image"
+msgstr ""
+
+#: assets/js/media.js:78
+msgid "Use this file"
+msgstr ""
+
+#: assets/js/tools.js:70
+msgid ""
+"This changes content in the database. Continue? (A backup copy of each post "
+"is kept.)"
+msgstr ""
+
+#: assets/js/tools.js:80
+msgid "Working…"
+msgstr ""
+
+#. translators: 1: posts done, 2: all posts
+#: assets/js/tools.js:111
+#, js-format
+msgid "Processed %1$d of %2$d…"
+msgstr ""
+
+#. translators: %d: number of posts
+#: assets/js/tools.js:118
+#, js-format
+msgid "Posts with a saved previous version: %d"
+msgstr ""
+
+#. translators: %d: number of posts
+#: assets/js/tools.js:119
+#, js-format
+msgid "Done. Restored: %d"
+msgstr ""
+
+#. translators: 1: posts checked, 2: posts that would change
+#: assets/js/tools.js:122
+#, js-format
+msgid "Checked %1$d, would change: %2$d"
+msgstr ""
+
+#. translators: 1: posts checked, 2: posts changed
+#: assets/js/tools.js:123
+#, js-format
+msgid "Done. Checked %1$d, changed: %2$d"
+msgstr ""
+
+#. translators: %s: titles of posts
+#: assets/js/tools.js:126
+#, js-format
+msgid "Skipped because someone is editing them: %s. Run it again later."
+msgstr ""
+
+#: assets/js/tools.js:182
+msgid "Imported. Reloading…"
+msgstr ""
+
+#: blocks/konvertor/block.json
+msgctxt "block title"
+msgid "Cyrillic ↔ Latin converter"
+msgstr ""
+
+#: blocks/konvertor/block.json
+msgctxt "block description"
+msgid "A converter where visitors paste text and get it in the other script."
+msgstr ""
+
+#: blocks/konvertor/block.json
+msgctxt "block keyword"
+msgid "konvertor"
+msgstr ""
+
+#: blocks/konvertor/block.json
+msgctxt "block keyword"
+msgid "preslovljavanje"
+msgstr ""
+
+#: blocks/konvertor/block.json
+msgctxt "block keyword"
+msgid "cirilica"
+msgstr ""
+
+#: blocks/konvertor/block.json
+msgctxt "block keyword"
+msgid "latinica"
+msgstr ""
+
+#: blocks/konvertor/block.json
+msgctxt "block keyword"
+msgid "конвертор"
+msgstr ""
+
+#: blocks/konvertor/block.json
+msgctxt "block keyword"
+msgid "converter"
+msgstr ""
+
+#: blocks/prekidac/block.json
+msgctxt "block title"
+msgid "Script switcher"
+msgstr ""
+
+#: blocks/prekidac/block.json
+msgctxt "block description"
+msgid "Switch between Cyrillic and Latin."
+msgstr ""
+
+#: blocks/prekidac/block.json
+msgctxt "block keyword"
+msgid "pismo"
+msgstr ""
+
+#: blocks/prekidac/block.json
+msgctxt "block keyword"
+msgid "ћирилица"
+msgstr ""
+
+#: blocks/prekidac/block.json
+msgctxt "block keyword"
+msgid "script"
+msgstr ""
+
+#: blocks/prekidac/block.json
+msgctxt "block keyword"
+msgid "language"
+msgstr ""

@@ -1,0 +1,33 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return array(
+'ej'=>'',
+'eja'=>'4,1215',
+'ejakulacija'=>'4',
+'ejakulat'=>'18',
+'ejakulatorni'=>'746',
+'ejakulirajući'=>'',
+'ejakuliran'=>'747',
+'ejakuliranje'=>'6',
+'ejakulirati'=>'1332',
+'ejakulisati'=>'1561',
+'ejbraham'=>'13,1230',
+'ejdelson'=>'7,1235',
+'ejdetski'=>'745',
+'ejds'=>'280',
+'ejdus'=>'3,1221',
+'ejekcija'=>'4',
+'ejekcioni'=>'745',
+'ejektiran'=>'747',
+'ejektiranje'=>'6',
+'ejektirati'=>'1332',
+'ejektiv'=>'8',
+'ejektivni'=>'746',
+'ejektor'=>'2',
+'ejektorski'=>'745',
+'ejmi'=>'124,1300',
+'ejpril'=>'16,1296',
+'ejr'=>'165,1163,1216',
+'ejup'=>'42,1314',
+'ejzenštajna'=>'4,1254'
+);

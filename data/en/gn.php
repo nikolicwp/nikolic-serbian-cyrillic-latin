@@ -1,0 +1,29 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+gnarl
+gnarled
+gnarlier
+gnarliest
+gnarling
+gnarls
+gnarly
+gnash
+gnashed
+gnashes
+gnashing
+gnat
+gnats
+gnaw
+gnawed
+gnawing
+gnaws
+gnc
+gneiss
+gnocchi
+gnome
+gnomes
+gnomish
+gnostic
+gnus
+';

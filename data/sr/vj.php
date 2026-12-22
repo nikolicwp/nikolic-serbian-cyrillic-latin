@@ -1,0 +1,37 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+vj
+vjakirev
+vjakireva
+vjačeslav
+vjačeslava
+vjedogonja
+vjeka
+vjekoslav
+vjekoslava
+vjekoslavu
+vjekov
+vjekova
+vjekove
+vjekovima
+vjenčanja
+vjenčanje
+vjerojatno
+vjerovao
+vjerovati
+vjerovatno
+vjeruj
+vjeruje
+vjerujem
+vjerujemo
+vjerujete
+vjeruješ
+vjerujte
+vjeruju
+vjetar
+vjetrove
+vjetrovi
+vjetrovima
+vještica
+';

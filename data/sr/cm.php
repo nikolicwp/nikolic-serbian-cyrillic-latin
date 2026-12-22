@@ -1,0 +1,29 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+cm
+cmakanja
+cmakanje
+cmakati
+cmače
+cmačete
+cmaču
+cmačući
+cmelić
+cmiljane
+cmiljanića
+cmiljanićem
+cmiljanović
+cmilje
+cmizdre
+cmizdri
+cmizdrim
+cmizdrio
+cmizdrite
+cmizdriš
+cmok
+cmokne
+cmoknem
+cmoknuti
+cms
+';

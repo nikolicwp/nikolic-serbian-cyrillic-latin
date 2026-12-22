@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "nwp-pismo/prekidac",
+	"title": "Script switcher",
+	"category": "widgets",
+	"description": "Switch between Cyrillic and Latin.",
+	"keywords": [ "pismo", "cirilica", "latinica", "ћирилица", "script", "language" ],
+	"textdomain": "nikolic-serbian-cyrillic-latin",
+	"attributes": {
+		"variant": {
+			"type": "string",
+			"default": "links"
+		}
+	},
+	"supports": {
+		"align": [ "left", "center", "right" ],
+		"html": false,
+		"typography": {
+			"fontSize": true
+		},
+		"color": {
+			"text": true,
+			"background": true
+		}
+	},
+	"editorScript": "nwp-pismo-block"
+}

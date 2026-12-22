@@ -1,0 +1,33 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+cjb
+cjelina
+cjeline
+cjelini
+cjelinom
+cjelinu
+cjeliva
+cjelivali
+cjelivamo
+cjelivanja
+cjelivanje
+cjelivanjem
+cjelivao
+cjelivati
+cjelivaše
+cjelokupan
+cjelokupna
+cjelokupne
+cjelokupni
+cjelokupno
+cjelokupnu
+cjelovit
+cjelovite
+cjeloviti
+cjelovitom
+cjepanice
+cjevaste
+cjevasto
+cjevčicama
+';

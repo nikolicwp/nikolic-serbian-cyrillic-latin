@@ -1,0 +1,29 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return array(
+'ijamatologija'=>'4',
+'ijatrogen'=>'747',
+'ijatrologija'=>'4',
+'ijatromehanika'=>'29',
+'ijačić'=>'437,1291',
+'ijedanput'=>'',
+'ijedni'=>'746',
+'ijekavac'=>'21,1220',
+'ijekavica'=>'25',
+'ijekavizacija'=>'4',
+'ijekavizam'=>'15',
+'ijekaviziran'=>'747',
+'ijekaviziranje'=>'6',
+'ijekavizirati'=>'1332',
+'ijekavizovan'=>'747',
+'ijekavizovanje'=>'6',
+'ijekavizovati'=>'1333',
+'ijekavičar'=>'11,1217',
+'ijekavski'=>'745',
+'ijekavština'=>'4',
+'iju'=>'',
+'ijuju'=>'',
+'ijujukan'=>'747',
+'ijujukanje'=>'6',
+'ijujukati'=>'1343'
+);

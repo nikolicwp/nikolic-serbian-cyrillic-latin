@@ -1,0 +1,29 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return array(
+'ućaren'=>'747',
+'ućariti'=>'1406',
+'ućeban'=>'747',
+'ućefleisan'=>'747',
+'ućefleisati'=>'1346',
+'ućerati'=>'1337',
+'ući'=>'1869',
+'ućorkiran'=>'747',
+'ućorkirati'=>'1337',
+'ućutati'=>'1466',
+'ućutkan'=>'747',
+'ućutkati'=>'1337',
+'ućutkavan'=>'747',
+'ućutkavanje'=>'6',
+'ućutkavati'=>'1336',
+'ućutkivan'=>'747',
+'ućutkivanje'=>'6',
+'ućutkivati'=>'1364',
+'ućutkujući'=>'750',
+'ućuškan'=>'747',
+'ućuškati'=>'1337',
+'ućuškavanje'=>'6',
+'ućuškavati'=>'1336',
+'ućušnut'=>'748',
+'ućušnuti'=>'1351'
+);

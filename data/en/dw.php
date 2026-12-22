@@ -1,0 +1,30 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+dwarf
+dwarfed
+dwarfing
+dwarfish
+dwarfism
+dwarfs
+dwarves
+dwayne
+dweeb
+dweebs
+dwell
+dweller
+dwellers
+dwelling
+dwellings
+dwells
+dwelt
+dwi
+dwight
+dwindle
+dwindled
+dwindles
+dwindling
+dwp
+dwyane
+dwyer
+';

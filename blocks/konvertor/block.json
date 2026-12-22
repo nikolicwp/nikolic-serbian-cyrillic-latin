@@ -1,0 +1,44 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "nwp-pismo/konvertor",
+	"title": "Cyrillic ↔ Latin converter",
+	"category": "widgets",
+	"description": "A converter where visitors paste text and get it in the other script.",
+	"keywords": [ "konvertor", "preslovljavanje", "cirilica", "latinica", "конвертор", "converter" ],
+	"textdomain": "nikolic-serbian-cyrillic-latin",
+	"attributes": {
+		"direction": {
+			"type": "string",
+			"default": "auto"
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"html": false,
+		"color": {
+			"text": true,
+			"background": true
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true
+		},
+		"spacing": {
+			"padding": true,
+			"margin": true
+		},
+		"__experimentalBorder": {
+			"color": true,
+			"radius": true,
+			"width": true,
+			"style": true
+		}
+	},
+	"editorScript": "nwp-pismo-block",
+	"editorStyle": "nwp-pismo-konvertor"
+}

@@ -1,0 +1,3903 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Nikolic Serbian Cyrillic and Latin 2.0.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nikolic-serbian-cyrillic-latin/\n"
+"POT-Creation-Date: 2026-12-15T06:47:19+00:00\n"
+"PO-Revision-Date: 2026-10-01T11:28:32+00:00\n"
+"Last-Translator: NikolicWP\n"
+"Language-Team: \n"
+"Language: sr_RS\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: nikolic-serbian-cyrillic-latin\n"
+
+#. Plugin Name of the plugin
+#: nikolic-serbian-cyrillic-latin.php
+msgid "Nikolic Serbian Cyrillic and Latin"
+msgstr "Nikolic Serbian Cyrillic and Latin"
+
+#. Description of the plugin
+#: nikolic-serbian-cyrillic-latin.php
+msgid ""
+"Serbian Cyrillic and Latin on the whole site: accurate transliteration "
+"(Serbian dictionary, exceptions), SEO-friendly URLs, script switcher, "
+"WooCommerce support and WordPress translations in Latin."
+msgstr ""
+"Ћирилица и латиница на целом сајту: прецизно пресловљавање (српски речник, "
+"изузеци), адресе погодне за SEO, прекидач писма, подршка за WooCommerce и "
+"преводи Вордпреса на латиници."
+
+#. Author of the plugin
+#: nikolic-serbian-cyrillic-latin.php
+msgid "NikolicWP"
+msgstr "NikolicWP"
+
+#. Author URI of the plugin
+#: nikolic-serbian-cyrillic-latin.php
+msgid "https://profiles.wordpress.org/nikolicwp/"
+msgstr "https://profiles.wordpress.org/nikolicwp/"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:32
+#: includes/class-nwp-pismo-admin-dictionary.php:308
+msgid "My dictionary"
+msgstr "Мој речник"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:33
+#: includes/class-nwp-pismo-admin-dictionary.php:346
+msgid "Check words on your site"
+msgstr "Провера речи на сајту"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:34
+#: includes/class-nwp-pismo-admin-dictionary.php:407
+msgid "Import / export (CSV)"
+msgstr "Увоз / извоз (CSV)"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:57
+msgid "Number of items per page:"
+msgstr "Број ставки по страници:"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:104
+#: includes/class-nwp-pismo-admin-dictionary.php:153
+#: includes/class-nwp-pismo-admin-dictionary.php:168
+#: includes/class-nwp-pismo-admin.php:539
+msgid "Sorry, you are not allowed to do that."
+msgstr "Нажалост, није вам дозвољено да то урадите."
+
+#: includes/class-nwp-pismo-admin-dictionary.php:194
+#: includes/class-nwp-pismo-admin.php:144
+msgid "Dictionary"
+msgstr "Речник"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:220
+msgid "The word is added. The site is updated."
+msgstr "Реч је додата. Сајт је освежен."
+
+#: includes/class-nwp-pismo-admin-dictionary.php:221
+msgid "The word is changed. The site is updated."
+msgstr "Реч је измењена. Сајт је освежен."
+
+#. translators: %d: number of words
+#: includes/class-nwp-pismo-admin-dictionary.php:223
+#, php-format
+msgid "%d word deleted."
+msgid_plural "%d words deleted."
+msgstr[0] "Избрисана је %d реч."
+msgstr[1] "Избрисане су %d речи."
+msgstr[2] "Избрисано је %d речи."
+
+#. translators: %d: number of words
+#: includes/class-nwp-pismo-admin-dictionary.php:225
+#, php-format
+msgid "Decision saved for %d word. The site is updated."
+msgid_plural "Decision saved for %d words. The site is updated."
+msgstr[0] "Одлука је сачувана за %d реч. Сајт је освежен."
+msgstr[1] "Одлука је сачувана за %d речи. Сајт је освежен."
+msgstr[2] "Одлука је сачувана за %d речи. Сајт је освежен."
+
+#. translators: 1: imported words, 2: skipped words
+#: includes/class-nwp-pismo-admin-dictionary.php:227
+#, php-format
+msgid "Imported: %1$d, skipped: %2$d"
+msgstr "Увезено: %1$d, прескочено: %2$d"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:230
+#: includes/class-nwp-pismo-dictionary.php:175
+msgid "Choose what to do with the word."
+msgstr "Изаберите шта да се ради са речју."
+
+#: includes/class-nwp-pismo-admin-dictionary.php:231
+#: includes/class-nwp-pismo-dictionary.php:178
+msgid "Enter one word (a name of several words only as a protected name)."
+msgstr "Унесите једну реч (назив од више речи само као заштићен назив)."
+
+#: includes/class-nwp-pismo-admin-dictionary.php:232
+#: includes/class-nwp-pismo-dictionary.php:185
+#: includes/class-nwp-pismo-scan.php:442
+msgid "Enter the Cyrillic form."
+msgstr "Упишите ћирилични облик."
+
+#: includes/class-nwp-pismo-admin-dictionary.php:233
+#: includes/class-nwp-pismo-dictionary.php:381
+msgid "No valid rows found. Expected columns: word, type, cyrillic."
+msgstr "Нема исправних редова. Очекиване колоне: реч, врста, ћирилица."
+
+#: includes/class-nwp-pismo-admin-dictionary.php:234 assets/js/tools.js:167
+msgid "Choose a file first."
+msgstr "Прво изаберите датотеку."
+
+#: includes/class-nwp-pismo-admin-dictionary.php:269
+msgid "Edit word"
+msgstr "Измени реч"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:269
+msgid "Add a word"
+msgstr "Додај реч"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:270
+msgid ""
+"Your decisions about words, used on the whole site: exceptions (how a Latin "
+"word is written in Cyrillic), words that stay in Latin, names that are never"
+" transliterated and words you checked."
+msgstr ""
+"Ваше одлуке о речима, важе на целом сајту: изузеци (како се реч са латинице "
+"пише ћирилицом), речи које остају латиницом, називи који се никад не "
+"пресловљавају и речи које сте проверили."
+
+#: includes/class-nwp-pismo-admin-dictionary.php:279
+#: includes/class-nwp-pismo-list-scan.php:139
+#: includes/class-nwp-pismo-list-words.php:120
+msgid "Word"
+msgstr "Реч"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:280
+msgid "e.g. Nikolic"
+msgstr "нпр. Nikolic"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:283
+msgid "What to do"
+msgstr "Шта урадити"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:285
+msgid "Exception: write it in Cyrillic like this"
+msgstr "Изузетак: ћирилицом пиши овако"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:286
+#: includes/class-nwp-pismo-list-words.php:52
+msgid "Stays in Latin"
+msgstr "Остаје латиницом"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:287
+msgid "Protected name (exact, may have several words)"
+msgstr "Заштићен назив (тачно тако, може више речи)"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:288
+msgid "Checked: correct as it is"
+msgstr "Проверено: исправно је овако"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:292
+#: includes/class-nwp-pismo-admin-settings.php:275
+#: includes/class-nwp-pismo-admin-settings.php:323
+#: includes/class-nwp-pismo-admin-tools.php:79
+msgid "Cyrillic"
+msgstr "Ћирилица"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:293
+msgid "e.g. Николић"
+msgstr "нпр. Николић"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:294
+msgid "Only for an exception: how the word is written in Cyrillic."
+msgstr "Само за изузетак: како се реч пише ћирилицом."
+
+#: includes/class-nwp-pismo-admin-dictionary.php:297
+msgid "Update"
+msgstr "Ажурирај"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:297
+msgid "Add"
+msgstr "Додај"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:299 assets/js/editor.js:369
+msgid "Cancel"
+msgstr "Откажи"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:312
+msgid "Search the dictionary"
+msgstr "Претрага речника"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:349
+msgid ""
+"Scans all published content, menus, categories and the home page (theme "
+"texts) and lists Latin words that are not in the Serbian dictionary: words "
+"that will be transliterated although unknown (names, typos, words without "
+"diacritics) and words that stay in Latin (English and foreign words)."
+msgstr ""
+"Претражује сав објављени садржај, изборнике, категорије и почетну страницу "
+"(текстове теме) и приказује латиничне речи којих нема у српском речнику: "
+"непознате речи које се пресловљавају (имена, грешке у куцању, речи без "
+"квачица) и речи које остају на латиници (енглеске и стране речи)."
+
+#: includes/class-nwp-pismo-admin-dictionary.php:351
+msgid "Decide once per word. The site is updated immediately."
+msgstr "За сваку реч одлучујете једном. Сајт се одмах мења."
+
+#: includes/class-nwp-pismo-admin-dictionary.php:355
+msgid "Scan again"
+msgstr "Провери поново"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:355
+msgid "Scan the site"
+msgstr "Претражи сајт"
+
+#. translators: 1: date and time, 2: number of words
+#: includes/class-nwp-pismo-admin-dictionary.php:360
+#, php-format
+msgid "Last scan: %1$s · words to review: %2$d"
+msgstr "Последња провера: %1$s · речи за проверу: %2$d"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:372
+msgid "Search words"
+msgstr "Претражи речи"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:375
+msgid ""
+"Words found in the Serbian dictionary are not listed. They are always "
+"transliterated correctly. \"It is correct\" marks a word you checked (a "
+"name, a new word): it moves to My decisions and is not offered again. The "
+"result is saved, so the list is here the next time you open this page."
+msgstr ""
+"Речи из српског речника се не приказују. Оне се увек тачно пресловљавају. "
+"„Исправно је“ означава реч коју сте проверили (име, нова реч): прелази у "
+"Моје одлуке и више се не нуди. Резултат се чува, па је списак ту и следећи "
+"пут када отворите ову страницу."
+
+#: includes/class-nwp-pismo-admin-dictionary.php:395
+msgid "Home page, menu or categories"
+msgstr "Почетна страница, изборник или категорије"
+
+#. translators: %d: number of places
+#: includes/class-nwp-pismo-admin-dictionary.php:399
+#, php-format
+msgid "Placeholder text (Lorem ipsum) found in %d places."
+msgstr "Пробни текст (Lorem ipsum) пронађен је на %d места."
+
+#. translators: %d: number of places
+#: includes/class-nwp-pismo-admin-dictionary.php:399
+msgid ""
+"It stays in Latin and is not listed below. Replace it with your own text "
+"before the site goes live:"
+msgstr ""
+"Остаје латиницом и није приказан испод. Замените га својим текстом пре него "
+"што сајт пустите у рад:"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:408
+msgid ""
+"A CSV file opens in Excel or Google Sheets. Columns: word, type, cyrillic. "
+"Types: izuzetak (exception), latinica (stays in Latin), zasticen (protected "
+"name), provereno (checked). Lines like \"Nikolic = Николић\" are also "
+"accepted."
+msgstr ""
+"CSV датотека се отвара у Excel-у или Google Sheets-у. Колоне: реч, врста, "
+"ћирилица. Врсте: izuzetak (изузетак), latinica (остаје латиницом), zasticen "
+"(заштићен назив), provereno (проверено). Прихватају се и редови као „Nikolic"
+" = Николић“."
+
+#: includes/class-nwp-pismo-admin-dictionary.php:412
+msgid "Download CSV"
+msgstr "Преузми CSV"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:414
+#: includes/class-nwp-pismo-admin-dictionary.php:423
+#: includes/class-nwp-pismo-admin-tools.php:110
+msgid "Import"
+msgstr "Увези"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:419
+msgid "CSV file to import"
+msgstr "CSV датотека за увоз"
+
+#: includes/class-nwp-pismo-admin-dictionary.php:422
+msgid "Replace the whole dictionary (otherwise the file is added)"
+msgstr "Замени цео речник (иначе се датотека додаје)"
+
+#: includes/class-nwp-pismo-admin-help.php:40
+msgid "1. Quick start"
+msgstr "1. Брзи почетак"
+
+#: includes/class-nwp-pismo-admin-help.php:42
+msgid ""
+"Cyrillic and Latin → Settings: choose the basics and click \"Save Changes\"."
+" Until the first save nothing on the site changes."
+msgstr ""
+"Ћирилица и латиница → Подешавања: изаберите основно и притисните „Сачувај "
+"измене“. До првог чувања на сајту се ништа не мења."
+
+#: includes/class-nwp-pismo-admin-help.php:43
+msgid ""
+"The floating switcher is on from the start, at the bottom left: move it or "
+"turn it off in Settings. Other ways to show a switcher: Appearance → Menus "
+"(the \"Script switcher\" box, also in the Customizer), the \"Script "
+"switcher\" block or the widget."
+msgstr ""
+"Плутајући прекидач је укључен од почетка, доле лево: преместите га или "
+"искључите у Подешавањима. Други начини да прикажете прекидач: Изглед → "
+"Изборници (оквир „Прекидач писма“, и у Прилагођивачу), блок „Прекидач писма“"
+" или виџет."
+
+#: includes/class-nwp-pismo-admin-help.php:44
+msgid ""
+"Cyrillic and Latin → Dictionary → Check words on your site: click \"Scan the"
+" site\" and decide about unknown words (only needed for content written in "
+"Latin)."
+msgstr ""
+"Ћирилица и латиница → Речник → Провера речи на сајту: притисните „Претражи "
+"сајт“ и одлучите о непознатим речима (потребно само за садржај писан "
+"латиницом)."
+
+#: includes/class-nwp-pismo-admin-help.php:45
+msgid ""
+"Cyrillic and Latin → Tools: click \"Check fonts\" to make sure your theme "
+"fonts support both scripts."
+msgstr ""
+"Ћирилица и латиница → Алати: притисните „Провера словних ликова“ да бисте "
+"проверили да словни ликови теме имају оба писма."
+
+#: includes/class-nwp-pismo-admin-help.php:49
+msgid "Works with any theme."
+msgstr "Ради са сваком темом."
+
+#: includes/class-nwp-pismo-admin-help.php:51
+msgid ""
+"Fully tested on both scripts with Blocksy, Astra, Hello Elementor (with "
+"Elementor) and Twenty Twenty-Five (block theme: add the \"Script switcher\" "
+"block to the Navigation block): menus, footer, blog, search, WooCommerce "
+"shop, cart, checkout and My account, Customizer and Site Editor."
+msgstr ""
+"Потпуно тестирано на оба писма са темама Blocksy, Astra, Hello Elementor (уз"
+" Elementor) и Twenty Twenty-Five (тема са блоковима: у блок Навигација "
+"додајте блок „Прекидач писма“): изборници, подножје, блог, претрага, "
+"WooCommerce продавница, корпа, наплата и Мој налог, Прилагођивач и Уређивач "
+"сајта."
+
+#: includes/class-nwp-pismo-admin-help.php:56
+msgid ""
+"Custom post types and fields (Meta Box Custom Post Type, Advanced Custom "
+"Fields): everything follows the visitor's script on the site and in the REST"
+" API. A Cyrillic post type or taxonomy slug gets a Latin address (the old "
+"one redirects, see Tools → Page addresses → Address bases)."
+msgstr ""
+"Прилагођене врсте садржаја и поља (Meta Box Custom Post Type, Advanced "
+"Custom Fields): све прати писмо посетиоца на сајту и у REST API-ју. "
+"Ћирилични slug врсте садржаја или таксономије добија латиничну адресу (стара"
+" преусмерава, види Алати → Адресе страница → Основе адреса)."
+
+#: includes/class-nwp-pismo-admin-help.php:58
+msgid ""
+"\"Transliterate stored content\" can convert ACF text fields too, and "
+"\"Check words\" reads them. Field groups and post type settings are never "
+"changed."
+msgstr ""
+"„Преслови сачувани садржај“ може да преслови и ACF текстуална поља, а "
+"„Провери речи“ их чита. Групе поља и подешавања врста садржаја се никад не "
+"мењају."
+
+#: includes/class-nwp-pismo-admin-help.php:62
+msgid "2. How it works"
+msgstr "2. Како ради"
+
+#. translators: %s: URL prefix such as /lat
+#: includes/class-nwp-pismo-admin-help.php:67
+#, php-format
+msgid ""
+"Your content stays as you wrote it. The other script is created "
+"automatically when a page is shown, at its own address (%s…), which Google "
+"indexes as a separate language version (hreflang)."
+msgstr ""
+"Ваш садржај остаје онако како сте га написали. Друго писмо се прави "
+"аутоматски при приказу странице, на посебној адреси (%s…), коју Гугл "
+"индексира као посебну језичку верзију (hreflang)."
+
+#: includes/class-nwp-pismo-admin-help.php:70
+msgid ""
+"Cyrillic → Latin is always 100% correct. Latin → Cyrillic uses rules, the "
+"Serbian dictionary (3,200,000+ word forms) and your exceptions; English and "
+"foreign words stay in Latin."
+msgstr ""
+"Ћирилица → латиница је увек 100% тачна. Латиница → ћирилица користи правила,"
+" српски речник (преко 3.200.000 облика речи) и ваше изузетке, а енглеске и "
+"стране речи остају на латиници."
+
+#: includes/class-nwp-pismo-admin-help.php:73
+msgid ""
+"Sport and fitness: the dictionary knows exercises with and without weights "
+"(čučanj, potisak, mrtvo dizanje, sklekovi, zgibovi, nathvat), equipment, "
+"muscles, supplements and sports, also the words trainers write as they sound"
+" (dedlift, benč, strečing, superserija)."
+msgstr ""
+"Спорт и фитнес: речник зна вежбе са теговима и без њих (чучањ, потисак, "
+"мртво дизање, склекови, згибови, натхват), справе, мишиће, суплементе и "
+"спортове, и речи које тренери пишу по изговору (дедлифт, бенч, стречинг, "
+"суперсерија)."
+
+#: includes/class-nwp-pismo-admin-help.php:75
+msgid ""
+"English names of exercises stay in Latin as a whole (hip thrust, biceps "
+"curl, Romanian deadlift, farmer walk), and so do AMRAP, EMOM, WOD, HIIT and "
+"a personal record (novi PR na čučnju)."
+msgstr ""
+"Енглески називи вежби остају латиницом као целина (hip thrust, biceps curl, "
+"Romanian deadlift, farmer walk), као и AMRAP, EMOM, WOD, HIIT и лични рекорд"
+" (нови PR на чучњу)."
+
+#: includes/class-nwp-pismo-admin-help.php:78
+msgid ""
+"A Serbian case ending after a hyphen is written in the script of the text, "
+"as the Serbian orthography asks: iPhone-а, SMS-ом and hip thrust-у on the "
+"Cyrillic version, iPhone-a on the Latin one."
+msgstr ""
+"Српски падежни наставак после цртице пише се писмом текста, како тражи "
+"Правопис: iPhone-а, SMS-ом и hip thrust-у на ћириличној верзији, iPhone-a на"
+" латиничној."
+
+#: includes/class-nwp-pismo-admin-help.php:79
+msgid ""
+"Texts of WordPress, WooCommerce, the theme and plugins (Serbian translation)"
+" appear in Latin on the Latin version and in Cyrillic on the Cyrillic "
+"version. The \"Srpski prevod na latinici\" plugin is not needed."
+msgstr ""
+"Текстови Вордпреса, WooCommerce-а, теме и додатака (српски превод) приказују"
+" се на латиници на латиничној верзији и на ћирилици на ћириличној. Додатак "
+"„Српски превод на латиници“ није потребан."
+
+#: includes/class-nwp-pismo-admin-help.php:80
+msgid ""
+"Search finds content in both scripts, and a returning visitor sees the "
+"script they chose last time."
+msgstr ""
+"Претрага проналази садржај на оба писма, а посетилац који се врати види "
+"писмо које је последњи пут изабрао."
+
+#: includes/class-nwp-pismo-admin-help.php:81
+msgid ""
+"Page builders (Elementor, Divi, Beaver Builder, Bricks, Oxygen, Breakdance, "
+"WPBakery, Flatsome …) and the Customizer: their editors are never "
+"transliterated, so the text you edit is saved exactly as you wrote it."
+msgstr ""
+"Конструктори страница (Elementor, Divi, Beaver Builder, Bricks, Oxygen, "
+"Breakdance, WPBakery, Flatsome …) и Прилагођивач: њихови уређивачи се никад "
+"не пресловљавају, па се текст који мењате чува тачно онако како сте га "
+"написали."
+
+#: includes/class-nwp-pismo-admin-help.php:82
+msgid ""
+"Tools → Site Health shows whether the plugin has everything it needs and "
+"warns if another transliteration plugin is active."
+msgstr ""
+"Алатке → Здравље сајта показује да ли додатак има све што му треба и "
+"упозорава ако је укључен још неки додатак за пресловљавање."
+
+#: includes/class-nwp-pismo-admin-help.php:85
+msgid "Page addresses (URL) and email addresses"
+msgstr "Адресе страница (URL) и адресе е-поште"
+
+#: includes/class-nwp-pismo-admin-help.php:86
+msgid ""
+"In this plugin \"addresses\" always means web addresses of pages (URL): the "
+"part after the domain, e.g. sajt.rs/usluge/."
+msgstr ""
+"У овом додатку „адресе“ увек значе веб адресе страница (URL): део после "
+"домена, нпр. sajt.rs/usluge/."
+
+#: includes/class-nwp-pismo-admin-help.php:88
+msgid ""
+"Where to change them: Tools → Page addresses (URL). There you also see how "
+"many addresses are still in Cyrillic and how many old addresses redirect, "
+"and you can restore the previous addresses."
+msgstr ""
+"Где се мењају: Алати → Адресе страница (URL). Ту видите и колико адреса је "
+"још на ћирилици и колико старих адреса преусмерава, и можете вратити старе "
+"адресе."
+
+#: includes/class-nwp-pismo-admin-help.php:89
+msgid "3. Switcher"
+msgstr "3. Прекидач"
+
+#: includes/class-nwp-pismo-admin-help.php:91
+msgid "Floating button:"
+msgstr "Плутајуће дугме:"
+
+#: includes/class-nwp-pismo-admin-help.php:91
+msgid ""
+"Settings → Floating switcher (position, look, hide on phones or computers; "
+"\"Off\" removes it). On from the start, at the bottom left. Its colors come "
+"from the theme."
+msgstr ""
+"Подешавања → Плутајући прекидач (положај, изглед, сакривање на телефонима "
+"или рачунарима; „Искључен“ га уклања). Укључен је од почетка, доле лево. "
+"Боје узима из теме."
+
+#: includes/class-nwp-pismo-admin-help.php:92
+msgid "Floating button and bars at the bottom:"
+msgstr "Плутајуће дугме и траке на дну:"
+
+#: includes/class-nwp-pismo-admin-help.php:94
+msgid ""
+"a cookie notice or a shortcuts bar (e.g. in Blocksy) no longer covers the "
+"switcher, nor the switcher them: with \"Move above bars and windows at the "
+"bottom of the screen\" it stands just above them and goes back down when "
+"they close."
+msgstr ""
+"обавештење о колачићима или трака пречица (нпр. у Blocksy-ју) више не "
+"прекрива прекидач, нити прекидач њих: уз „Помери изнад трака и прозора на "
+"дну екрана“ стоји тачно изнад њих и враћа се доле кад се затворе."
+
+#: includes/class-nwp-pismo-admin-help.php:96
+msgid ""
+"At the end of the page it also moves clear of the texts and links of the "
+"footer."
+msgstr "На крају странице се склања и са текстова и веза подножја."
+
+#: includes/class-nwp-pismo-admin-help.php:98
+msgid ""
+"The distance from the bottom can be set separately for computers and phones,"
+" and \"Middle of the left / right edge\" keeps it away from the bottom "
+"altogether."
+msgstr ""
+"Размак од дна се подешава посебно за рачунар и телефон, а „Средина леве / "
+"десне ивице“ га потпуно склања са дна."
+
+#: includes/class-nwp-pismo-admin-help.php:101
+msgid "Menu:"
+msgstr "Изборник:"
+
+#: includes/class-nwp-pismo-admin-help.php:101
+msgid ""
+"Appearance → Menus → Custom link with URL #pismo (toggles), #pismo-lat or "
+"#pismo-cir."
+msgstr ""
+"Изглед → Изборници → Прилагођена веза са адресом #pismo (пребацује), #pismo-"
+"lat или #pismo-cir."
+
+#: includes/class-nwp-pismo-admin-help.php:102
+msgid "Block:"
+msgstr "Блок:"
+
+#: includes/class-nwp-pismo-admin-help.php:102
+msgid "add the \"Script switcher\" block anywhere (header, footer, sidebar)."
+msgstr ""
+"додајте блок „Прекидач писма“ било где (заглавље, подножје, бочна трака)."
+
+#: includes/class-nwp-pismo-admin-help.php:103
+msgid "Elementor and Bricks:"
+msgstr "Elementor и Bricks:"
+
+#: includes/class-nwp-pismo-admin-help.php:103
+msgid ""
+"the \"Script switcher (Cyrillic and Latin)\" widget (Elementor, category "
+"NikolicWP) or element (Bricks), with style, separator and alignment; labels "
+"and colours come from Settings → Switcher."
+msgstr ""
+"виџет (Elementor, категорија NikolicWP) или елемент (Bricks) „Прекидач писма"
+" (Ћирилица и латиница)“, са стилом, раздвајачем и поравнањем; називи и боје "
+"долазе из Подешавања → Прекидач."
+
+#: includes/class-nwp-pismo-admin-help.php:104
+msgid "Shortcode:"
+msgstr "Кратки код:"
+
+#: includes/class-nwp-pismo-admin-help.php:105
+msgid "Link:"
+msgstr "Веза:"
+
+#: includes/class-nwp-pismo-admin-help.php:105
+msgid "add ?nwp_pismo=lat or ?nwp_pismo=cir to any address."
+msgstr "додајте ?nwp_pismo=lat или ?nwp_pismo=cir на било коју адресу."
+
+#: includes/class-nwp-pismo-admin-help.php:108
+msgid "Converter for visitors"
+msgstr "Конвертор за посетиоце"
+
+#: includes/class-nwp-pismo-admin-help.php:109
+msgid ""
+"Add the block \"Cyrillic ↔ Latin converter\" or the shortcode "
+"[nwp_pismo_konvertor] to any page: visitors paste text and get it in the "
+"other script, with the same dictionary as the site. Optional: smer=\"cir\" "
+"or smer=\"lat\" for a fixed direction."
+msgstr ""
+"Додајте блок „Конвертор ћирилица ↔ латиница“ или кратки код "
+"[nwp_pismo_konvertor] на било коју страницу: посетиоци налепе текст и добију"
+" га на другом писму, са истим речником као сајт. По жељи: smer=\"cir\" или "
+"smer=\"lat\" за стални смер."
+
+#: includes/class-nwp-pismo-admin-help.php:112
+msgid ""
+"The converter takes the look of your theme: its buttons, fields and text "
+"size."
+msgstr "Конвертор има изглед ваше теме: њена дугмад, поља и величину слова."
+
+#: includes/class-nwp-pismo-admin-help.php:114
+msgid ""
+"Shortcode options: boja=\"#c0392b\" sets your own accent color, primer=\"0\""
+" hides \"Try an example\". The block has the same options, plus colors, font"
+" size, spacing and border in its Styles tab."
+msgstr ""
+"Могућности кратког кода: boja=\"#c0392b\" поставља вашу боју нагласка, "
+"primer=\"0\" сакрива „Испробајте пример“. Блок има исте могућности, а у "
+"картици Стилови још боје, величину слова, размаке и ивицу."
+
+#: includes/class-nwp-pismo-admin-help.php:117
+msgid ""
+"\"Try an example\" fills in sample texts (brands and apps, a shop text, a "
+"text without diacritics) and under the result the visitor sees which words "
+"stayed in Latin and why. This makes a ready-made \"try before you buy\" "
+"page: put the shortcode on a public page of your site."
+msgstr ""
+"„Испробајте пример“ уписује пробне текстове (брендови и апликације, текст "
+"продавнице, текст без квачица), а испод резултата посетилац види које су "
+"речи остале латиницом и зашто. Тако добијате готову страницу „испробај пре "
+"куповине“: ставите кратки код на јавну страницу сајта."
+
+#: includes/class-nwp-pismo-admin-help.php:118
+msgid "4. Controlling transliteration"
+msgstr "4. Контрола пресловљавања"
+
+#: includes/class-nwp-pismo-admin-help.php:120
+msgid ""
+"My dictionary: add a word and choose what to do with it, e.g. Nikolic → "
+"exception → Николић. The list shows how every word is written on the site "
+"now."
+msgstr ""
+"Мој речник: додајте реч и изаберите шта да се уради с њом, нпр. Николић → "
+"изузетак → Николић. Листа показује како се свака реч сада пише на сајту."
+
+#: includes/class-nwp-pismo-admin-help.php:121
+msgid "Settings → Words that stay in Latin: brands and foreign words."
+msgstr "Подешавања → Речи које остају на латиници: брендови и стране речи."
+
+#: includes/class-nwp-pismo-admin-help.php:124
+msgid ""
+"Foreign names are built in: about 500 brands, apps, companies and products "
+"stay in Latin with their case forms (or are written by pronunciation: "
+"Settings → Script → Foreign names)."
+msgstr ""
+"Страни називи су уграђени: око 500 брендова, апликација, компанија и "
+"производа остаје латиницом са падежним облицима (или се пише по изговору: "
+"Подешавања → Писмо → Страни називи)."
+
+#: includes/class-nwp-pismo-admin-help.php:126
+msgid ""
+"About 460 names of people, cities, clubs, car models and dishes plus 480 "
+"multi-word names are written as Serbian texts write them (Barcelona → "
+"Барселона, Octavia → Октавија, Real Madrid → Реал Мадрид, Air Serbia stays)."
+msgstr ""
+"Око 460 имена људи, градова, клубова, модела аутомобила и јела и 480 "
+"вишечланих назива пише се онако како их пишу српски текстови (Barcelona → "
+"Барселона, Octavia → Октавија, Real Madrid → Реал Мадрид, Air Serbia "
+"остаје)."
+
+#: includes/class-nwp-pismo-admin-help.php:129
+msgid "never transliterated."
+msgstr "никад се не пресловљава."
+
+#: includes/class-nwp-pismo-admin-help.php:130
+msgid "different text for each script."
+msgstr "различит текст за свако писмо."
+
+#: includes/class-nwp-pismo-admin-help.php:131
+msgid "content shown only in one script."
+msgstr "садржај видљив само на једном писму."
+
+#: includes/class-nwp-pismo-admin-help.php:132
+msgid ""
+"Scripts, styles, code examples, text typed into fields, templates of scripts"
+" (template) and text drawn inside SVG images are never transliterated. For a"
+" logo or drawing with text, upload a version for each script in the Media "
+"Library."
+msgstr ""
+"Скрипте, стилови, примери кода, текст уписан у поља, шаблони скрипти "
+"(template) и текст нацртан у SVG сликама се никад не пресловљавају. За "
+"логотип или цртеж са текстом отпремите верзију за свако писмо у Библиотеци "
+"медија."
+
+#: includes/class-nwp-pismo-admin-help.php:133
+msgid ""
+"Block editor: Advanced → Additional CSS class \"nwp-pismo-skip\" keeps a "
+"block unchanged."
+msgstr ""
+"Уређивач блокова: Напредно → Додатна CSS класа „nwp-pismo-skip“ оставља блок"
+" непромењен."
+
+#: includes/class-nwp-pismo-admin-help.php:136
+msgid ""
+"The \"Cyrillic and Latin\" box on a post, page or product: \"Do not "
+"transliterate this page\" shows it as written on both versions."
+msgstr ""
+"Оквир „Ћирилица и латиница“ на чланку, страници или производу: „Не "
+"пресловљавај ову страницу“ приказује је како је написана на обе верзије."
+
+#: includes/class-nwp-pismo-admin-help.php:138
+msgid ""
+"Your own title, excerpt and meta description for the Cyrillic and the Latin "
+"version replace the automatic text on that page (page title, heading, Open "
+"Graph, Yoast SEO / Rank Math / SEOPress / AIOSEO description), for SEO-"
+"critical pages."
+msgstr ""
+"Сопствени наслов, одломак и мета опис за ћириличну и латиничну верзију "
+"замењују аутоматски текст на тој страници (наслов странице, наслов, Open "
+"Graph, Yoast SEO / Rank Math / SEOPress / AIOSEO опис), за SEO-важне "
+"странице."
+
+#: includes/class-nwp-pismo-admin-help.php:141
+msgid ""
+"Settings → Comments and reviews: transliterate them, convert only Cyrillic →"
+" Latin, or show them exactly as the visitor wrote them."
+msgstr ""
+"Подешавања → Коментари и рецензије: пресловљавајте их, претварајте само "
+"ћирилицу → латиницу, или их прикажите тачно како их је посетилац написао."
+
+#: includes/class-nwp-pismo-admin-help.php:142
+msgid ""
+"Block editor toolbar: the \"Ћ/L\" button converts the selected blocks; the ⋮"
+" menu has \"Transliterate whole post\"."
+msgstr ""
+"Трака са алаткама уређивача блокова: дугме „Ћ/L“ пресловљава изабране "
+"блокове, а изборник ⋮ има „Преслови цео чланак“."
+
+#: includes/class-nwp-pismo-admin-help.php:143
+msgid ""
+"While you write, the \"Check words\" panel in the block editor (icon ЋL in "
+"the top bar, also shown before publishing) lists the words of that post the "
+"plugin is not sure about, and you decide with one click."
+msgstr ""
+"Док пишете, панел „Провера речи“ у уређивачу блокова (иконица ЋL горе десно,"
+" приказује се и пре објављивања) наводи речи тог чланка у које додатак није "
+"сигуран, а ви одлучујете једним притиском."
+
+#: includes/class-nwp-pismo-admin-help.php:146
+msgid ""
+"Images with text (banners, product images with a label) and files (a price "
+"list or a catalogue in PDF) can have a version for each script: \"Image and "
+"file versions per script in the Media Library\" is on from the start "
+"(Settings → Content, store and emails)."
+msgstr ""
+"Слике са текстом (банери, слике производа са натписом) и датотеке (ценовник "
+"или каталог у PDF-у) могу имати верзију за свако писмо: „Верзије слика и "
+"датотека по писму у медијској библиотеци“ је укључено од почетка (Подешавања"
+" → Садржај, продавница и е-пошта)."
+
+#: includes/class-nwp-pismo-admin-help.php:148
+msgid ""
+"Then open the item in the Media Library, choose its script (\"Cyrillic "
+"version\" or \"Latin version\") and pick the version for the other script. "
+"The pairing is saved on both, the partner gets the other script, and the "
+"right one is shown everywhere on each version of the site, links to files "
+"included."
+msgstr ""
+"Затим отворите ставку у медијској библиотеци, изаберите њено писмо "
+"(„Ћирилична верзија“ или „Латинична верзија“) и изаберите верзију за друго "
+"писмо. Пар се чува на обе, друга ставка добија друго писмо, а права се "
+"приказује свуда на свакој верзији сајта, и у везама ка датотекама."
+
+#: includes/class-nwp-pismo-admin-help.php:150
+msgid ""
+"A pair without a chosen script does nothing: the fields show it in red and "
+"the dashboard lists it. Items without a mark are shown as they are."
+msgstr ""
+"Пар без изабраног писма не ради ништа: поља га означавају црвено, а Преглед "
+"га наводи. Ставке без ознаке приказују се какве јесу."
+
+#: includes/class-nwp-pismo-admin-help.php:155
+msgid "5. WooCommerce"
+msgstr "5. WooCommerce"
+
+#: includes/class-nwp-pismo-admin-help.php:157
+msgid ""
+"Shop, cart, checkout (classic and block) and AJAX updates follow the "
+"visitor's script."
+msgstr ""
+"Продавница, корпа, наплата (класична и блок) и AJAX освежавања прате писмо "
+"посетиоца."
+
+#: includes/class-nwp-pismo-admin-help.php:158
+msgid ""
+"The script is saved with each order, so customer emails (also those sent "
+"later from the dashboard) are in the customer's script."
+msgstr ""
+"Писмо се чува уз сваку поруџбину, па је е-пошта купцу (и она послата касније"
+" из контролне табле) на писму купца."
+
+#: includes/class-nwp-pismo-admin-help.php:159
+msgid "Product search finds products in both scripts."
+msgstr "Претрага производа проналази производе на оба писма."
+
+#: includes/class-nwp-pismo-admin-help.php:160
+msgid ""
+"After paying on the bank's page (NestPay / Banca Intesa, PayPal …) the "
+"customer returns to the page in their own script, and messages such as "
+"\"payment declined\" are not lost."
+msgstr ""
+"После плаћања на страници банке (NestPay / Banca Intesa, PayPal …) купац се "
+"враћа на страницу на свом писму, а поруке као „плаћање одбијено“ се не губе."
+
+#: includes/class-nwp-pismo-admin-help.php:161
+msgid ""
+"Cart and Checkout blocks and the mini cart get product names, variations and"
+" messages in the visitor's script directly from the server (Store API)."
+msgstr ""
+"Блокови Корпа и Наплата и мини корпа добијају називе производа, варијације и"
+" поруке на писму посетиоца директно са сервера (Store API)."
+
+#: includes/class-nwp-pismo-admin-help.php:162
+msgid ""
+"PDF invoices and packing slips (PDF Invoices & Packing Slips for "
+"WooCommerce) are in the customer's script, like the emails."
+msgstr ""
+"PDF рачуни и отпремнице (PDF Invoices & Packing Slips for WooCommerce) су на"
+" писму купца, као и е-пошта."
+
+#: includes/class-nwp-pismo-admin-help.php:165
+msgid "Emails"
+msgstr "Е-пошта"
+
+#: includes/class-nwp-pismo-admin-help.php:167
+msgid ""
+"Emails to visitors (contact form confirmations, registration, password "
+"reset) are sent in the script the visitor used on the site. It works with "
+"every form plugin that sends mail the standard WordPress way."
+msgstr ""
+"Е-пошта посетиоцима (потврде контакт образаца, регистрација, промена "
+"лозинке) шаље се на писму које је посетилац користио на сајту. Ради са "
+"сваким додатком за обрасце који шаље е-пошту на стандардни начин Вордпреса."
+
+#: includes/class-nwp-pismo-admin-help.php:168
+msgid ""
+"Emails to you (administrators, editors, shop managers) are never changed."
+msgstr ""
+"Е-пошта вама (администраторима, уредницима, менаџерима продавнице) се никад "
+"не мења."
+
+#: includes/class-nwp-pismo-admin-help.php:171
+msgid "6. Cache and speed"
+msgstr "6. Кеш и брзина"
+
+#: includes/class-nwp-pismo-admin-help.php:173
+msgid ""
+"Every script has its own URL, so every page-cache plugin stores both "
+"versions. Saving the settings clears the cache of known cache plugins; "
+"otherwise clear it yourself."
+msgstr ""
+"Свако писмо има своју адресу, па сваки кеш додатак чува обе верзије. Чување "
+"подешавања брише кеш познатих кеш додатака, у супротном га избришите сами."
+
+#: includes/class-nwp-pismo-admin-help.php:174
+msgid ""
+"Transliteration takes a few milliseconds per page and nothing when the page "
+"comes from the cache."
+msgstr ""
+"Пресловљавање траје неколико милисекунди по страници, а нимало када страница"
+" долази из кеша."
+
+#: includes/class-nwp-pismo-admin-help.php:175
+msgid ""
+"The second script has its own sitemap (nwp-pismo-sitemap.xml, listed in "
+"robots.txt and in Yoast SEO) and its own RSS feed (/lat/feed/ or "
+"/cir/feed/)."
+msgstr ""
+"Друго писмо има своју мапу сајта (nwp-pismo-sitemap.xml, наведена у "
+"robots.txt и у Yoast SEO) и свој RSS канал (/lat/feed/ или /cir/feed/)."
+
+#: includes/class-nwp-pismo-admin-help.php:178
+msgid ""
+"Structured data for Google (JSON-LD of Yoast SEO, Rank Math, SEOPress, All "
+"in One SEO and WooCommerce: titles, descriptions, breadcrumbs, products) and"
+" sharing previews (Open Graph, X cards) follow the script of the page, and "
+"their links point to the same script."
+msgstr ""
+"Структурирани подаци за Гугл (JSON-LD из Yoast SEO, Rank Math, SEOPress, All"
+" in One SEO и WooCommerce: наслови, описи, путање, производи) и преглед при "
+"дељењу (Open Graph, X картице) прате писмо странице, а њихове везе воде на "
+"исто писмо."
+
+#: includes/class-nwp-pismo-admin-help.php:180
+msgid "Identifiers, prices, codes and image addresses are never changed."
+msgstr "Идентификатори, цене, шифре и адресе слика се никад не мењају."
+
+#: includes/class-nwp-pismo-admin-help.php:183
+msgid ""
+"Text that scripts add after the page loads (pop-ups, filters, \"load more\","
+" chats) is transliterated in the visitor's browser."
+msgstr ""
+"Текст који скрипте додају после учитавања странице (искачући прозори, "
+"филтери, „учитај још“, четови) пресловљава се у прегледачу посетиоца."
+
+#: includes/class-nwp-pismo-admin-help.php:186
+msgid "Multilingual sites"
+msgstr "Вишејезични сајтови"
+
+#: includes/class-nwp-pismo-admin-help.php:188
+msgid ""
+"WPML, Polylang, TranslatePress, Weglot, GTranslate and qTranslate-XT are "
+"detected automatically. The plugin works only on pages in Serbian: English "
+"and other languages are never transliterated, have no switcher and no /lat/ "
+"addresses."
+msgstr ""
+"WPML, Polylang, TranslatePress, Weglot, GTranslate и qTranslate-XT се "
+"препознају аутоматски. Додатак ради само на страницама на српском: енглески "
+"и остали језици се никад не пресловљавају, немају прекидач ни /lat/ адресе."
+
+#: includes/class-nwp-pismo-admin-help.php:189
+msgid ""
+"Addresses combine: /lat/ + the Serbian page. Links to other languages keep "
+"their own addresses, and hreflang tags of both plugins work together."
+msgstr ""
+"Адресе се спајају: /lat/ + српска страница. Везе ка другим језицима "
+"задржавају своје адресе, а hreflang ознаке оба додатка раде заједно."
+
+#: includes/class-nwp-pismo-admin-help.php:190
+msgid ""
+"Pages whose address starts with another language code (/en/, /de/, /ru/ …) "
+"are ignored completely: no switcher, no transliteration, no /lat/ or /cir/ "
+"addresses, even if the multilingual plugin is not recognized. An address "
+"like /cir/en/… redirects to /en/…."
+msgstr ""
+"Странице чија адреса почиње кодом другог језика (/en/, /de/, /ru/ …) потпуно"
+" се занемарују: нема прекидача, пресловљавања ни /lat/ и /cir/ адреса, чак и"
+" ако вишејезични додатак није препознат. Адреса као /cir/en/… преусмерава се"
+" на /en/…."
+
+#: includes/class-nwp-pismo-admin-help.php:191
+msgid ""
+"TranslatePress and Weglot: when Serbian is a translated language, the "
+"translated page is transliterated too. Visual translation editors are never "
+"transliterated."
+msgstr ""
+"TranslatePress и Weglot: када је српски преведени језик, пресловљава се и "
+"преведена страница. Визуелни уређивачи превода се никад не пресловљавају."
+
+#: includes/class-nwp-pismo-admin-help.php:192
+msgid ""
+"An English site with Serbian as a translation (TranslatePress): the Serbian "
+"pages are at /sr/ and /sr/lat/, with the switcher, hreflang and the sitemap,"
+" and English pages stay as they are. \"Check words\" reads the saved "
+"translations; the tools that change saved content are not shown."
+msgstr ""
+"Сајт на енглеском са српским као преводом (TranslatePress): странице на "
+"српском су на /sr/ и /sr/lat/, са прекидачем, hreflang ознакама и мапом "
+"сајта, а странице на енглеском остају какве јесу. „Провера речи“ чита "
+"сачуване преводе; алати који мењају сачувани садржај нису приказани."
+
+#: includes/class-nwp-pismo-admin-help.php:193
+msgid ""
+"Loco Translate: edit the Serbian (Cyrillic) translation as usual: the Latin "
+"version follows automatically. Do not create a separate Latin translation."
+msgstr ""
+"Loco Translate: српски (ћирилични) превод мењајте као и обично: латинична "
+"верзија прати аутоматски. Не правите посебан латинични превод."
+
+#: includes/class-nwp-pismo-admin-help.php:194
+msgid ""
+"Do not use two languages \"Serbian Cyrillic\" and \"Serbian Latin\" in a "
+"multilingual plugin together with this plugin. The plugin replaces that "
+"setup."
+msgstr ""
+"Не користите два језика „српски ћирилица“ и „српски латиница“ у вишејезичном"
+" додатку заједно са додатком додатак. Додатак замењује такво подешавање."
+
+#: includes/class-nwp-pismo-admin-help.php:197
+msgid "7. Updating the plugin"
+msgstr "7. Ажурирање додатка"
+
+#: includes/class-nwp-pismo-admin-help.php:198
+msgid ""
+"Update like any other plugin (Dashboard → Updates). Settings, exceptions and"
+" backups are kept. Serbian translations of WordPress and other plugins are "
+"updated by WordPress itself; The plugin converts whatever is installed, so "
+"nothing has to be updated by hand."
+msgstr ""
+"Ажурира се као сваки други додатак (Контролна табла → Ажурирања). "
+"Подешавања, изузеци и резервне копије остају. Српске преводе Вордпреса и "
+"других додатака ажурира сам Вордпрес, а додатак пресловљава оно што је "
+"инсталирано, па ништа не морате да ажурирате ручно."
+
+#: includes/class-nwp-pismo-admin-help.php:200
+msgid "8. Deactivating and deleting"
+msgstr "8. Искључивање и брисање"
+
+#: includes/class-nwp-pismo-admin-help.php:202
+msgid ""
+"If you used \"Transliterate stored content\", decide whether to keep the "
+"converted text. To go back, use \"Restore previous versions\" (Tools) before"
+" deleting."
+msgstr ""
+"Ако сте користили „Преслови сачувани садржај“, одлучите да ли задржавате "
+"пресловљени текст. За повратак користите „Врати претходне верзије“ (Алати) "
+"пре брисања."
+
+#. translators: 1: URL prefix such as /lat/, 2: redirect pattern such as ^/lat
+#: includes/class-nwp-pismo-admin-help.php:206
+#, php-format
+msgid ""
+"After deactivation the addresses under %1$s no longer exist. If Google has "
+"already indexed them, add a 301 redirect from %2$s(.*) to /$1 (for example "
+"with the Redirection plugin), so visitors are not lost."
+msgstr ""
+"После искључивања адресе под %1$s више не постоје. Ако их је Гугл већ "
+"индексирао, додајте 301 преусмерење са %2$s(.*) на /$1 (нпр. додатком "
+"Redirection), да не бисте изгубили посетиоце."
+
+#: includes/class-nwp-pismo-admin-help.php:209
+msgid ""
+"Remove the switcher menu item, block or widget; shortcodes of this plugin "
+"would otherwise show as plain text."
+msgstr ""
+"Уклоните ставку изборника, блок или виџет прекидача, јер би се кратки кодови"
+" овог додатка иначе приказивали као обичан текст."
+
+#: includes/class-nwp-pismo-admin-help.php:210
+msgid ""
+"Plugins → Nikolic Serbian Cyrillic and Latin → Deactivate → Delete. Your "
+"settings and dictionary stay, so a reinstalled plugin works as before. To "
+"delete everything, first turn on \"Delete all data when the plugin is "
+"deleted\" under Settings → Advanced."
+msgstr ""
+"Додаци → Nikolic Serbian Cyrillic and Latin → Искључи → Избриши. Подешавања "
+"и речник остају, па поново инсталиран додатак ради као раније. Да бисте "
+"избрисали све, прво укључите „Избриши све податке када се додатак избрише“ у"
+" Подешавања → Напредно."
+
+#: includes/class-nwp-pismo-admin-help.php:211
+msgid "Clear the page cache."
+msgstr "Избришите кеш страница."
+
+#: includes/class-nwp-pismo-admin-help.php:214
+msgid "9. For developers"
+msgstr "9. За програмере"
+
+#: includes/class-nwp-pismo-admin-help.php:217
+msgid "Filters:"
+msgstr "Филтери:"
+
+#: includes/class-nwp-pismo-admin-help.php:217
+msgid "Action:"
+msgstr "Акција:"
+
+#: includes/class-nwp-pismo-admin-help.php:219
+msgid "REST routes of the plugin:"
+msgstr "REST адресе додатка:"
+
+#: includes/class-nwp-pismo-admin-help.php:220
+msgid ""
+"Body class: nwp-pismo-lat / nwp-pismo-cir. Cookie: nwp_pismo (the chosen "
+"script, no personal data)."
+msgstr ""
+"Класа на body: nwp-pismo-lat / nwp-pismo-cir. Колачић: nwp_pismo (изабрано "
+"писмо, без личних података)."
+
+#: includes/class-nwp-pismo-admin-help.php:221
+msgid ""
+"REST API: add ?nwp_pismo=lat or ?nwp_pismo=cir to any public GET request "
+"(e.g. /wp-json/wp/v2/posts?nwp_pismo=lat), or send the header \"Accept-"
+"Language: sr-Latn\" / \"sr-Cyrl\": titles, content, names and links come in "
+"that script. Useful for headless sites and mobile apps."
+msgstr ""
+"REST API: додајте ?nwp_pismo=lat или ?nwp_pismo=cir на било који јавни GET "
+"захтев (нпр. /wp-json/wp/v2/posts?nwp_pismo=lat), или пошаљите заглавље "
+"„Accept-Language: sr-Latn“ / „sr-Cyrl“: наслови, садржај, називи и везе "
+"стижу у том писму. Корисно за headless сајтове и мобилне апликације."
+
+#: includes/class-nwp-pismo-admin-help.php:222
+msgid ""
+"WP-CLI check: wp nwp-pismo check --format=csv lists the questionable words "
+"of the whole site (the same as Dictionary → Check words on your site) for a "
+"spreadsheet or a CI step; --reason=unknown and --min-count=3 narrow it down."
+msgstr ""
+"WP-CLI провера: wp nwp-pismo check --format=csv даје списак сумњивих речи "
+"целог сајта (исто што и Речник → Провера речи на сајту) за табелу или CI "
+"корак; --reason=unknown и --min-count=3 га сужавају."
+
+#: includes/class-nwp-pismo-admin-help.php:246
+msgid "Chapters of the user guide"
+msgstr "Поглавља упутства"
+
+#: includes/class-nwp-pismo-admin-settings.php:31
+#: includes/class-nwp-pismo-admin-settings.php:95
+#: includes/class-nwp-pismo-admin-settings.php:108
+#: includes/class-nwp-pismo-media.php:421
+#: includes/class-nwp-pismo-switcher.php:94
+#: includes/class-nwp-pismo-switcher.php:628 assets/js/editor.js:234
+#: assets/js/editor.js:235
+msgid "Script"
+msgstr "Писмо"
+
+#: includes/class-nwp-pismo-admin-settings.php:33
+msgid ""
+"All switchers disappear at once: floating, menu item, block, widget, "
+"shortcode, Elementor and Bricks, admin bar and login page. There is no "
+"second version of the pages: /lat/ addresses and ?nwp_pismo= links lead to "
+"the normal address."
+msgstr ""
+"Сви прекидачи нестају одједном: плутајући, ставка изборника, блок, виџет, "
+"кратки код, Elementor и Bricks, управљачка трака и страница за пријаву. "
+"Друга верзија страница не постоји: /lat/ адресе и везе са ?nwp_pismo= воде "
+"на обичну адресу."
+
+#: includes/class-nwp-pismo-admin-settings.php:34
+msgid ""
+"Texts, theme, plugins, shop and emails are still converted into this script."
+" Your switcher settings are kept and work again when you choose \"Yes\"."
+msgstr ""
+"Текстови, тема, додаци, продавница и е-пошта се и даље пресловљавају у ово "
+"писмо. Подешавања прекидача се чувају и поново раде када изаберете „Да“."
+
+#: includes/class-nwp-pismo-admin-settings.php:35
+msgid ""
+"About 500 names of apps, brands, companies, products, car makes, airlines, "
+"hotel chains, shops and media (Viber, WhatsApp, Instagram, Nike, Samsung, "
+"Toyota, Lidl, IKEA, Netflix, Booking, Hilton …) with their case forms."
+msgstr ""
+"Око 500 назива апликација, брендова, компанија, производа, марки аутомобила,"
+" авио-компанија, хотелских ланаца, продавница и медија (Viber, WhatsApp, "
+"Instagram, Nike, Samsung, Toyota, Lidl, IKEA, Netflix, Booking, Hilton …) са"
+" падежним облицима."
+
+#: includes/class-nwp-pismo-admin-settings.php:36
+msgid "Only in Cyrillic text; in Latin text the names stay as written."
+msgstr ""
+"Само у ћириличном тексту; у латиничном тексту називи остају како су "
+"написани."
+
+#: includes/class-nwp-pismo-admin-settings.php:37
+msgid ""
+"Names that Serbian texts always write by pronunciation are written in "
+"Cyrillic regardless of this setting: people, cities, clubs, car models and "
+"dishes (Barcelona → Барселона, Octavia → Октавија, Mozart → Моцарт), and "
+"abbreviations too (EPS, NIS, UEFA, NATO)."
+msgstr ""
+"Имена која се у српском увек пишу по изговору пишу се ћирилицом без обзира "
+"на ово подешавање: људи, градови, клубови, модели аутомобила и јела "
+"(Barcelona → Барселона, Octavia → Октавија, Mozart → Моцарт), а тако и "
+"скраћенице (EPS, NIS, UEFA, NATO)."
+
+#: includes/class-nwp-pismo-admin-settings.php:38
+msgid ""
+"\"telegram\" and \"signal\" in lower case are ordinary words (послао сам "
+"телеграм). A name you add to \"Stay in Latin\" or as an exception in the "
+"Dictionary always wins."
+msgstr ""
+"„телеграм“ и „сигнал“ малим словом су обичне речи (послао сам телеграм). "
+"Назив који додате у „Остају латиницом“ или као изузетак у Речнику увек "
+"побеђује."
+
+#: includes/class-nwp-pismo-admin-settings.php:42
+#: includes/class-nwp-pismo-admin-settings.php:96
+#: includes/class-nwp-pismo-admin-settings.php:203
+msgid "Switcher and visitors"
+msgstr "Прекидач и посетиоци"
+
+#: includes/class-nwp-pismo-admin-settings.php:44
+msgid ""
+"Other ways to show the switcher: Appearance → Menus (the \"Script switcher\""
+" box), the \"Script switcher\" block, the Elementor widget and the Bricks "
+"element \"Script switcher (Cyrillic and Latin)\", the [nwp_pismo_prekidac] "
+"shortcode or the widget."
+msgstr ""
+"Други начини да прикажете прекидач: Изглед → Изборници (оквир „Прекидач "
+"писма“), блок „Прекидач писма“, Elementor виџет и Bricks елемент „Прекидач "
+"писма (Ћирилица и латиница)“, кратки код [nwp_pismo_prekidac] или виџет."
+
+#: includes/class-nwp-pismo-admin-settings.php:45
+msgid ""
+"When a cookie notice, a shortcuts bar, an \"Add to cart\" bar or a chat "
+"button appears at the bottom of the screen, the switcher moves just above it"
+" and goes back down when it closes. Works with any theme and plugin, nothing"
+" has to be set up."
+msgstr ""
+"Кад се на дну екрана појави обавештење о колачићима, трака пречица, трака "
+"„Додај у корпу“ или дугме за чет, прекидач се помери тачно изнад тога и "
+"врати се доле кад се затвори. Ради са сваком темом и додатком, ништа не "
+"треба подешавати."
+
+#: includes/class-nwp-pismo-admin-settings.php:46
+msgid ""
+"Developers can add selectors with the nwp_pismo_floating_avoid_selectors "
+"filter, move the switcher with the CSS variables --nwp-pismo-bottom and "
+"--nwp-pismo-side, and ask for a new check with the event nwp-pismo:floating-"
+"update."
+msgstr ""
+"Програмери могу да додају селекторе филтером "
+"nwp_pismo_floating_avoid_selectors, помере прекидач CSS променљивама --nwp-"
+"pismo-bottom и --nwp-pismo-side и затраже нову проверу догађајем nwp-"
+"pismo:floating-update."
+
+#: includes/class-nwp-pismo-admin-settings.php:47
+msgid ""
+"Browsers in Croatian, Bosnian, Montenegrin, sr-Latn and foreign languages "
+"(also English, common in Serbia too) get Latin; Russian, Macedonian, "
+"Bulgarian and sr-Cyrl get Cyrillic; Serbian (sr) keeps the default script."
+msgstr ""
+"Прегледачи на хрватском, босанском, црногорском, sr-Latn и страним језицима "
+"(и на енглеском, што је често и у Србији) добијају латиницу; руски, "
+"македонски, бугарски и sr-Cyrl добијају ћирилицу; српски (sr) задржава "
+"подразумевано писмо."
+
+#: includes/class-nwp-pismo-admin-settings.php:48
+msgid ""
+"Under the login form (also lost password and registration), next to the "
+"WordPress language selector. Shown only when the login page is in Serbian; "
+"the choice is remembered like on the site."
+msgstr ""
+"Испод обрасца за пријаву (и на страницама за заборављену лозинку и "
+"регистрацију), поред избора језика Вордпреса. Приказује се само када је "
+"страница за пријаву на српском; избор се памти као на сајту."
+
+#: includes/class-nwp-pismo-admin-settings.php:52
+#: includes/class-nwp-pismo-admin-settings.php:97
+#: includes/class-nwp-pismo-admin-settings.php:296
+msgid "Page addresses and SEO"
+msgstr "Адресе страница и SEO"
+
+#: includes/class-nwp-pismo-admin-settings.php:54
+msgid ""
+"These parts of an address come from the Serbian translation or from the "
+"Permalinks settings, not from your content, so they are changed "
+"automatically in both scripts."
+msgstr ""
+"Ови делови адресе долазе из српског превода или из подешавања сталних веза, "
+"не из вашег садржаја, па се аутоматски мењају у оба писма."
+
+#: includes/class-nwp-pismo-admin-settings.php:55
+msgid ""
+"The Latin bases are also written into the WooCommerce Permalinks settings, "
+"so the addresses stay the same even when the plugin is deactivated."
+msgstr ""
+"Латиничне основе се уписују и у WooCommerce подешавања сталних веза, тако да"
+" адресе остају исте и кад је додатак искључен."
+
+#: includes/class-nwp-pismo-admin-settings.php:56
+msgid ""
+"A shop that already has Cyrillic addresses is never changed by itself: you "
+"decide in Tools → Page addresses. The old Cyrillic addresses keep working "
+"and redirect (301) to the Latin ones."
+msgstr ""
+"Продавница која већ има ћириличне адресе се никад не мења сама од себе: ви "
+"одлучујете у Алати → Адресе страница. Старе ћириличне адресе и даље раде и "
+"преусмеравају (301) на латиничне."
+
+#: includes/class-nwp-pismo-admin-settings.php:60
+#: includes/class-nwp-pismo-admin-settings.php:98
+msgid "Content, store and emails"
+msgstr "Садржај, продавница и е-пошта"
+
+#: includes/class-nwp-pismo-admin-settings.php:60
+#: includes/class-nwp-pismo-admin-settings.php:98
+msgid "Content and emails"
+msgstr "Садржај и е-пошта"
+
+#: includes/class-nwp-pismo-admin-settings.php:62
+msgid ""
+"Every image and file (PDF, document …) gets the fields \"Script\" (both, "
+"Cyrillic, Latin) and \"Version for the other script\"; images also what to "
+"do without a pair (show or hide). Choose the script of each item by hand: a "
+"pair without it does nothing."
+msgstr ""
+"Свака слика и датотека (PDF, документ …) добијају поља „Писмо“ (оба, "
+"ћирилица, латиница) и „Верзија за друго писмо“; слике и шта да се ради без "
+"пара (прикажи или сакриј). Писмо сваке ставке бирате ручно: пар без њега не "
+"ради ништа."
+
+#: includes/class-nwp-pismo-admin-settings.php:63
+msgid ""
+"The counterpart is shown on the other version of the site wherever the item "
+"appears: featured image, WooCommerce gallery, content, sharing image, "
+"backgrounds, links to the file and embedded files. Items without a mark and "
+"pages in other languages are not touched."
+msgstr ""
+"Пар се приказује на другој верзији сајта свуда где се ставка појављује: "
+"издвојена слика, WooCommerce галерија, садржај, слика за дељење, позадине, "
+"везе ка датотеци и уграђене датотеке. Ставке без ознаке и странице на другим"
+" језицима се не дирају."
+
+#: includes/class-nwp-pismo-admin-settings.php:64
+msgid ""
+"Confirmations of contact forms (Contact Form 7, WPForms, Fluent Forms, "
+"Forminator, Gravity Forms, Ninja Forms, Elementor forms …), registration and"
+" password reset. Emails to the site's administrators, editors and shop "
+"managers are never changed."
+msgstr ""
+"Потврде контакт образаца (Contact Form 7, WPForms, Fluent Forms, Forminator,"
+" Gravity Forms, Ninja Forms, Elementor обрасци …), регистрација и промена "
+"лозинке. Е-пошта администраторима, уредницима и менаџерима продавнице се "
+"никад не мења."
+
+#: includes/class-nwp-pismo-admin-settings.php:65
+msgid ""
+"The script is saved with the order at checkout, so emails sent later from "
+"the dashboard (order completed, notes, refunds) also use it. Addresses and "
+"names typed by the customer are not changed."
+msgstr ""
+"Писмо се чува уз поруџбину при наплати, па га користи и е-пошта послата "
+"касније из контролне табле (завршена поруџбина, напомене, повраћај новца). "
+"Адресе и имена које је купац уписао се не мењају."
+
+#: includes/class-nwp-pismo-admin-settings.php:69
+#: includes/class-nwp-pismo-admin-settings.php:99
+#: includes/class-nwp-pismo-admin-settings.php:435
+msgid "Advanced"
+msgstr "Напредно"
+
+#: includes/class-nwp-pismo-admin-settings.php:71
+msgid ""
+"Themes and plugins that load Google Fonts the old way get only the basic "
+"Latin letters; Cyrillic and č ć š ž đ are then shown in another font. This "
+"adds the missing parts. The browser downloads them only on pages that use "
+"those letters, so the site is not slower."
+msgstr ""
+"Теме и додаци који Google Fonts учитавају на стари начин добијају само "
+"основна латинична слова, па се ћирилица и č ć š ž đ приказују другим словним"
+" ликом. Ово додаје делове који недостају. Прегледач их преузима само на "
+"страницама које користе та слова, па сајт није спорији."
+
+#: includes/class-nwp-pismo-admin-settings.php:110
+msgid ""
+"The site language is not Serbian, so the plugin changes nothing on the site."
+" If your content is in Serbian, choose \"Serbian\" under Site language."
+msgstr ""
+"Језик сајта није српски, па додатак ништа не мења на сајту. Ако је садржај "
+"на српском, изаберите „Српски“ у пољу „Језик сајта“."
+
+#: includes/class-nwp-pismo-admin-settings.php:115
+#: includes/class-nwp-pismo-admin-settings.php:117
+msgid "Site language"
+msgstr "Језик сајта"
+
+#: includes/class-nwp-pismo-admin-settings.php:118
+msgid "Automatic (WordPress language)"
+msgstr "Аутоматски (језик Вордпреса)"
+
+#: includes/class-nwp-pismo-admin-settings.php:119
+msgid "Serbian"
+msgstr "Српски"
+
+#: includes/class-nwp-pismo-admin-settings.php:120
+msgid "Another language"
+msgstr "Други језик"
+
+#: includes/class-nwp-pismo-admin-settings.php:122
+msgid ""
+"The plugin works only on a site in Serbian. Choose \"Serbian\" if your "
+"content is in Serbian and WordPress is in another language."
+msgstr ""
+"Додатак ради само на сајту на српском. Изаберите „Српски“ ако је садржај на "
+"српском, а Вордпрес на другом језику."
+
+#: includes/class-nwp-pismo-admin-settings.php:129
+#: includes/class-nwp-pismo-admin-settings.php:131
+msgid "Visitors first see"
+msgstr "Посетиоци прво виде"
+
+#: includes/class-nwp-pismo-admin-settings.php:135
+msgid ""
+"The default script of the site. The other script is created automatically."
+msgstr "Подразумевано писмо сајта. Друго писмо се прави аутоматски."
+
+#: includes/class-nwp-pismo-admin-settings.php:139
+#: includes/class-nwp-pismo-admin-settings.php:141
+msgid "Visitors can switch the script"
+msgstr "Посетиоци могу да мењају писмо"
+
+#: includes/class-nwp-pismo-admin-settings.php:142
+msgid "Yes: the site in both scripts, visitors choose"
+msgstr "Да: сајт на оба писма, посетиоци бирају"
+
+#: includes/class-nwp-pismo-admin-settings.php:142
+#: includes/class-nwp-pismo-admin-settings.php:153
+msgid "(recommended)"
+msgstr "(препоручено)"
+
+#: includes/class-nwp-pismo-admin-settings.php:143
+msgid ""
+"Switcher, a Latin address for every page (/lat/) for search engines, the "
+"visitor's choice remembered."
+msgstr ""
+"Прекидач, латинична адреса сваке странице (/lat/) за претраживаче, избор "
+"посетиоца се памти."
+
+#: includes/class-nwp-pismo-admin-settings.php:144
+msgid "No: the whole site only in the script chosen above"
+msgstr "Не: цео сајт само на писму изабраном изнад"
+
+#: includes/class-nwp-pismo-admin-settings.php:145
+msgid ""
+"Every switcher disappears and /lat/ addresses lead to the normal address. "
+"The whole site is shown in the chosen script."
+msgstr ""
+"Сваки прекидач нестаје, а /lat/ адресе воде на обичну адресу. Цео сајт се "
+"приказује на изабраном писму."
+
+#: includes/class-nwp-pismo-admin-settings.php:150
+#: includes/class-nwp-pismo-admin-settings.php:152
+msgid "Texts on the site are written"
+msgstr "Текстови на сајту су писани"
+
+#: includes/class-nwp-pismo-admin-settings.php:153
+msgid "Mixed: in Cyrillic and in Latin"
+msgstr "Мешано: и ћирилицом и латиницом"
+
+#: includes/class-nwp-pismo-admin-settings.php:154
+msgid ""
+"Texts written in the other script are converted on the default version too, "
+"so every page looks uniform."
+msgstr ""
+"Текстови писани другим писмом пресловљавају се и на подразумеваној верзији, "
+"па свака страница изгледа уједначено."
+
+#: includes/class-nwp-pismo-admin-settings.php:155
+msgid "Only in the script chosen above"
+msgstr "Само писмом изабраним изнад"
+
+#: includes/class-nwp-pismo-admin-settings.php:156
+msgid ""
+"The default version is shown exactly as written; only the other version is "
+"converted."
+msgstr ""
+"Подразумевана верзија се приказује тачно како је написана; пресловљава се "
+"само друга верзија."
+
+#: includes/class-nwp-pismo-admin-settings.php:161
+#: includes/class-nwp-pismo-admin-settings.php:163
+msgid "Diacritics"
+msgstr "Квачице"
+
+#: includes/class-nwp-pismo-admin-settings.php:164
+msgid "Latin text is written without diacritics: restore č, ć, š, ž and đ"
+msgstr "Латиница је писана без квачица: врати č, ć, š, ž и đ"
+
+#: includes/class-nwp-pismo-admin-settings.php:164
+msgid ""
+"Uses the Serbian dictionary and word frequency: zivot → живот, sta → шта, "
+"medju → међу, Djordje → Ђорђе, while podjednako stays подједнако. Enable "
+"only if your Latin content is written without diacritics."
+msgstr ""
+"Користи српски речник и учесталост речи: zivot → живот, sta → шта, medju → "
+"међу, Djordje → Ђорђе, а podjednako остаје подједнако. Укључите само ако је "
+"латинични садржај писан без квачица."
+
+#: includes/class-nwp-pismo-admin-settings.php:169
+#: includes/class-nwp-pismo-admin-settings.php:171
+msgid "Foreign names"
+msgstr "Страни називи"
+
+#: includes/class-nwp-pismo-admin-settings.php:172
+msgid "Stay in Latin, in every case form (recommended)"
+msgstr "Остају латиницом, у свим падежима (препоручено)"
+
+#: includes/class-nwp-pismo-admin-settings.php:174
+msgid "Cyrillic by pronunciation"
+msgstr "Ћирилицом, по изговору"
+
+#: includes/class-nwp-pismo-admin-settings.php:177
+msgid ""
+"About 500 names of apps, brands and shops, only in Cyrillic text. A word in "
+"My dictionary always wins."
+msgstr ""
+"Око 500 назива апликација, брендова и продавница, само у ћириличном тексту. "
+"Реч из Мог речника увек има предност."
+
+#: includes/class-nwp-pismo-admin-settings.php:181
+#: includes/class-nwp-pismo-admin-settings.php:183
+msgid "Words and names"
+msgstr "Речи и имена"
+
+#: includes/class-nwp-pismo-admin-settings.php:184
+msgid "Keep the site title as written (never transliterate it)"
+msgstr "Назив сајта остаје како је написан (никад се не пресловљава)"
+
+#: includes/class-nwp-pismo-admin-settings.php:184
+msgid ""
+"For a site title that is a brand written in Latin (e.g. \"Fitnes Trener "
+"Pro\"): it stays as written in page titles, email subjects and texts on the "
+"Cyrillic version too. Leave off when the title is a Serbian name you want in"
+" both scripts."
+msgstr ""
+"За назив сајта који је бренд написан латиницом (нпр. „Fitnes Trener Pro“): "
+"остаје како је написан у насловима страница, насловима е-поште и текстовима "
+"и на ћириличној верзији. Оставите искључено кад је назив српско име које "
+"желите у оба писма."
+
+#. translators: 1: exceptions, 2: words in Latin, 3: protected names, 4:
+#. checked words
+#: includes/class-nwp-pismo-admin-settings.php:189
+#, php-format
+msgid ""
+"Exceptions: %1$d · Stay in Latin: %2$d · Protected names: %3$d · Checked "
+"words: %4$d"
+msgstr ""
+"Изузеци: %1$d · Остају латиницом: %2$d · Заштићени називи: %3$d · Проверене "
+"речи: %4$d"
+
+#: includes/class-nwp-pismo-admin-settings.php:196
+msgid "Open My dictionary"
+msgstr "Отвори Мој речник"
+
+#: includes/class-nwp-pismo-admin-settings.php:205
+msgid ""
+"The whole site is only in Latin (Script → Visitors can switch the script: "
+"No), so these settings do nothing now. They are kept for when you switch "
+"back."
+msgstr ""
+"Цео сајт је само на латиници (Писмо → Посетиоци могу да мењају писмо: Не), "
+"па ова подешавања сада не раде ништа. Чувају се за случај да то вратите."
+
+#: includes/class-nwp-pismo-admin-settings.php:205
+msgid ""
+"The whole site is only in Cyrillic (Script → Visitors can switch the script:"
+" No), so these settings do nothing now. They are kept for when you switch "
+"back."
+msgstr ""
+"Цео сајт је само на ћирилици (Писмо → Посетиоци могу да мењају писмо: Не), "
+"па ова подешавања сада не раде ништа. Чувају се за случај да то вратите."
+
+#: includes/class-nwp-pismo-admin-settings.php:205
+#: includes/class-nwp-pismo-admin-settings.php:298
+msgid "Change"
+msgstr "Измени"
+
+#: includes/class-nwp-pismo-admin-settings.php:209
+msgid "Floating switcher"
+msgstr "Плутајући прекидач"
+
+#: includes/class-nwp-pismo-admin-settings.php:212
+msgid "Off"
+msgstr "Искључен"
+
+#: includes/class-nwp-pismo-admin-settings.php:213
+msgid "Bottom left"
+msgstr "Доле лево"
+
+#: includes/class-nwp-pismo-admin-settings.php:214
+msgid "Bottom right"
+msgstr "Доле десно"
+
+#: includes/class-nwp-pismo-admin-settings.php:215
+msgid "Middle of the left edge"
+msgstr "Средина леве ивице"
+
+#: includes/class-nwp-pismo-admin-settings.php:216
+msgid "Middle of the right edge"
+msgstr "Средина десне ивице"
+
+#: includes/class-nwp-pismo-admin-settings.php:218
+msgid ""
+"Other ways to show the switcher: Appearance → Menus, a block, a widget or a "
+"shortcode."
+msgstr ""
+"Други начини да се прикаже прекидач: Изглед → Изборници, блок, виџет или "
+"кратки код."
+
+#: includes/class-nwp-pismo-admin-settings.php:222 assets/js/block.js:67
+msgid "Look"
+msgstr "Изглед"
+
+#: includes/class-nwp-pismo-admin-settings.php:225
+msgid "Both scripts"
+msgstr "Оба писма"
+
+#: includes/class-nwp-pismo-admin-settings.php:226
+#: includes/class-nwp-pismo-admin.php:66 assets/js/block.js:24
+msgid "Pill buttons"
+msgstr "Дугмад"
+
+#: includes/class-nwp-pismo-admin-settings.php:227
+msgid "Only the other script"
+msgstr "Само друго писмо"
+
+#: includes/class-nwp-pismo-admin-settings.php:229
+msgid ""
+"The switcher takes its colors from the theme's palette and follows the "
+"theme's dark mode; its text has the size of the theme's."
+msgstr ""
+"Прекидач узима боје из палете теме и прати тамни режим теме; слова су "
+"величине као у теми."
+
+#: includes/class-nwp-pismo-admin-settings.php:233
+#: includes/class-nwp-pismo-admin-settings.php:235
+msgid "Distance in pixels"
+msgstr "Размак у пикселима"
+
+#: includes/class-nwp-pismo-admin-settings.php:236
+msgid "From the side"
+msgstr "Од ивице са стране"
+
+#: includes/class-nwp-pismo-admin-settings.php:237
+msgid "From the bottom (computer)"
+msgstr "Од дна (рачунар)"
+
+#: includes/class-nwp-pismo-admin-settings.php:238
+msgid "From the bottom (phone)"
+msgstr "Од дна (телефон)"
+
+#: includes/class-nwp-pismo-admin-settings.php:240
+msgid ""
+"Empty distance fields: the bottom distance is the same as from the side, and"
+" on phones the same as on computers."
+msgstr ""
+"Празна поља за размак: размак од дна је исти као са стране, а на телефону "
+"исти као на рачунару."
+
+#: includes/class-nwp-pismo-admin-settings.php:244
+msgid "Hide on"
+msgstr "Сакриј на"
+
+#: includes/class-nwp-pismo-admin-settings.php:247
+msgid "Never"
+msgstr "Никад"
+
+#: includes/class-nwp-pismo-admin-settings.php:248
+msgid "Phones"
+msgstr "Телефонима"
+
+#: includes/class-nwp-pismo-admin-settings.php:249
+msgid "Computers"
+msgstr "Рачунарима"
+
+#: includes/class-nwp-pismo-admin-settings.php:254
+#: includes/class-nwp-pismo-admin-settings.php:256
+msgid "Place on the page"
+msgstr "Место на страници"
+
+#: includes/class-nwp-pismo-admin-settings.php:258
+msgid ""
+"Also on the cart and checkout pages (raised, so it never covers the \"Place "
+"order\" button)"
+msgstr ""
+"И на страницама корпе и наплате (одвојен од дна, па никад не прекрива дугме "
+"„Наручи“)"
+
+#: includes/class-nwp-pismo-admin-settings.php:259
+msgid "Move above bars and windows at the bottom of the screen (recommended)"
+msgstr "Помери изнад трака и прозора на дну екрана (препоручено)"
+
+#: includes/class-nwp-pismo-admin-settings.php:265
+msgid "Also stay above these elements (CSS class or id, one per line)"
+msgstr "Стој и изнад ових елемената (CSS класа или ид, један у реду)"
+
+#: includes/class-nwp-pismo-admin-settings.php:268
+msgid ""
+"Only needed in rare cases, e.g. an element that lets clicks pass through it."
+msgstr "Потребно само ретко, нпр. за елемент који пропушта притиске."
+
+#: includes/class-nwp-pismo-admin-settings.php:272
+#: includes/class-nwp-pismo-admin-settings.php:274
+msgid "Switcher labels"
+msgstr "Називи у прекидачу"
+
+#: includes/class-nwp-pismo-admin-settings.php:276
+#: includes/class-nwp-pismo-admin-settings.php:322
+msgid "Latin"
+msgstr "Латиница"
+
+#: includes/class-nwp-pismo-admin-settings.php:281
+#: includes/class-nwp-pismo-admin-settings.php:283
+msgid "Visitors"
+msgstr "Посетиоци"
+
+#: includes/class-nwp-pismo-admin-settings.php:285
+msgid "Remember each visitor's choice"
+msgstr "Запамти избор сваког посетиоца"
+
+#: includes/class-nwp-pismo-admin-settings.php:285
+msgid ""
+"A visitor who chose Latin and later comes from Google or a link is taken to "
+"the Latin version automatically. Search engines are not affected."
+msgstr ""
+"Посетилац који је изабрао латиницу, а касније дође са Гугла или преко везе, "
+"аутоматски добија латиничну верзију. На претраживаче ово не утиче."
+
+#: includes/class-nwp-pismo-admin-settings.php:286
+msgid "First visit: choose the script from the browser language"
+msgstr "Прва посета: изабери писмо према језику прегледача"
+
+#: includes/class-nwp-pismo-admin-settings.php:286
+msgid ""
+"Only on the first visit, never over the visitor's own choice; search engines"
+" always get the default script."
+msgstr ""
+"Само при првој посети, никад преко избора посетиоца; претраживачи увек "
+"добијају подразумевано писмо."
+
+#: includes/class-nwp-pismo-admin-settings.php:287
+msgid "Show a \"switch script\" link in the admin bar on the site"
+msgstr "Прикажи везу за промену писма у управљачкој траци на сајту"
+
+#: includes/class-nwp-pismo-admin-settings.php:288
+msgid "Show the script switcher on the login page"
+msgstr "Прикажи прекидач писма на страници за пријаву"
+
+#: includes/class-nwp-pismo-admin-settings.php:298
+msgid ""
+"The whole site is in one script: the second version of the addresses "
+"(/lat/), hreflang, the extra sitemap and the second feed are not made. Latin"
+" page addresses and the shop bases below still apply."
+msgstr ""
+"Цео сајт је на једном писму: друга верзија адреса (/lat/), hreflang, додатна"
+" мапа сајта и други RSS се не праве. Латиничне адресе страница и основе "
+"адреса продавнице испод и даље важе."
+
+#: includes/class-nwp-pismo-admin-settings.php:300
+msgid ""
+"\"Addresses\" here always means web addresses of pages (URL). Email "
+"addresses, links in texts, phone numbers and codes are never changed."
+msgstr ""
+"„Адресе“ овде увек значе веб адресе страница (URL). Адресе е-поште, везе у "
+"текстовима, бројеви телефона и кодови се никада не мењају."
+
+#: includes/class-nwp-pismo-admin-settings.php:303
+#: includes/class-nwp-pismo-admin-settings.php:305
+msgid "Address of the Cyrillic version"
+msgstr "Адреса ћириличне верзије"
+
+#: includes/class-nwp-pismo-admin-settings.php:303
+#: includes/class-nwp-pismo-admin-settings.php:305
+msgid "Address of the Latin version"
+msgstr "Адреса латиничне верзије"
+
+#: includes/class-nwp-pismo-admin-settings.php:306
+msgid "Separate URLs (recommended)"
+msgstr "Посебне адресе (препоручено)"
+
+#. translators: %s: example URL
+#: includes/class-nwp-pismo-admin-settings.php:310
+#, php-format
+msgid ""
+"The other script lives under its own address, e.g. %s. Best for SEO (Google "
+"indexes both versions) and works with every cache plugin."
+msgstr ""
+"Друго писмо има своју адресу, нпр. %s. Најбоље за SEO (Гугл индексира обе "
+"верзије) и ради са сваким кеш додатком."
+
+#: includes/class-nwp-pismo-admin-settings.php:313
+msgid "Same URL, remembered in a cookie"
+msgstr "Иста адреса, избор се памти у колачићу"
+
+#: includes/class-nwp-pismo-admin-settings.php:314
+msgid ""
+"Simpler URLs, but search engines only see the default script and page "
+"caching must support cookie variations."
+msgstr ""
+"Једноставније адресе, али претраживачи виде само подразумевано писмо, а кеш "
+"страница мора да подржава разликовање по колачићу."
+
+#: includes/class-nwp-pismo-admin-settings.php:319
+#: includes/class-nwp-pismo-admin-settings.php:321
+msgid "URL prefixes"
+msgstr "Префикси адреса"
+
+#: includes/class-nwp-pismo-admin-settings.php:325
+msgid "Only the non-default script uses its prefix."
+msgstr "Префикс користи само писмо које није подразумевано."
+
+#: includes/class-nwp-pismo-admin-settings.php:329
+#: includes/class-nwp-pismo-admin-settings.php:331
+#: includes/class-nwp-pismo-admin-tools.php:138
+msgid "Page addresses (URL)"
+msgstr "Адресе страница (URL)"
+
+#: includes/class-nwp-pismo-admin-settings.php:332
+msgid ""
+"New pages, posts, products and categories get Latin addresses (Услуге → "
+"/usluge/)"
+msgstr ""
+"Нове странице, чланци, производи и категорије добијају адресе на латиници "
+"(Услуге → /usluge/)"
+
+#: includes/class-nwp-pismo-admin-settings.php:333
+msgid ""
+"Address bases are always Latin: WooCommerce /proizvod/, /kategorija-"
+"proizvoda/, /oznaka-proizvoda/, the category and tag base (производ → "
+"proizvod)"
+msgstr ""
+"Основе адреса су увек на латиници: WooCommerce /proizvod/, /kategorija-"
+"proizvoda/, /oznaka-proizvoda/, основа категорија и ознака (производ → "
+"proizvod)"
+
+#: includes/class-nwp-pismo-admin-settings.php:335
+msgid ""
+"Existing Cyrillic addresses are never changed automatically. Change them "
+"(with 301 redirects, and undo if needed) in Tools → Page addresses (URL)."
+msgstr ""
+"Постојеће ћириличне адресе се никада не мењају аутоматски. Мењате их (уз 301"
+" преусмерење и могућност враћања) у Алати → Адресе страница (URL)."
+
+#: includes/class-nwp-pismo-admin-settings.php:336
+msgid "Open Page addresses (URL)"
+msgstr "Отвори Адресе страница (URL)"
+
+#: includes/class-nwp-pismo-admin-settings.php:341
+#: includes/class-nwp-pismo-admin-settings.php:343
+msgid "File names"
+msgstr "Имена датотека"
+
+#: includes/class-nwp-pismo-admin-settings.php:344
+msgid "Newly uploaded files get Latin names (слика.jpg → slika.jpg)"
+msgstr ""
+"Нове отпремљене датотеке добијају латинична имена (слика.jpg → slika.jpg)"
+
+#: includes/class-nwp-pismo-admin-settings.php:345
+msgid ""
+"Files that are already uploaded are never renamed, so no image or link "
+"breaks."
+msgstr ""
+"Већ отпремљене датотеке се никада не преименују, па ниједна слика ни веза не"
+" престаје да ради."
+
+#: includes/class-nwp-pismo-admin-settings.php:350
+#: includes/class-nwp-pismo-admin-settings.php:352
+msgid "Search engines"
+msgstr "Претраживачи"
+
+#: includes/class-nwp-pismo-admin-settings.php:354
+msgid "Add hreflang tags (sr-Cyrl / sr-Latn) so Google knows both versions"
+msgstr ""
+"Додај hreflang ознаке (sr-Cyrl / sr-Latn) да би Гугл знао за обе верзије"
+
+#: includes/class-nwp-pismo-admin-settings.php:355
+msgid "Set <html lang> to sr-Cyrl or sr-Latn"
+msgstr "Постави <html lang> на sr-Cyrl или sr-Latn"
+
+#: includes/class-nwp-pismo-admin-settings.php:356
+msgid ""
+"Sitemap of the second script with hreflang (added to robots.txt and Yoast "
+"SEO)"
+msgstr ""
+"Мапа сајта за друго писмо са hreflang ознакама (додаје се у robots.txt и "
+"Yoast SEO)"
+
+#: includes/class-nwp-pismo-admin-settings.php:358
+msgid "submit it in Google Search Console as well."
+msgstr "пријавите је и у Google Search Console."
+
+#: includes/class-nwp-pismo-admin-settings.php:360
+msgid "RSS feed in both scripts (/lat/feed/)"
+msgstr "RSS канал на оба писма (/lat/feed/)"
+
+#: includes/class-nwp-pismo-admin-settings.php:361
+msgid ""
+"Structured data (Yoast SEO, Rank Math, WooCommerce …) and sharing previews "
+"(Facebook, Viber, X) in the script of the page"
+msgstr ""
+"Структурирани подаци (Yoast SEO, Rank Math, WooCommerce …) и преглед при "
+"дељењу (Facebook, Viber, X) на писму странице"
+
+#: includes/class-nwp-pismo-admin-settings.php:367
+msgid "Paths without prefix"
+msgstr "Путање без префикса"
+
+#: includes/class-nwp-pismo-admin-settings.php:370
+msgid ""
+"Links starting with these paths keep their original URL. Admin, login, "
+"files, feeds and the REST API are always excluded."
+msgstr ""
+"Везе које почињу овим путањама задржавају оригиналну адресу. Администрација,"
+" пријава, датотеке, канали и REST API су увек изузети."
+
+#: includes/class-nwp-pismo-admin-settings.php:379
+#: includes/class-nwp-pismo-admin-settings.php:381
+msgid "What is transliterated"
+msgstr "Шта се пресловљава"
+
+#: includes/class-nwp-pismo-admin-settings.php:383
+msgid ""
+"Also transliterate image alt text, titles, placeholders and meta description"
+msgstr ""
+"Пресловљавај и алт текст слика, наслове (title), текст у пољима и мета опис"
+
+#: includes/class-nwp-pismo-admin-settings.php:384
+msgid "Image and file versions per script in the Media Library"
+msgstr "Верзије слика и датотека по писму у медијској библиотеци"
+
+#: includes/class-nwp-pismo-admin-settings.php:385
+msgid ""
+"Transliterate AJAX responses (WooCommerce cart, \"load more\" buttons, "
+"filters)"
+msgstr ""
+"Пресловљавај AJAX одговоре (WooCommerce корпа, дугмад „учитај још“, филтери)"
+
+#: includes/class-nwp-pismo-admin-settings.php:386
+msgid ""
+"Also transliterate text that scripts add later (pop-ups, filters, \"load "
+"more\", chats)"
+msgstr ""
+"Пресловљавај и текст који скрипте додају касније (искачући прозори, филтери,"
+" „учитај још“, четови)"
+
+#: includes/class-nwp-pismo-admin-settings.php:387
+msgid ""
+"Search finds content written in either script (\"trening\" also finds "
+"\"тренинг\")"
+msgstr ""
+"Претрага проналази садржај на оба писма („trening“ проналази и „тренинг“)"
+
+#: includes/class-nwp-pismo-admin-settings.php:393
+#: includes/class-nwp-pismo-admin-settings.php:395
+msgid "Comments and reviews"
+msgstr "Коментари и рецензије"
+
+#: includes/class-nwp-pismo-admin-settings.php:398
+msgid "Only Cyrillic → Latin (recommended for visitors' texts)"
+msgstr "Само ћирилица → латиница (препоручено за текстове посетилаца)"
+
+#: includes/class-nwp-pismo-admin-settings.php:399
+msgid "Transliterate like the rest of the page"
+msgstr "Пресловљавај као остатак странице"
+
+#: includes/class-nwp-pismo-admin-settings.php:400
+msgid "Do not transliterate: show them exactly as written"
+msgstr "Не пресловљавај: прикажи тачно како су написани"
+
+#: includes/class-nwp-pismo-admin-settings.php:412
+msgid ""
+"Visitors write with slang, typos and without diacritics, so Latin → Cyrillic"
+" can make mistakes. Cyrillic → Latin is always correct. Applies to comments,"
+" WooCommerce reviews and the names of their authors."
+msgstr ""
+"Посетиоци пишу сленгом, са грешкама и без квачица, па латиница → ћирилица "
+"може да погреши. Ћирилица → латиница је увек тачна. Важи за коментаре, "
+"WooCommerce рецензије и имена њихових аутора."
+
+#: includes/class-nwp-pismo-admin-settings.php:417
+#: includes/class-nwp-pismo-admin-settings.php:419
+msgid "Emails to visitors"
+msgstr "Е-пошта посетиоцима"
+
+#: includes/class-nwp-pismo-admin-settings.php:420
+msgid "Send emails to visitors in the script they used on the site"
+msgstr "Шаљи е-пошту посетиоцима на писму које су користили на сајту"
+
+#: includes/class-nwp-pismo-admin-settings.php:428
+msgid "Send order emails in the script the customer used on the site"
+msgstr "Шаљи е-пошту о поруџбини на писму које је купац користио на сајту"
+
+#: includes/class-nwp-pismo-admin-settings.php:438
+#: includes/class-nwp-pismo-admin-settings.php:440
+msgid "Fonts"
+msgstr "Словни ликови"
+
+#: includes/class-nwp-pismo-admin-settings.php:441
+msgid "Google Fonts: also load Cyrillic and č ć š ž đ"
+msgstr "Google Fonts: учитај и ћирилицу и č ć š ž đ"
+
+#: includes/class-nwp-pismo-admin-settings.php:446
+msgid "CSS classes to skip"
+msgstr "CSS класе које се прескачу"
+
+#: includes/class-nwp-pismo-admin-settings.php:449
+msgid ""
+"Elements with these classes are never transliterated. Always skipped: nwp-"
+"pismo-skip, notranslate, translate=\"no\", lang=\"en\", code, pre, scripts "
+"and styles."
+msgstr ""
+"Елементи са овим класама се никад не пресловљавају. Увек се прескачу: nwp-"
+"pismo-skip, notranslate, translate=\"no\", lang=\"en\", code, pre, скрипте и"
+" стилови."
+
+#: includes/class-nwp-pismo-admin-settings.php:453
+msgid "Other languages"
+msgstr "Други језици"
+
+#: includes/class-nwp-pismo-admin-settings.php:456
+msgid ""
+"Language codes in addresses (/en/, /de/ …) where the plugin does nothing at "
+"all. Leave empty to ignore all common language codes automatically."
+msgstr ""
+"Кодови језика у адресама (/en/, /de/ …) на којима додатак не ради ништа. "
+"Оставите празно да се аутоматски занемарују сви уобичајени кодови језика."
+
+#: includes/class-nwp-pismo-admin-settings.php:460
+msgid "Serbian dashboard"
+msgstr "Српска контролна табла"
+
+#: includes/class-nwp-pismo-admin-settings.php:463
+msgid "default translation"
+msgstr "подразумевани превод"
+
+#: includes/class-nwp-pismo-admin-settings.php:466
+msgid ""
+"The official Serbian WordPress translation is in Cyrillic. Choose Latin to "
+"show the whole dashboard in Latin. Every user can override this in their "
+"profile."
+msgstr ""
+"Званични српски превод Вордпреса је на ћирилици. Изаберите латиницу да цела "
+"контролна табла буде на латиници. Сваки корисник ово може да промени у свом "
+"профилу."
+
+#: includes/class-nwp-pismo-admin-settings.php:470
+#: includes/class-nwp-pismo-admin-settings.php:472
+msgid "Deleting the plugin"
+msgstr "Брисање додатка"
+
+#: includes/class-nwp-pismo-admin-settings.php:474
+msgid "Delete all data when the plugin is deleted"
+msgstr "Избриши све податке када се додатак избрише"
+
+#: includes/class-nwp-pismo-admin-settings.php:474
+msgid ""
+"Off (recommended): deleting the plugin keeps the settings, your dictionary, "
+"image pairs, post backups and the records that redirect old addresses, so a "
+"reinstalled plugin works as before. On: all of it is deleted together with "
+"the plugin. Your posts and pages are never changed."
+msgstr ""
+"Искључено (препоручено): брисање додатка чува подешавања, ваш речник, парове"
+" слика, резервне копије чланака и записе који преусмеравају старе адресе, па"
+" поново инсталиран додатак ради као раније. Укључено: све то се брише "
+"заједно са додатком. Ваши чланци и странице се никад не мењају."
+
+#. translators: %s: plugin name such as WPML
+#: includes/class-nwp-pismo-admin-tools.php:39
+#, php-format
+msgid "%s is active: the tools below process only content in Serbian."
+msgstr "%s је укључен: алати испод обрађују само садржај на српском."
+
+#. translators: %1$s: plugin name such as TranslatePress
+#: includes/class-nwp-pismo-admin-tools.php:41
+#, php-format
+msgid ""
+"This site is written in another language and %1$s translates it into "
+"Serbian. The plugin works on the Serbian pages. The tools that change saved "
+"content are not shown here: the translations are edited in %1$s."
+msgstr ""
+"Овај сајт је написан на другом језику, а %1$s га преводи на српски. Писмо "
+"ради на страницама на српском. Алати који мењају сачувани садржај овде нису "
+"приказани: преводи се уређују у додатку %1$s."
+
+#: includes/class-nwp-pismo-admin-tools.php:51
+msgid "Test transliteration"
+msgstr "Пробај пресловљавање"
+
+#: includes/class-nwp-pismo-admin-tools.php:52
+msgid ""
+"Type or paste any text (HTML allowed) and check the result with your current"
+" settings."
+msgstr ""
+"Упишите или налепите било који текст (дозвољен је HTML) и проверите резултат"
+" са тренутним подешавањима."
+
+#: includes/class-nwp-pismo-admin-tools.php:54
+msgid "Text to test"
+msgstr "Текст за пробу"
+
+#: includes/class-nwp-pismo-admin-tools.php:55
+msgid "\"dj\" → \"đ\""
+msgstr "„dj“ → „đ“"
+
+#: includes/class-nwp-pismo-admin-tools.php:57
+#: includes/class-nwp-pismo-admin-tools.php:211
+#: includes/class-nwp-pismo-converter.php:118
+#: includes/class-nwp-pismo-converter.php:169 assets/js/block.js:59
+msgid "Latin → Cyrillic"
+msgstr "Латиница → ћирилица"
+
+#: includes/class-nwp-pismo-admin-tools.php:58
+#: includes/class-nwp-pismo-admin-tools.php:210
+#: includes/class-nwp-pismo-converter.php:119
+#: includes/class-nwp-pismo-converter.php:170 assets/js/block.js:60
+msgid "Cyrillic → Latin"
+msgstr "Ћирилица → латиница"
+
+#: includes/class-nwp-pismo-admin-tools.php:60
+#: includes/class-nwp-pismo-converter.php:182
+msgid "Result"
+msgstr "Резултат"
+
+#: includes/class-nwp-pismo-admin-tools.php:61
+msgid "Copy result"
+msgstr "Копирај резултат"
+
+#: includes/class-nwp-pismo-admin-tools.php:64
+#: includes/class-nwp-pismo-admin-tools.php:70
+#: includes/class-nwp-pismo-admin.php:622
+msgid "Check fonts"
+msgstr "Провера словних ликова"
+
+#: includes/class-nwp-pismo-admin-tools.php:65
+msgid ""
+"Checks whether the fonts your theme uses contain Cyrillic letters and Latin "
+"letters with diacritics (č, ć, š, ž, đ). A font without them is replaced by "
+"a fallback font, and that version of the site looks different."
+msgstr ""
+"Проверава да ли словни ликови ваше теме садрже ћирилична слова и латинична "
+"слова са квачицама (č, ć, š, ž, đ). Словни лик без њих се замењује резервним"
+" словним ликом, па та верзија сајта изгледа другачије."
+
+#. translators: %s: date
+#: includes/class-nwp-pismo-admin-tools.php:74
+#, php-format
+msgid "Last check: %s"
+msgstr "Последња провера: %s"
+
+#: includes/class-nwp-pismo-admin-tools.php:79
+msgid "Font"
+msgstr "Словни лик"
+
+#: includes/class-nwp-pismo-admin-tools.php:79
+msgid "Used for"
+msgstr "Користи се за"
+
+#: includes/class-nwp-pismo-admin-tools.php:79
+msgid "Latin č ć š ž đ"
+msgstr "Латиница č ć š ž đ"
+
+#: includes/class-nwp-pismo-admin-tools.php:86 assets/js/fonts.js:162
+msgid "not loaded: cannot check"
+msgstr "није учитан: не може се проверити"
+
+#: includes/class-nwp-pismo-admin-tools.php:88
+#: includes/class-nwp-pismo-admin-tools.php:89 assets/js/fonts.js:166
+#: assets/js/fonts.js:167
+msgid "missing"
+msgstr "недостаје"
+
+#: includes/class-nwp-pismo-admin-tools.php:102
+msgid ""
+"Tip: fonts with full support include Roboto, Open Sans, Montserrat, Inter, "
+"Noto Sans, PT Sans and Source Sans 3. With Google Fonts, the \"cyrillic\" "
+"and \"latin-ext\" subsets must be loaded."
+msgstr ""
+"Савет: пуну подршку имају нпр. Roboto, Open Sans, Montserrat, Inter, Noto "
+"Sans, PT Sans и Source Sans 3. Код Google Fonts морају бити учитани скупови "
+"„cyrillic“ и „latin-ext“."
+
+#: includes/class-nwp-pismo-admin-tools.php:104
+msgid "Export / import settings"
+msgstr "Извоз / увоз подешавања"
+
+#: includes/class-nwp-pismo-admin-tools.php:105
+msgid "Move settings, your exceptions and words to another site."
+msgstr "Пренесите подешавања, изузетке и речи на други сајт."
+
+#: includes/class-nwp-pismo-admin-tools.php:106
+msgid "Download settings (JSON)"
+msgstr "Преузми подешавања (JSON)"
+
+#: includes/class-nwp-pismo-admin-tools.php:107
+msgid "Settings file to import"
+msgstr "Датотека подешавања за увоз"
+
+#: includes/class-nwp-pismo-admin-tools.php:109
+msgid "Only add exceptions and words (keep this site's other settings)"
+msgstr "Само додај изузетке и речи (остала подешавања овог сајта остају)"
+
+#: includes/class-nwp-pismo-admin-tools.php:112
+msgid "Page cache"
+msgstr "Кеш страница"
+
+#: includes/class-nwp-pismo-admin-tools.php:113
+msgid "If a page still shows the old script, clear the page cache."
+msgstr "Ако страница и даље приказује старо писмо, избришите кеш страница."
+
+#: includes/class-nwp-pismo-admin-tools.php:117
+msgid "Clear page cache"
+msgstr "Избриши кеш страница"
+
+#: includes/class-nwp-pismo-admin-tools.php:121
+msgid "Done."
+msgstr "Готово."
+
+#: includes/class-nwp-pismo-admin-tools.php:139
+msgid ""
+"The address of a page is the part after the domain: sajt.rs/usluge/ or "
+"sajt.rs/услуге/. Latin addresses are easier to share, type and read in every"
+" program."
+msgstr ""
+"Адреса странице је део после домена: sajt.rs/usluge/ или sajt.rs/услуге/. "
+"Латиничне адресе је лакше делити, куцати и читати у сваком програму."
+
+#: includes/class-nwp-pismo-admin-tools.php:147
+msgid "Change existing Cyrillic addresses to Latin"
+msgstr "Промените постојеће ћириличне адресе у латиницу"
+
+#: includes/class-nwp-pismo-admin-tools.php:149
+#: includes/class-nwp-pismo-admin-tools.php:184
+#: includes/class-nwp-pismo-admin-tools.php:186
+msgid "Content types:"
+msgstr "Врсте садржаја:"
+
+#: includes/class-nwp-pismo-admin-tools.php:156
+msgid "Count"
+msgstr "Преброј"
+
+#: includes/class-nwp-pismo-admin-tools.php:157
+msgid "Change post and page addresses"
+msgstr "Промени адресе чланака и страница"
+
+#: includes/class-nwp-pismo-admin-tools.php:160
+msgid "Count category / tag addresses"
+msgstr "Преброј адресе категорија и ознака"
+
+#: includes/class-nwp-pismo-admin-tools.php:161
+msgid "Change category / tag addresses"
+msgstr "Промени адресе категорија и ознака"
+
+#: includes/class-nwp-pismo-admin-tools.php:166
+msgid "Restore previous addresses"
+msgstr "Врати старе адресе"
+
+#: includes/class-nwp-pismo-admin-tools.php:169
+msgid "Restore post addresses"
+msgstr "Врати адресе чланака и страница"
+
+#: includes/class-nwp-pismo-admin-tools.php:170
+msgid "Restore category / tag addresses"
+msgstr "Врати адресе категорија и ознака"
+
+#: includes/class-nwp-pismo-admin-tools.php:172
+msgid ""
+"Puts back the Cyrillic addresses that the plugin changed. The Latin "
+"addresses keep working and redirect to them."
+msgstr ""
+"Враћа ћириличне адресе које је додатак променио. Латиничне адресе и даље "
+"раде и преусмеравају на њих."
+
+#: includes/class-nwp-pismo-admin-tools.php:179
+msgid "Transliterate stored content"
+msgstr "Преслови сачувани садржај"
+
+#: includes/class-nwp-pismo-admin-tools.php:180
+msgid ""
+"Permanently changes the script of titles, content and excerpts in the "
+"database. Not needed for showing the site in both scripts. Use it when you "
+"want to change the script your content is written in. The previous version "
+"of every post is saved and can be restored below."
+msgstr ""
+"Трајно мења писмо наслова, садржаја и одломака у бази. Није потребно за "
+"приказ сајта на оба писма. Користите када желите да промените писмо на ком "
+"је садржај написан. Претходна верзија сваког чланка се чува и може се "
+"вратити испод."
+
+#: includes/class-nwp-pismo-admin-tools.php:194
+#: includes/class-nwp-pismo-admin-tools.php:196
+msgid "Fields:"
+msgstr "Поља:"
+
+#: includes/class-nwp-pismo-admin-tools.php:197
+#: includes/class-nwp-pismo-post.php:92
+msgid "Title"
+msgstr "Наслов"
+
+#: includes/class-nwp-pismo-admin-tools.php:198
+msgid "Content"
+msgstr "Садржај"
+
+#: includes/class-nwp-pismo-admin-tools.php:199
+#: includes/class-nwp-pismo-post.php:93
+msgid "Excerpt"
+msgstr "Одломак"
+
+#: includes/class-nwp-pismo-admin-tools.php:201
+msgid "ACF fields (text, text area, editor)"
+msgstr "ACF поља (текст, више редова, уређивач)"
+
+#: includes/class-nwp-pismo-admin-tools.php:207
+#: includes/class-nwp-pismo-admin-tools.php:209
+msgid "Direction:"
+msgstr "Смер:"
+
+#: includes/class-nwp-pismo-admin-tools.php:217
+msgid "Count posts to change"
+msgstr "Преброј чланке за промену"
+
+#: includes/class-nwp-pismo-admin-tools.php:218 assets/js/editor.js:342
+msgid "Transliterate"
+msgstr "Преслови"
+
+#: includes/class-nwp-pismo-admin-tools.php:219
+msgid "Restore previous versions"
+msgstr "Врати претходне верзије"
+
+#: includes/class-nwp-pismo-admin-tools.php:225
+msgid ""
+"Block builders (GreenShift, Stackable and other blocks that keep text in "
+"their settings) are converted together with the text, so the editor shows "
+"them without errors."
+msgstr ""
+"Конструктори блокова (GreenShift, Stackable и други блокови који чувају "
+"текст у својим подешавањима) пресловљавају се заједно са текстом, па их "
+"уређивач приказује без грешака."
+
+#: includes/class-nwp-pismo-admin-tools.php:227
+msgid ""
+"Page builders that store content outside the editor (Elementor, Divi data) "
+"are shown correctly on the site, but are not changed by this tool. Single "
+"posts can also be converted from the posts list (row and bulk actions) and "
+"inside the block editor."
+msgstr ""
+"Конструктори страница који чувају садржај ван уређивача (Elementor, Divi) се"
+" на сајту приказују исправно, али их овај алат не мења. Појединачни чланци "
+"могу да се преслове и из списка чланака (акције у реду и групне акције) и у "
+"уређивачу блокова."
+
+#: includes/class-nwp-pismo-admin-tools.php:251
+msgid ""
+"The shop addresses are Latin now. The old Cyrillic addresses redirect (301) "
+"to them while the plugin is active."
+msgstr ""
+"Адресе продавнице су сада латиничне. Старе ћириличне адресе преусмеравају "
+"(301) на њих док је додатак укључен."
+
+#: includes/class-nwp-pismo-admin-tools.php:253
+msgid ""
+"The shop keeps its Cyrillic addresses. You can switch them to Latin here at "
+"any time."
+msgstr ""
+"Продавница задржава ћириличне адресе. Овде их у сваком тренутку можете "
+"пребацити на латиницу."
+
+#: includes/class-nwp-pismo-admin-tools.php:255
+msgid "Shop addresses (WooCommerce)"
+msgstr "Адресе продавнице (WooCommerce)"
+
+#: includes/class-nwp-pismo-admin-tools.php:257
+msgid "Your shop already uses Cyrillic addresses:"
+msgstr "Ваша продавница већ користи ћириличне адресе:"
+
+#: includes/class-nwp-pismo-admin-tools.php:264
+msgid ""
+"The plugin has not changed them: search engines, links in emails, ads and "
+"other sites know these addresses. If you switch to Latin, the old addresses "
+"redirect (301) to the new ones while the plugin is active, and the Latin "
+"addresses stay even after the plugin is deactivated."
+msgstr ""
+"Додатак их није мењао: претраживачи, везе у е-пошти, огласи и други сајтови "
+"знају ове адресе. Ако пређете на латиницу, старе адресе преусмеравају (301) "
+"на нове док је додатак укључен, а латиничне адресе остају и кад се додатак "
+"искључи."
+
+#: includes/class-nwp-pismo-admin-tools.php:266
+msgid ""
+"Should you remove the plugin one day, keep the redirects with another plugin"
+" or switch back to Cyrillic here before removing it."
+msgstr ""
+"Ако једног дана уклоните додатак, задржите преусмерења другим додатком или "
+"се овде вратите на ћирилицу пре уклањања."
+
+#: includes/class-nwp-pismo-admin-tools.php:272
+msgid "Switch the shop addresses to Latin (recommended)"
+msgstr "Пребаци адресе продавнице на латиницу (препоручено)"
+
+#: includes/class-nwp-pismo-admin-tools.php:273
+msgid "Keep Cyrillic"
+msgstr "Задржи ћирилицу"
+
+#: includes/class-nwp-pismo-admin-tools.php:276
+msgid ""
+"The shop keeps its Cyrillic addresses (your choice). The Latin version of "
+"the site uses them too."
+msgstr ""
+"Продавница задржава ћириличне адресе (ваш избор). Користи их и латинична "
+"верзија сајта."
+
+#: includes/class-nwp-pismo-admin-tools.php:280
+msgid "Switch the shop addresses to Latin"
+msgstr "Пребаци адресе продавнице на латиницу"
+
+#: includes/class-nwp-pismo-admin-tools.php:283
+msgid ""
+"The shop addresses are Latin; the previous Cyrillic ones redirect (301) "
+"while the plugin is active."
+msgstr ""
+"Адресе продавнице су латиничне; раније ћириличне преусмеравају (301) док је "
+"додатак укључен."
+
+#: includes/class-nwp-pismo-admin-tools.php:284
+msgid ""
+"Put the Cyrillic shop addresses back? The Latin addresses stop working."
+msgstr ""
+"Вратити ћириличне адресе продавнице? Латиничне адресе престају да раде."
+
+#: includes/class-nwp-pismo-admin-tools.php:287
+msgid "Restore the Cyrillic shop addresses"
+msgstr "Врати ћириличне адресе продавнице"
+
+#: includes/class-nwp-pismo-admin-tools.php:303
+msgid "Address bases"
+msgstr "Основе адреса"
+
+#: includes/class-nwp-pismo-admin-tools.php:304
+msgid ""
+"Fixed parts of addresses that come from the translation or the Permalinks "
+"settings. They are always Latin; the Cyrillic form, where there was one, "
+"redirects (301) to the Latin one."
+msgstr ""
+"Стални делови адреса који долазе из превода или из подешавања сталних веза. "
+"Увек су на латиници; ћирилични облик, где га је било, преусмерава (301) на "
+"латинични."
+
+#: includes/class-nwp-pismo-admin-tools.php:306
+msgid ""
+"The WooCommerce bases are the exception: they stay as they are until you "
+"choose above."
+msgstr ""
+"WooCommerce основе су изузетак: остају какве јесу док не изаберете изнад."
+
+#: includes/class-nwp-pismo-admin-tools.php:309
+msgid "Base"
+msgstr "Основа"
+
+#: includes/class-nwp-pismo-admin-tools.php:309
+msgid "Address"
+msgstr "Адреса"
+
+#: includes/class-nwp-pismo-admin-tools.php:309
+msgid "Old address (redirects)"
+msgstr "Стара адреса (преусмерава)"
+
+#: includes/class-nwp-pismo-admin.php:65 assets/js/block.js:23
+msgid "Links (Ћирилица | Latinica)"
+msgstr "Везе (Ћирилица | Latinica)"
+
+#: includes/class-nwp-pismo-admin.php:67 assets/js/block.js:25
+msgid "Single link to the other script"
+msgstr "Једна веза ка другом писму"
+
+#: includes/class-nwp-pismo-admin.php:68 assets/js/block.js:26
+msgid "Dropdown"
+msgstr "Падајући изборник"
+
+#: includes/class-nwp-pismo-admin.php:76
+#: includes/class-nwp-pismo-nav-menus.php:147
+#: includes/class-nwp-pismo-nav-menus.php:161
+#: includes/class-nwp-pismo-nav-menus.php:187
+#: includes/class-nwp-pismo-post.php:79
+msgid "Cyrillic and Latin"
+msgstr "Ћирилица и латиница"
+
+#. translators: %s: cache plugin names
+#: includes/class-nwp-pismo-admin.php:143
+#: includes/class-nwp-pismo-admin.php:191
+#: includes/class-nwp-pismo-admin.php:592
+msgid "Settings"
+msgstr "Подешавања"
+
+#: includes/class-nwp-pismo-admin.php:145
+#: includes/class-nwp-pismo-admin.php:823
+msgid "Tools"
+msgstr "Алати"
+
+#: includes/class-nwp-pismo-admin.php:146
+#: includes/class-nwp-pismo-admin.php:365
+#: includes/class-nwp-pismo-admin.php:822
+msgid "User guide"
+msgstr "Упутство"
+
+#: includes/class-nwp-pismo-admin.php:350
+msgid ""
+"Choose the script of the site, the switcher for visitors, page addresses and"
+" what is transliterated, then click \"Save Changes\". Nothing on the site "
+"changes before the first save."
+msgstr ""
+"Изаберите писмо сајта, прекидач за посетиоце, адресе страница и шта се "
+"пресловљава, па притисните „Сачувај измене“. Пре првог чувања на сајту се "
+"ништа не мења."
+
+#: includes/class-nwp-pismo-admin.php:351
+msgid ""
+"My dictionary holds your decisions about words: exceptions, words that stay "
+"in Latin, protected names and checked words. Check words on your site lists "
+"the words of your content that are not in the Serbian dictionary, so you can"
+" decide about each one."
+msgstr ""
+"Мој речник чува ваше одлуке о речима: изузетке, речи које остају латиницом, "
+"заштићене називе и проверене речи. Провера речи на сајту наводи речи вашег "
+"садржаја којих нема у српском речнику, да одлучите о свакој."
+
+#: includes/class-nwp-pismo-admin.php:352
+msgid ""
+"Change Cyrillic page addresses to Latin, transliterate stored content, test "
+"the transliteration, check the fonts of your theme, move settings to another"
+" site and clear the page cache."
+msgstr ""
+"Промените ћириличне адресе страница у латиничне, пресловите сачувани "
+"садржај, пробајте пресловљавање, проверите словне ликове теме, пренесите "
+"подешавања на други сајт и избришите кеш страница."
+
+#: includes/class-nwp-pismo-admin.php:353
+msgid "The complete user guide of the plugin, chapter by chapter."
+msgstr "Цело упутство за додатак, поглавље по поглавље."
+
+#: includes/class-nwp-pismo-admin.php:359
+msgid "Overview"
+msgstr "Преглед"
+
+#: includes/class-nwp-pismo-admin.php:364
+msgid "For more information:"
+msgstr "За више информација:"
+
+#: includes/class-nwp-pismo-admin.php:366
+msgid "Support forum"
+msgstr "Форум подршке"
+
+#: includes/class-nwp-pismo-admin.php:419
+msgid "Dashboard script"
+msgstr "Писмо контролне табле"
+
+#: includes/class-nwp-pismo-admin.php:422
+msgid "Show the Serbian dashboard in"
+msgstr "Прикажи српску контролну таблу на"
+
+#: includes/class-nwp-pismo-admin.php:425
+msgid "Site default"
+msgstr "Подразумевано за сајт"
+
+#: includes/class-nwp-pismo-admin.php:429
+msgid ""
+"Applies when your language is Serbian (sr_RS), whose translation is written "
+"in Cyrillic."
+msgstr "Важи када је ваш језик српски (sr_RS), чији је превод на ћирилици."
+
+#: includes/class-nwp-pismo-admin.php:498
+msgid "View the site in Latin"
+msgstr "Погледај сајт на латиници"
+
+#: includes/class-nwp-pismo-admin.php:498
+msgid "View the site in Cyrillic"
+msgstr "Погледај сајт на ћирилици"
+
+#: includes/class-nwp-pismo-admin.php:521
+msgid "Hide this notice"
+msgstr "Сакриј ово обавештење"
+
+#: includes/class-nwp-pismo-admin.php:525
+msgid "Nikolic Serbian Cyrillic and Latin does not work on the site yet."
+msgstr "Додатак Писмо још не ради на сајту."
+
+#: includes/class-nwp-pismo-admin.php:526
+msgid ""
+"Review its settings and save them: nothing on your site changes before that."
+msgstr ""
+"Прегледајте његова подешавања и сачувајте их: до тада се на сајту ништа не "
+"мења."
+
+#: includes/class-nwp-pismo-admin.php:528
+msgid "Open settings"
+msgstr "Отвори подешавања"
+
+#. translators: %s: plugin name
+#: includes/class-nwp-pismo-admin.php:581
+#, php-format
+msgid ""
+"%s is active as well. Two transliteration plugins cause double conversion. "
+"Deactivate it."
+msgstr ""
+"Укључен је и %s. Два додатка за пресловљавање праве двоструко пресловљавање."
+" Искључите га."
+
+#. translators: %s: plugin name
+#: includes/class-nwp-pismo-admin.php:581
+#: includes/class-nwp-pismo-admin.php:584
+#: includes/class-nwp-pismo-admin.php:587
+msgid "Plugins"
+msgstr "Додаци"
+
+#: includes/class-nwp-pismo-admin.php:584
+msgid ""
+"\"Srpski prevod na latinici\" (srlatin) is active. This plugin already does "
+"this. Deactivate it."
+msgstr ""
+"Укључен је „Srpski prevod na latinici“ (srlatin). Додатак то већ ради. "
+"Искључите га."
+
+#: includes/class-nwp-pismo-admin.php:587
+msgid "The Serbian dictionary is missing. Reinstall the plugin."
+msgstr "Недостаје српски речник. Поново инсталирајте додатак."
+
+#. translators: %s: cache plugin names
+#: includes/class-nwp-pismo-admin.php:592
+#, php-format
+msgid ""
+"%s serves one cached copy of the page to everyone, so in cookie mode "
+"visitors get the other script. Switch to \"Separate URLs\" under Settings → "
+"Script."
+msgstr ""
+"%s свима сервира једну кеширану копију странице, па у режиму колачића "
+"посетиоци добијају друго писмо. Пређите на „Одвојене адресе“ под Подешавања "
+"→ Писмо."
+
+#. translators: %s: example address such as /производ
+#: includes/class-nwp-pismo-admin.php:597
+#, php-format
+msgid ""
+"The shop addresses are Cyrillic (%s…): choose in Tools → Page addresses "
+"whether to switch them to Latin."
+msgstr ""
+"Адресе продавнице су ћириличне (%s…): у Алати → Адресе страница изаберите да"
+" ли да пређу на латиницу."
+
+#. translators: %s: example address such as /производ
+#: includes/class-nwp-pismo-admin.php:597
+msgid "Page addresses"
+msgstr "Адресе страница"
+
+#. translators: 1: number of pairs, 2: links to the items
+#: includes/class-nwp-pismo-admin.php:610
+#, php-format
+msgid ""
+"%1$d pair of images or files has no script chosen and does nothing until you"
+" choose \"Cyrillic version\" or \"Latin version\" in the Media Library: %2$s"
+msgid_plural ""
+"%1$d pairs of images or files have no script chosen and do nothing until you"
+" choose \"Cyrillic version\" or \"Latin version\" in the Media Library: %2$s"
+msgstr[0] ""
+"%1$d пар слика или датотека нема изабрано писмо и не ради ништа док у "
+"медијској библиотеци не изаберете „Ћирилична верзија“ или „Латинична "
+"верзија“: %2$s"
+msgstr[1] ""
+"%1$d пара слика или датотека немају изабрано писмо и не раде ништа док у "
+"медијској библиотеци не изаберете „Ћирилична верзија“ или „Латинична "
+"верзија“: %2$s"
+msgstr[2] ""
+"%1$d парова слика или датотека нема изабрано писмо и не ради ништа док у "
+"медијској библиотеци не изаберете „Ћирилична верзија“ или „Латинична "
+"верзија“: %2$s"
+
+#: includes/class-nwp-pismo-admin.php:614
+msgid "Media Library"
+msgstr "Медијска библиотека"
+
+#. translators: %d: number of pages
+#: includes/class-nwp-pismo-admin.php:628
+#, php-format
+msgid "%d page still contains placeholder text (Lorem ipsum)."
+msgid_plural "%d pages still contain placeholder text (Lorem ipsum)."
+msgstr[0] "%d страница још садржи пробни текст (Lorem ipsum)."
+msgstr[1] "%d странице још садрже пробни текст (Lorem ipsum)."
+msgstr[2] "%d страница још садржи пробни текст (Lorem ipsum)."
+
+#. translators: %d: number of pages
+#: includes/class-nwp-pismo-admin.php:628 assets/js/editor.js:496
+#: assets/js/editor.js:505 assets/js/editor.js:506 assets/js/editor.js:507
+msgid "Check words"
+msgstr "Провера речи"
+
+#: includes/class-nwp-pismo-admin.php:668
+msgid ""
+"New pages, posts, products and categories automatically get Latin addresses:"
+" Услуге → /usluge/."
+msgstr ""
+"Нове странице, чланци, производи и категорије аутоматски добијају адресе на "
+"латиници: Услуге → /usluge/."
+
+#: includes/class-nwp-pismo-admin.php:669
+msgid ""
+"Existing Cyrillic addresses are never changed automatically, only when you "
+"choose it in Tools → Page addresses."
+msgstr ""
+"Постојеће ћириличне адресе се никада не мењају саме, само када ви то "
+"изаберете у Алати → Адресе страница."
+
+#: includes/class-nwp-pismo-admin.php:670
+msgid ""
+"A changed address keeps working: the old address redirects (301) to the new "
+"one, so links, bookmarks and Google rankings are kept. It can be undone."
+msgstr ""
+"Промењена адреса и даље ради: стара адреса преусмерава (301) на нову, па се "
+"везе, обележивачи и позиције на Гуглу чувају. Може се поништити."
+
+#: includes/class-nwp-pismo-admin.php:671
+msgid ""
+"If you change the address of a page by hand, the old address redirects to "
+"the new one as well."
+msgstr ""
+"Ако ручно промените адресу странице, и тада стара адреса преусмерава на "
+"нову."
+
+#: includes/class-nwp-pismo-admin.php:672
+msgid ""
+"The Latin version of the site uses the same addresses with /lat/ in front: "
+"/lat/usluge/ (the Cyrillic version /cir/ when Latin is the default)."
+msgstr ""
+"Латинична верзија сајта користи исте адресе са /lat/ испред: /lat/usluge/ "
+"(ћирилична верзија /cir/ када је латиница подразумевана)."
+
+#: includes/class-nwp-pismo-admin.php:673
+msgid ""
+"Email addresses, links in texts, phone numbers and codes are never changed."
+msgstr ""
+"Адресе е-поште, везе у текстовима, бројеви телефона и кодови се никада не "
+"мењају."
+
+#: includes/class-nwp-pismo-admin.php:751
+msgid "You are not allowed to do this."
+msgstr "Немате дозволу за ову радњу."
+
+#: includes/class-nwp-pismo-admin.php:774
+msgid "Cyrillic and Latin:"
+msgstr "Ћирилица и латиница:"
+
+#. translators: %s: example address such as /производ
+#: includes/class-nwp-pismo-admin.php:776
+#, php-format
+msgid ""
+"your shop uses Cyrillic addresses (%s…). They stay as they are until you "
+"choose whether to switch them to Latin."
+msgstr ""
+"ваша продавница користи ћириличне адресе (%s…). Остају какве јесу док не "
+"изаберете да ли да пређу на латиницу."
+
+#: includes/class-nwp-pismo-admin.php:778
+msgid "Decide"
+msgstr "Изабери"
+
+#. translators: %d: number of addresses
+#: includes/class-nwp-pismo-admin.php:790
+#, php-format
+msgid "%d address is still in Cyrillic."
+msgid_plural "%d addresses are still in Cyrillic."
+msgstr[0] "%d адреса је још на ћирилици."
+msgstr[1] "%d адресе су још на ћирилици."
+msgstr[2] "%d адреса је још на ћирилици."
+
+#: includes/class-nwp-pismo-admin.php:797
+msgid "All page addresses are in Latin."
+msgstr "Све адресе страница су на латиници."
+
+#. translators: %d: number of addresses
+#: includes/class-nwp-pismo-admin.php:801
+#, php-format
+msgid "%d old address redirects (301) to its new Latin address."
+msgid_plural "%d old addresses redirect (301) to their new Latin addresses."
+msgstr[0] "%d стара адреса преусмерава (301) на нову латиничну адресу."
+msgstr[1] "%d старе адресе преусмеравају (301) на нове латиничне адресе."
+msgstr[2] "%d старих адреса преусмерава (301) на нове латиничне адресе."
+
+#: includes/class-nwp-pismo-admin.php:809
+msgid ""
+"This site can be read in Cyrillic and Latin script. The chosen script is "
+"remembered in the cookie \"nwp_pismo\" (value \"lat\" or \"cir\", valid for "
+"one year)."
+msgstr ""
+"Овај сајт може да се чита на ћирилици и латиници. Изабрано писмо се памти у "
+"колачићу „nwp_pismo“ (вредност „lat“ или „cir“, важи годину дана)."
+
+#: includes/class-nwp-pismo-admin.php:809
+msgid ""
+"It contains no personal data and is not shared with anyone. For shop orders,"
+" the script used at checkout is saved with the order so that emails are sent"
+" in the same script."
+msgstr ""
+"Не садржи личне податке и не дели се ни са ким. Код поруџбина у продавници, "
+"писмо коришћено при наплати чува се уз поруџбину да би е-пошта била послата "
+"на истом писму."
+
+#: includes/class-nwp-pismo-bases.php:541
+msgid "Product"
+msgstr "Производ"
+
+#: includes/class-nwp-pismo-bases.php:542
+msgid "Product category"
+msgstr "Категорија производа"
+
+#: includes/class-nwp-pismo-bases.php:543
+msgid "Product tag"
+msgstr "Ознака производа"
+
+#: includes/class-nwp-pismo-bases.php:544
+msgid "Product attribute"
+msgstr "Атрибут производа"
+
+#: includes/class-nwp-pismo-bases.php:550
+msgid "Category"
+msgstr "Категорија"
+
+#: includes/class-nwp-pismo-bases.php:551
+msgid "Tag"
+msgstr "Ознака"
+
+#: includes/class-nwp-pismo-bases.php:555
+msgid "Taxonomy"
+msgstr "Таксономија"
+
+#: includes/class-nwp-pismo-bases.php:555
+msgid "Post type"
+msgstr "Врста садржаја"
+
+#: includes/class-nwp-pismo-bricks-element.php:34
+#: includes/class-nwp-pismo-elementor-widget.php:30
+#: includes/class-nwp-pismo-widget.php:21
+msgid "Script switcher (Cyrillic and Latin)"
+msgstr "Прекидач писма (Ћирилица и латиница)"
+
+#: includes/class-nwp-pismo-bricks-element.php:52
+#: includes/class-nwp-pismo-elementor-widget.php:74 assets/js/block.js:19
+msgid "Style"
+msgstr "Стил"
+
+#: includes/class-nwp-pismo-bricks-element.php:55
+#: includes/class-nwp-pismo-elementor-widget.php:78
+msgid "Two links (Ћирилица | Latinica)"
+msgstr "Две везе (Ћирилица | Latinica)"
+
+#: includes/class-nwp-pismo-bricks-element.php:56
+#: includes/class-nwp-pismo-elementor-widget.php:79
+msgid "Pill with two halves"
+msgstr "Пилула са две половине"
+
+#: includes/class-nwp-pismo-bricks-element.php:57
+#: includes/class-nwp-pismo-elementor-widget.php:80
+msgid "One link to the other script"
+msgstr "Једна веза ка другом писму"
+
+#: includes/class-nwp-pismo-bricks-element.php:58
+#: includes/class-nwp-pismo-elementor-widget.php:81
+msgid "Drop-down list"
+msgstr "Падајућа листа"
+
+#: includes/class-nwp-pismo-bricks-element.php:65
+#: includes/class-nwp-pismo-elementor-widget.php:88
+msgid "Separator"
+msgstr "Раздвајач"
+
+#: includes/class-nwp-pismo-bricks-element.php:74
+#: includes/class-nwp-pismo-elementor-widget.php:120
+msgid ""
+"Labels and colours come from Cyrillic and Latin → Settings → Switcher. The "
+"switcher is shown only on pages in Serbian."
+msgstr ""
+"Називи и боје долазе из Ћирилица и латиница → Подешавања → Прекидач. "
+"Прекидач се приказује само на страницама на српском."
+
+#: includes/class-nwp-pismo-content.php:84
+msgid "Post not found."
+msgstr "Чланак није пронађен."
+
+#: includes/class-nwp-pismo-content.php:88
+msgid "Someone is editing this post right now."
+msgstr "Неко управо уређује овај чланак."
+
+#: includes/class-nwp-pismo-content.php:165
+msgid ""
+"Not changed: your account may not save all the markup this content contains "
+"(iframes, SVG, forms), so part of it would be lost. Ask an administrator to "
+"run the tool."
+msgstr ""
+"Није промењено: ваш налог не сме да сачува сав HTML који овај садржај има "
+"(iframe, SVG, обрасци), па би део био изгубљен. Замолите администратора да "
+"покрене алат."
+
+#. translators: %s: plugin name such as TranslatePress
+#: includes/class-nwp-pismo-content.php:735
+#, php-format
+msgid ""
+"The original content of this site is not in Serbian (%s translates it). "
+"Content tools work only on content written in Serbian."
+msgstr ""
+"Оригинални садржај овог сајта није на српском (преводи га %s). Алати за "
+"садржај раде само са садржајем написаним на српском."
+
+#: includes/class-nwp-pismo-content.php:781 assets/js/tools.js:67
+msgid "Select at least one content type."
+msgstr "Изаберите бар једну врсту садржаја."
+
+#: includes/class-nwp-pismo-content.php:842 assets/js/tools.js:176
+msgid "This is not a settings file of this plugin."
+msgstr "Ово није датотека са подешавањима овог додатка."
+
+#: includes/class-nwp-pismo-content.php:940
+msgid "→ Latin"
+msgstr "→ Латиница"
+
+#: includes/class-nwp-pismo-content.php:941
+msgid "→ Cyrillic"
+msgstr "→ Ћирилица"
+
+#: includes/class-nwp-pismo-content.php:944
+#: includes/class-nwp-pismo-content.php:983
+msgid "Undo transliteration"
+msgstr "Поништи пресловљавање"
+
+#: includes/class-nwp-pismo-content.php:961
+msgid "You are not allowed to edit this post."
+msgstr "Немате дозволу да мењате овај чланак."
+
+#: includes/class-nwp-pismo-content.php:981 assets/js/editor.js:224
+msgid "Transliterate to Latin"
+msgstr "Преслови на латиницу"
+
+#: includes/class-nwp-pismo-content.php:982 assets/js/editor.js:218
+msgid "Transliterate to Cyrillic"
+msgstr "Преслови на ћирилицу"
+
+#. translators: %d: number of posts
+#: includes/class-nwp-pismo-content.php:1023
+#, php-format
+msgid ""
+"Cyrillic and Latin: %d post updated. The previous version is saved and can "
+"be restored."
+msgid_plural ""
+"Cyrillic and Latin: %d posts updated. Previous versions are saved and can be"
+" restored."
+msgstr[0] ""
+"Ћирилица и латиница: ажуриран је %d чланак. Претходна верзија је сачувана и "
+"може се вратити."
+msgstr[1] ""
+"Ћирилица и латиница: ажурирана су %d чланка. Претходне верзије су сачуване и"
+" могу се вратити."
+msgstr[2] ""
+"Ћирилица и латиница: ажурирано је %d чланака. Претходне верзије су сачуване "
+"и могу се вратити."
+
+#: includes/class-nwp-pismo-content.php:1026
+msgid "Cyrillic and Latin: nothing to change."
+msgstr "Ћирилица и латиница: нема ничега за промену."
+
+#: includes/class-nwp-pismo-converter.php:120
+msgid "Copied."
+msgstr "Копирано."
+
+#: includes/class-nwp-pismo-converter.php:121
+msgid "The text is too long. Maximum number of characters:"
+msgstr "Текст је предугачак. Највећи број знакова:"
+
+#: includes/class-nwp-pismo-converter.php:122
+msgid "Conversion failed. Please try again."
+msgstr "Пресловљавање није успело. Покушајте поново."
+
+#: includes/class-nwp-pismo-converter.php:123
+msgid "Too many requests. Please wait a minute."
+msgstr "Превише захтева. Сачекајте минут."
+
+#: includes/class-nwp-pismo-converter.php:124
+msgid "characters"
+msgstr "знакова"
+
+#: includes/class-nwp-pismo-converter.php:125
+msgid "words"
+msgstr "речи"
+
+#: includes/class-nwp-pismo-converter.php:126
+msgid "Detected:"
+msgstr "Препознато:"
+
+#: includes/class-nwp-pismo-converter.php:127
+msgid "Stayed in Latin:"
+msgstr "Остало латиницом:"
+
+#: includes/class-nwp-pismo-converter.php:129
+#: includes/class-nwp-pismo-converter.php:130
+msgid "brand or app"
+msgstr "бренд или апликација"
+
+#: includes/class-nwp-pismo-converter.php:131
+msgid "English word"
+msgstr "Енглеска реч"
+
+#: includes/class-nwp-pismo-converter.php:132
+msgid "foreign letters or code"
+msgstr "страна слова или ознака"
+
+#: includes/class-nwp-pismo-converter.php:133
+msgid "brand name"
+msgstr "назив brenda"
+
+#: includes/class-nwp-pismo-converter.php:134
+msgid "Roman numeral"
+msgstr "Римски број"
+
+#: includes/class-nwp-pismo-converter.php:135
+msgid "placeholder text"
+msgstr "пробни текст"
+
+#: includes/class-nwp-pismo-converter.php:136
+msgid "exception"
+msgstr "изузетак"
+
+#: includes/class-nwp-pismo-converter.php:137
+msgid "link, email or code"
+msgstr "веза, е-пошта или код"
+
+#: includes/class-nwp-pismo-converter.php:138
+msgid "name or English phrase"
+msgstr "назив или енглески израз"
+
+#: includes/class-nwp-pismo-converter.php:167 assets/js/block.js:54
+msgid "Direction"
+msgstr "Смер"
+
+#: includes/class-nwp-pismo-converter.php:168 assets/js/block.js:58
+msgid "Automatic"
+msgstr "Аутоматски"
+
+#: includes/class-nwp-pismo-converter.php:173
+msgid "Try an example"
+msgstr "Испробајте пример"
+
+#: includes/class-nwp-pismo-converter.php:177
+msgid "Your text"
+msgstr "Ваш текст"
+
+#: includes/class-nwp-pismo-converter.php:178
+msgid "Type or paste text in Latin or Cyrillic…"
+msgstr "Упишите или налепите текст на латиници или ћирилици…"
+
+#: includes/class-nwp-pismo-converter.php:185
+msgid "Copy"
+msgstr "Копирај"
+
+#: includes/class-nwp-pismo-converter.php:186
+msgid "Swap"
+msgstr "Замени"
+
+#: includes/class-nwp-pismo-converter.php:187
+msgid "Download .txt"
+msgstr "Преузми .txt"
+
+#: includes/class-nwp-pismo-converter.php:188
+msgid "Clear"
+msgstr "Уклони"
+
+#: includes/class-nwp-pismo-converter.php:193
+msgid "Latin text is written without diacritics"
+msgstr "Текст на латиници је без квачица"
+
+#: includes/class-nwp-pismo-converter.php:195
+msgid "Uses a Serbian dictionary:"
+msgstr "Користи српски речник:"
+
+#: includes/class-nwp-pismo-converter.php:195
+msgid "English words, brands, links and email addresses stay in Latin."
+msgstr "Енглеске речи, брендови, везе и адресе е-поште остају на латиници."
+
+#: includes/class-nwp-pismo-dictionary.php:182
+msgid "An exception starts from the word in Latin."
+msgstr "Изузетак полази од речи на латиници."
+
+#: includes/class-nwp-pismo-dictionary.php:476
+msgid "in the Serbian dictionary"
+msgstr "у српском речнику"
+
+#: includes/class-nwp-pismo-dictionary.php:477
+msgid "diacritics restored"
+msgstr "враћене квачице"
+
+#: includes/class-nwp-pismo-dictionary.php:478
+msgid "not in the dictionary: transliterated by rules"
+msgstr "није у речнику: пресловљено по правилима"
+
+#: includes/class-nwp-pismo-dictionary.php:479
+msgid "transliterated by rules"
+msgstr "пресловљено по правилима"
+
+#: includes/class-nwp-pismo-dictionary.php:480
+msgid "your exception"
+msgstr "ваш изузетак"
+
+#: includes/class-nwp-pismo-dictionary.php:481
+msgid "stays in Latin (your list or built-in list)"
+msgstr "остаје латиницом (ваш или уграђени списак)"
+
+#: includes/class-nwp-pismo-dictionary.php:482
+msgid "English word: stays in Latin"
+msgstr "Енглеска реч: остаје латиницом"
+
+#: includes/class-nwp-pismo-dictionary.php:483
+msgid "foreign letters, currency or brand: stays in Latin"
+msgstr "страна слова, валута или бренд: остаје латиницом"
+
+#: includes/class-nwp-pismo-dictionary.php:484
+msgid "brand name (CamelCase): stays in Latin"
+msgstr "назив бренда (CamelCase): остаје латиницом"
+
+#: includes/class-nwp-pismo-dictionary.php:485
+msgid "Roman numeral: stays in Latin"
+msgstr "Римски број: остаје латиницом"
+
+#: includes/class-nwp-pismo-dictionary.php:486
+msgid "foreign name: stays Latin"
+msgstr "страни назив: остаје латиницом"
+
+#: includes/class-nwp-pismo-dictionary.php:487
+msgid "foreign name: Cyrillic by pronunciation"
+msgstr "страни назив: ћирилицом по изговору"
+
+#: includes/class-nwp-pismo-dictionary.php:488
+msgid "foreign name: written by pronunciation"
+msgstr "страно име: пише се по изговору"
+
+#: includes/class-nwp-pismo-dictionary.php:489
+msgid "protected name: never changes"
+msgstr "заштићен назив: никад се не мења"
+
+#: includes/class-nwp-pismo-dictionary.php:490
+msgid "several words"
+msgstr "више речи"
+
+#: includes/class-nwp-pismo-dictionary.php:491
+msgid "nothing to transliterate"
+msgstr "нема шта да се пресловљава"
+
+#: includes/class-nwp-pismo-elementor-widget.php:67
+msgid "Switcher"
+msgstr "Прекидач"
+
+#: includes/class-nwp-pismo-elementor-widget.php:97
+msgid "Alignment"
+msgstr "Поравнање"
+
+#: includes/class-nwp-pismo-elementor-widget.php:101
+msgid "Left"
+msgstr "Лево"
+
+#: includes/class-nwp-pismo-elementor-widget.php:105
+msgid "Center"
+msgstr "Средина"
+
+#: includes/class-nwp-pismo-elementor-widget.php:109
+msgid "Right"
+msgstr "Десно"
+
+#: includes/class-nwp-pismo-elementor-widget.php:129 assets/js/fonts.js:13
+msgid "Text"
+msgstr "Текст"
+
+#: includes/class-nwp-pismo-elementor-widget.php:143
+msgid "Text colour"
+msgstr "Боја текста"
+
+#: includes/class-nwp-pismo-elementor-widget.php:151
+msgid "Current script colour"
+msgstr "Боја текућег писма"
+
+#: includes/class-nwp-pismo-fonts.php:199
+msgid "Cyrillic is not loaded (the font has it)"
+msgstr "Ћирилица није учитана (словни лик је има)"
+
+#: includes/class-nwp-pismo-fonts.php:199
+msgid "no Cyrillic letters"
+msgstr "нема ћириличних слова"
+
+#. translators: %s: missing letters, e.g. č ć š ž đ
+#: includes/class-nwp-pismo-fonts.php:203
+#, php-format
+msgid "%s not loaded"
+msgstr "%s нису учитана"
+
+#. translators: %s: missing letters, e.g. č ć š ž đ
+#: includes/class-nwp-pismo-fonts.php:203
+#, php-format
+msgid "no %s"
+msgstr "нема %s"
+
+#: includes/class-nwp-pismo-fonts.php:206
+msgid ""
+"Turn on Cyrillic and Latin Extended (latin-ext) where the fonts are loaded "
+"(theme settings or \"load fonts locally\")."
+msgstr ""
+"Укључите ћирилицу и проширену латиницу (latin-ext) тамо где се учитавају "
+"словни ликови (подешавања теме или „учитавање словних ликова локално“)."
+
+#: includes/class-nwp-pismo-fonts.php:208
+msgid ""
+"Choose a font that has them, e.g. Roboto, Open Sans, Montserrat, Inter or "
+"Noto Sans."
+msgstr ""
+"Изаберите словни лик који их има, нпр. Roboto, Open Sans, Montserrat, Inter "
+"или Noto Sans."
+
+#. translators: 1: font name, 2: where it is used, 3: what is missing, 4: what
+#. to do
+#: includes/class-nwp-pismo-fonts.php:212
+#, php-format
+msgid "Font %1$s%2$s: %3$s. These letters are shown in another font. %4$s"
+msgstr ""
+"Словни лик %1$s%2$s: %3$s. Та слова се приказују другим словним ликом. %4$s"
+
+#: includes/class-nwp-pismo-frontend.php:1444
+msgid "Switch script"
+msgstr "Промени писмо"
+
+#: includes/class-nwp-pismo-health.php:91
+msgid ""
+"Another plugin that transliterates the site or its permalinks is active. Two"
+" such plugins convert the same text twice, slow the site down and can break "
+"links. Please deactivate:"
+msgstr ""
+"Укључен је још један додатак који пресловљава сајт или његове адресе. Два "
+"таква додатка пресловљавају исти текст двапут, успоравају сајт и могу да "
+"покваре везе. Искључите:"
+
+#: includes/class-nwp-pismo-health.php:94
+#: includes/class-nwp-pismo-health.php:253
+msgid "Go to Plugins"
+msgstr "Иди на додатке"
+
+#: includes/class-nwp-pismo-health.php:139
+msgid "Cyrillic and Latin settings"
+msgstr "Подешавања: Ћирилица и латиница"
+
+#: includes/class-nwp-pismo-health.php:155
+msgid "The plugin has everything it needs"
+msgstr "Додатак има све што му треба"
+
+#: includes/class-nwp-pismo-health.php:155
+msgid "The plugin is missing something it needs"
+msgstr "Додатку нешто недостаје"
+
+#: includes/class-nwp-pismo-health.php:156
+msgid ""
+"The PHP mbstring extension and the Serbian and English dictionaries are "
+"available."
+msgstr "PHP екстензија mbstring и српски и енглески речник су доступни."
+
+#: includes/class-nwp-pismo-health.php:156
+msgid "Dictionary files are missing. Reinstall the plugin."
+msgstr "Недостају датотеке речника. Поново инсталирајте додатак."
+
+#: includes/class-nwp-pismo-health.php:156
+msgid "The PHP mbstring extension is missing. Ask your host to enable it."
+msgstr "Недостаје PHP екстензија mbstring. Замолите хостинг да је укључи."
+
+#: includes/class-nwp-pismo-health.php:171
+msgid "Two plugins transliterate the site"
+msgstr "Два додатка пресловљавају сајт"
+
+#: includes/class-nwp-pismo-health.php:171
+msgid "No other transliteration plugin is active"
+msgstr "Ниједан други додатак за пресловљавање није укључен"
+
+#: includes/class-nwp-pismo-health.php:172
+msgid "Deactivate:"
+msgstr "Искључите:"
+
+#: includes/class-nwp-pismo-health.php:172
+msgid "Only this plugin converts between Cyrillic and Latin."
+msgstr "Само овај додатак пресловљава између ћирилице и латинице."
+
+#: includes/class-nwp-pismo-health.php:226
+msgid ""
+"Each script has its own address, so cached pages are always in the right "
+"script."
+msgstr ""
+"Свако писмо има своју адресу, па су кеширане странице увек на правом писму."
+
+#. translators: %s: cache plugin names
+#: includes/class-nwp-pismo-health.php:229
+#, php-format
+msgid ""
+"In cookie mode both scripts share one address, and %s serves one cached copy"
+" of the page to everyone: visitors get the other script. Switch to the "
+"recommended \"separate addresses\" mode (/lat/), which works with every "
+"cache."
+msgstr ""
+"У режиму колачића оба писма деле једну адресу, а %s свима сервира једну "
+"кеширану копију странице: посетиоци добијају друго писмо. Пређите на "
+"препоручени режим „одвојене адресе“ (/lat/), који ради са сваким кешом."
+
+#: includes/class-nwp-pismo-health.php:231
+msgid ""
+"In cookie mode both scripts share one address; a page cache may show a "
+"visitor the wrong script unless it varies by the nwp_pismo cookie. The "
+"recommended \"separate addresses\" mode (/lat/) works with every cache."
+msgstr ""
+"У режиму колачића оба писма деле исту адресу; кеш страница може посетиоцу да"
+" прикаже погрешно писмо ако не разликује колачић nwp_pismo. Препоручени "
+"режим „посебне адресе“ (/lat/) ради са сваким кешом."
+
+#: includes/class-nwp-pismo-health.php:236
+msgid "Both scripts work with the page cache"
+msgstr "Оба писма раде са кешом страница"
+
+#: includes/class-nwp-pismo-health.php:236
+msgid "Cookie mode with a page cache"
+msgstr "Режим колачића са кешом страница"
+
+#: includes/class-nwp-pismo-health.php:251
+msgid ""
+"The plugin already shows the Serbian translation of WordPress, WooCommerce, "
+"themes and plugins in Latin (on the Latin version of the site and, if "
+"chosen, in the dashboard). Please deactivate \"Srpski prevod na latinici\" "
+"(srlatin), otherwise the Cyrillic version of the site also gets Latin texts."
+msgstr ""
+"Додатак већ приказује српски превод Вордпреса, WooCommerce-а, тема и "
+"додатака на латиници (на латиничној верзији сајта и, ако изаберете, у "
+"контролној табли). Искључите додатак „Српски превод на латиници“ (srlatin), "
+"у супротном и ћирилична верзија сајта добија латиничне текстове."
+
+#: includes/class-nwp-pismo-list-scan.php:140
+msgid "Times"
+msgstr "Пута"
+
+#: includes/class-nwp-pismo-list-scan.php:141
+msgid "Where"
+msgstr "Где"
+
+#: includes/class-nwp-pismo-list-scan.php:142
+msgid "In Cyrillic it is shown as"
+msgstr "На ћирилици се приказује као"
+
+#: includes/class-nwp-pismo-list-scan.php:167
+msgid "Unknown words (transliterated)"
+msgstr "Непознате речи (пресловљавају се)"
+
+#: includes/class-nwp-pismo-list-scan.php:168
+#: includes/class-nwp-pismo-list-words.php:149 assets/js/editor.js:450
+msgid "Stay in Latin"
+msgstr "Остају на латиници"
+
+#: includes/class-nwp-pismo-list-scan.php:169
+msgid "My decisions"
+msgstr "Моје одлуке"
+
+#: includes/class-nwp-pismo-list-scan.php:170
+msgid "Only new since the previous scan"
+msgstr "Само нове од претходне провере"
+
+#: includes/class-nwp-pismo-list-scan.php:195
+#: includes/class-nwp-pismo-list-scan.php:257 assets/js/editor.js:338
+msgid "Keep in Latin"
+msgstr "Остави на латиници"
+
+#: includes/class-nwp-pismo-list-scan.php:196
+#: includes/class-nwp-pismo-list-scan.php:260
+msgid "It is correct"
+msgstr "Исправно је"
+
+#: includes/class-nwp-pismo-list-scan.php:197
+#: includes/class-nwp-pismo-list-scan.php:262
+msgid "Reset"
+msgstr "Поништи"
+
+#. translators: %s: word
+#: includes/class-nwp-pismo-list-scan.php:212
+#: includes/class-nwp-pismo-list-words.php:200
+#, php-format
+msgid "Select %s"
+msgstr "Изабери %s"
+
+#: includes/class-nwp-pismo-list-scan.php:255
+msgid "Save as exception"
+msgstr "Сачувај као изузетак"
+
+#: includes/class-nwp-pismo-list-scan.php:264
+msgid "new"
+msgstr "ново"
+
+#: includes/class-nwp-pismo-list-scan.php:289
+msgid "(no title)"
+msgstr "(без наслова)"
+
+#: includes/class-nwp-pismo-list-scan.php:301
+msgid "checked: correct"
+msgstr "проверено: исправно"
+
+#: includes/class-nwp-pismo-list-scan.php:310
+msgid "The site has not been scanned yet. Click \"Scan the site\"."
+msgstr "Сајт још није проверен. Притисните „Претражи сајт“."
+
+#: includes/class-nwp-pismo-list-scan.php:312
+msgid "Nothing here."
+msgstr "Овде нема ничега."
+
+#: includes/class-nwp-pismo-list-words.php:51
+msgid "Exception"
+msgstr "Изузетак"
+
+#: includes/class-nwp-pismo-list-words.php:53
+msgid "Protected name"
+msgstr "Заштићен назив"
+
+#: includes/class-nwp-pismo-list-words.php:54
+msgid "Checked"
+msgstr "Проверено"
+
+#: includes/class-nwp-pismo-list-words.php:121
+msgid "Decision"
+msgstr "Одлука"
+
+#: includes/class-nwp-pismo-list-words.php:122
+msgid "On the site in Cyrillic"
+msgstr "На сајту ћирилицом"
+
+#: includes/class-nwp-pismo-list-words.php:147
+msgid "All"
+msgstr "Све"
+
+#: includes/class-nwp-pismo-list-words.php:148
+msgid "Exceptions"
+msgstr "Изузеци"
+
+#: includes/class-nwp-pismo-list-words.php:150
+msgid "Protected names"
+msgstr "Заштићени називи"
+
+#: includes/class-nwp-pismo-list-words.php:151
+msgid "Checked words"
+msgstr "Проверене речи"
+
+#: includes/class-nwp-pismo-list-words.php:176
+#: includes/class-nwp-pismo-list-words.php:231
+msgid "Delete"
+msgstr "Избриши"
+
+#: includes/class-nwp-pismo-list-words.php:230
+msgid "Edit"
+msgstr "Измени"
+
+#: includes/class-nwp-pismo-list-words.php:261
+msgid ""
+"No words yet. Words you add here or decide about in \"Check words\" are "
+"listed here."
+msgstr ""
+"Још нема речи. Овде су речи које додате или о којима одлучите у „Провера "
+"речи“."
+
+#: includes/class-nwp-pismo-media.php:415
+msgid "Both scripts (as it is)"
+msgstr "Оба писма (како јесте)"
+
+#: includes/class-nwp-pismo-media.php:416 includes/class-nwp-pismo-post.php:97
+msgid "Cyrillic version"
+msgstr "Ћирилична верзија"
+
+#: includes/class-nwp-pismo-media.php:417 includes/class-nwp-pismo-post.php:98
+msgid "Latin version"
+msgstr "Латинична верзија"
+
+#: includes/class-nwp-pismo-media.php:419
+msgid ""
+"The pair does not work until you choose the script of this item: \"Cyrillic "
+"version\" or \"Latin version\"."
+msgstr ""
+"Пар не ради док не изаберете писмо ове ставке: „Ћирилична верзија“ или "
+"„Латинична верзија“."
+
+#: includes/class-nwp-pismo-media.php:425
+msgid ""
+"Mark the version only for images that differ by script (a banner with text, "
+"a product image with a label). Images without a mark are shown everywhere."
+msgstr ""
+"Верзију означите само за слике које се разликују по писму (банер са текстом,"
+" слика производа са натписом). Слике без ознаке приказују се свуда."
+
+#: includes/class-nwp-pismo-media.php:426
+msgid ""
+"Mark the version only for files that differ by script (a price list or a "
+"catalogue in PDF). Links to the file and the embedded file are swapped on "
+"the other version of the site; files without a mark are the same everywhere."
+msgstr ""
+"Означите верзију само за датотеке које се разликују по писму (ценовник или "
+"каталог у PDF-у). Везе ка датотеци и уграђена датотека мењају се на другој "
+"верзији сајта; датотеке без ознаке су свуда исте."
+
+#: includes/class-nwp-pismo-media.php:439
+msgid "Choose image"
+msgstr "Изабери слику"
+
+#: includes/class-nwp-pismo-media.php:439
+msgid "Choose file"
+msgstr "Изабери датотеку"
+
+#: includes/class-nwp-pismo-media.php:440
+msgid "Remove"
+msgstr "Уклони"
+
+#: includes/class-nwp-pismo-media.php:443 assets/js/media.js:77
+msgid "Version for the other script"
+msgstr "Верзија за друго писмо"
+
+#: includes/class-nwp-pismo-media.php:447
+msgid ""
+"Shown instead of this image on the other version of the site. The pairing is"
+" saved on both images."
+msgstr ""
+"Приказује се уместо ове слике на другој верзији сајта. Упаривање се чува на "
+"обе слике."
+
+#: includes/class-nwp-pismo-media.php:448
+msgid ""
+"Linked and shown instead of this file on the other version of the site: a "
+"file of the same type. The pairing is saved on both files."
+msgstr ""
+"На другој верзији сајта повезује се и приказује уместо ове датотеке: "
+"датотека исте врсте. Пар се чува на обе датотеке."
+
+#: includes/class-nwp-pismo-media.php:455
+msgid "Show this image"
+msgstr "Прикажи ову слику"
+
+#: includes/class-nwp-pismo-media.php:456
+msgid "Hide this image"
+msgstr "Сакриј ову слику"
+
+#: includes/class-nwp-pismo-media.php:459
+msgid "On the other version without a pair"
+msgstr "На другој верзији без пара"
+
+#: includes/class-nwp-pismo-nav-menus.php:42
+#: includes/class-nwp-pismo-nav-menus.php:72
+#: includes/class-nwp-pismo-nav-menus.php:160
+msgid "Script switcher"
+msgstr "Прекидач писма"
+
+#: includes/class-nwp-pismo-nav-menus.php:43
+msgid "Switcher: link to the other script"
+msgstr "Прекидач: веза ка другом писму"
+
+#. translators: %s: label of the Cyrillic link, e.g. Ћирилица
+#: includes/class-nwp-pismo-nav-menus.php:48
+#, php-format
+msgid "Always Cyrillic: %s"
+msgstr "Увек ћирилица: %s"
+
+#. translators: %s: label of the Latin link, e.g. Latinica
+#: includes/class-nwp-pismo-nav-menus.php:53
+#, php-format
+msgid "Always Latin: %s"
+msgstr "Увек латиница: %s"
+
+#: includes/class-nwp-pismo-nav-menus.php:106
+msgid ""
+"Adds the script switcher to this menu. On the site the item links to the "
+"same page in the other script."
+msgstr ""
+"Додаје прекидач писма у овај изборник. На сајту ставка води на исту страницу"
+" на другом писму."
+
+#: includes/class-nwp-pismo-nav-menus.php:128
+msgid "Select All"
+msgstr "Изабери све"
+
+#: includes/class-nwp-pismo-nav-menus.php:131
+msgid "Add to Menu"
+msgstr "Додај у изборник"
+
+#: includes/class-nwp-pismo-post.php:94
+msgid "Meta description"
+msgstr "Мета опис"
+
+#: includes/class-nwp-pismo-post.php:101
+msgid "Do not transliterate this page"
+msgstr "Не пресловљавај ову страницу"
+
+#: includes/class-nwp-pismo-post.php:102
+msgid ""
+"The page is shown as written on both versions of the site (e.g. a page in "
+"another language, a legal text, a page with lots of code)."
+msgstr ""
+"Страница се приказује како је написана на обе верзије сајта (нпр. страница "
+"на другом језику, правни текст, страница са много кода)."
+
+#: includes/class-nwp-pismo-post.php:104
+msgid ""
+"Your own text instead of the automatic transliteration, for the version of "
+"the site in that script. Leave empty to keep the automatic text."
+msgstr ""
+"Сопствени текст уместо аутоматског пресловљавања, за верзију сајта у том "
+"писму. Оставите празно да задржите аутоматски текст."
+
+#: includes/class-nwp-pismo-post.php:119
+msgid ""
+"On that page the title replaces the automatic one (page title, heading, Open"
+" Graph); the excerpt only when the post has a hand-written excerpt; the meta"
+" description with Yoast SEO, Rank Math, SEOPress or AIOSEO."
+msgstr ""
+"На тој страници наслов замењује аутоматски (наслов странице, наслов, Open "
+"Graph); одломак само кад чланак има ручно написан одломак; мета опис уз "
+"Yoast SEO, Rank Math, SEOPress или AIOSEO."
+
+#: includes/class-nwp-pismo-scan.php:306
+msgid "Sorry, you are not allowed to edit this post."
+msgstr "Немате дозволу да мењате овај чланак."
+
+#: includes/class-nwp-pismo-scan.php:419
+msgid "Invalid word."
+msgstr "Неисправна реч."
+
+#: includes/class-nwp-pismo-widget.php:22
+msgid "Links for switching between Cyrillic and Latin."
+msgstr "Везе за пребацивање између ћирилице и латинице."
+
+#: includes/class-nwp-pismo-widget.php:56
+msgid "Title:"
+msgstr "Наслов:"
+
+#: includes/class-nwp-pismo-widget.php:60
+msgid "Style:"
+msgstr "Стил:"
+
+#: includes/load.php:14
+msgid ""
+"Nikolic Serbian Cyrillic and Latin requires the PHP mbstring extension. "
+"Please ask your host to enable it."
+msgstr ""
+"Nikolic Serbian Cyrillic and Latin захтева PHP екстензију mbstring. Замолите"
+" хостинг да је укључи."
+
+#: assets/js/block.js:68
+msgid ""
+"Accent color (active direction, focus). Empty = the theme's main color."
+msgstr "Боја нагласка (изабрани смер, фокус). Празно = главна боја теме."
+
+#: assets/js/dictionary.js:19
+msgid "Scanning…"
+msgstr "Претражујем…"
+
+#. translators: 1: posts scanned, 2: all posts
+#: assets/js/dictionary.js:45
+#, js-format
+msgid "Scanning… %1$d of %2$d"
+msgstr "Претражујем… %1$d од %2$d"
+
+#: assets/js/dictionary.js:49
+msgid "Saving…"
+msgstr "Чување…"
+
+#: assets/js/editor.js:154
+msgid "Nothing to transliterate."
+msgstr "Нема ничега за пресловљавање."
+
+#: assets/js/editor.js:185
+msgid "Transliterated to Latin. Use Undo to revert."
+msgstr "Пресловљено на латиницу. За повратак користите „Опозови“."
+
+#: assets/js/editor.js:185
+msgid "Transliterated to Cyrillic. Use Undo to revert."
+msgstr "Пресловљено на ћирилицу. За повратак користите „Опозови“."
+
+#: assets/js/editor.js:256
+msgid "Transliterate whole post to Cyrillic"
+msgstr "Преслови цео чланак на ћирилицу"
+
+#: assets/js/editor.js:262
+msgid "Transliterate whole post to Latin"
+msgstr "Преслови цео чланак на латиницу"
+
+#: assets/js/editor.js:333
+msgid "Undo decision"
+msgstr "Поништи одлуку"
+
+#: assets/js/editor.js:342
+msgid "Correct"
+msgstr "Исправи"
+
+#: assets/js/editor.js:348
+msgid "OK"
+msgstr "У реду"
+
+#: assets/js/editor.js:362
+msgid "Cyrillic form"
+msgstr "Ћирилични облик"
+
+#: assets/js/editor.js:366
+msgid "Save"
+msgstr "Сачувај"
+
+#: assets/js/editor.js:409
+msgid "Saved. The decision applies to the whole site."
+msgstr "Сачувано. Одлука важи за цео сајт."
+
+#: assets/js/editor.js:426
+msgid "This post is not in Serbian, so it is not transliterated."
+msgstr "Овај чланак није на српском, па се не пресловљава."
+
+#: assets/js/editor.js:439 assets/js/editor.js:492
+msgid "All words are fine."
+msgstr "Све речи су у реду."
+
+#: assets/js/editor.js:442
+msgid "Only an administrator can save decisions."
+msgstr "Само администратор може да сачува одлуке."
+
+#: assets/js/editor.js:445
+msgid "Check: unknown words"
+msgstr "Провери: непознате речи"
+
+#: assets/js/editor.js:446
+msgid ""
+"These words are not in the dictionary (names, typos, new words). This is how"
+" they will be written in Cyrillic."
+msgstr ""
+"Ових речи нема у речнику (имена, грешке у куцању, нове речи). Овако ће бити "
+"написане на ћирилици."
+
+#: assets/js/editor.js:451
+msgid ""
+"English and foreign words, brands and names stay in Latin on the Cyrillic "
+"version too."
+msgstr ""
+"Енглеске и стране речи, брендови и имена остају на латиници и на ћириличној "
+"верзији."
+
+#: assets/js/editor.js:455
+msgid "Your decisions"
+msgstr "Ваше одлуке"
+
+#: assets/js/editor.js:462
+msgid ""
+"Words in this post that the plugin is not sure about. Decisions apply to the"
+" whole site."
+msgstr ""
+"Речи у овом чланку у које додатак није сигуран. Одлуке важе за цео сајт."
+
+#: assets/js/editor.js:463
+msgid "Check again"
+msgstr "Провери поново"
+
+#: assets/js/editor.js:495
+msgid "1 word is not in the dictionary."
+msgstr "Једне речи нема у речнику."
+
+#: assets/js/editor.js:495
+msgid "Words not in the dictionary:"
+msgstr "Речи којих нема у речнику:"
+
+#: assets/js/fonts.js:14
+msgid "Headings"
+msgstr "Наслови"
+
+#: assets/js/fonts.js:15
+msgid "Menu"
+msgstr "Изборник"
+
+#: assets/js/fonts.js:16
+msgid "Buttons"
+msgstr "Дугмад"
+
+#: assets/js/fonts.js:124
+msgid "Loading the site…"
+msgstr "Учитавам сајт…"
+
+#: assets/js/fonts.js:128
+msgid "The site could not be opened for checking."
+msgstr "Сајт није могао да се отвори за проверу."
+
+#: assets/js/fonts.js:149
+msgid ""
+"The theme uses the system fonts of the device: they support both scripts."
+msgstr ""
+"Тема користи системске словне ликове уређаја: они подржавају оба писма."
+
+#: assets/js/fonts.js:174
+msgid "Some fonts are missing letters."
+msgstr "Неким словним ликовима недостају слова."
+
+#: assets/js/fonts.js:176
+msgid ""
+"Some fonts could not be checked because they are not loaded on the home "
+"page."
+msgstr ""
+"Неки словни ликови нису могли да се провере јер нису учитани на почетној "
+"страници."
+
+#: assets/js/fonts.js:178
+msgid "All fonts support both scripts."
+msgstr "Сви словни ликови подржавају оба писма."
+
+#: assets/js/media.js:78
+msgid "Use this image"
+msgstr "Употреби ову слику"
+
+#: assets/js/media.js:78
+msgid "Use this file"
+msgstr "Користи ову датотеку"
+
+#: assets/js/tools.js:70
+msgid ""
+"This changes content in the database. Continue? (A backup copy of each post "
+"is kept.)"
+msgstr ""
+"Ово мења садржај у бази. Наставити? (Резервна копија сваког чланка се чува.)"
+
+#: assets/js/tools.js:80
+msgid "Working…"
+msgstr "Радим…"
+
+#. translators: 1: posts done, 2: all posts
+#: assets/js/tools.js:111
+#, js-format
+msgid "Processed %1$d of %2$d…"
+msgstr "Обрађено %1$d од %2$d…"
+
+#. translators: %d: number of posts
+#: assets/js/tools.js:118
+#, js-format
+msgid "Posts with a saved previous version: %d"
+msgstr "Чланака са сачуваном претходном верзијом: %d"
+
+#. translators: %d: number of posts
+#: assets/js/tools.js:119
+#, js-format
+msgid "Done. Restored: %d"
+msgstr "Готово. Враћено: %d"
+
+#. translators: 1: posts checked, 2: posts that would change
+#: assets/js/tools.js:122
+#, js-format
+msgid "Checked %1$d, would change: %2$d"
+msgstr "Проверено %1$d, биће промењено: %2$d"
+
+#. translators: 1: posts checked, 2: posts changed
+#: assets/js/tools.js:123
+#, js-format
+msgid "Done. Checked %1$d, changed: %2$d"
+msgstr "Готово. Проверено %1$d, промењено: %2$d"
+
+#. translators: %s: titles of posts
+#: assets/js/tools.js:126
+#, js-format
+msgid "Skipped because someone is editing them: %s. Run it again later."
+msgstr "Прескочено јер их неко уређује: %s. Покрените поново касније."
+
+#: assets/js/tools.js:182
+msgid "Imported. Reloading…"
+msgstr "Увезено. Поново учитавам…"
+
+#: blocks/konvertor/block.json
+msgctxt "block title"
+msgid "Cyrillic ↔ Latin converter"
+msgstr "Конвертор ћирилица ↔ латиница"
+
+#: blocks/konvertor/block.json
+msgctxt "block description"
+msgid "A converter where visitors paste text and get it in the other script."
+msgstr "Конвертор у који посетиоци налепе текст и добију га на другом писму."
+
+#: blocks/konvertor/block.json
+msgctxt "block keyword"
+msgid "konvertor"
+msgstr "конвертор"
+
+#: blocks/konvertor/block.json
+msgctxt "block keyword"
+msgid "preslovljavanje"
+msgstr "пресловљавање"
+
+#: blocks/konvertor/block.json
+msgctxt "block keyword"
+msgid "cirilica"
+msgstr "ћирилица"
+
+#: blocks/konvertor/block.json
+msgctxt "block keyword"
+msgid "latinica"
+msgstr "латиница"
+
+#: blocks/konvertor/block.json
+msgctxt "block keyword"
+msgid "конвертор"
+msgstr "конвертор"
+
+#: blocks/konvertor/block.json
+msgctxt "block keyword"
+msgid "converter"
+msgstr "конвертор"
+
+#: blocks/prekidac/block.json
+msgctxt "block title"
+msgid "Script switcher"
+msgstr "Прекидач писма"
+
+#: blocks/prekidac/block.json
+msgctxt "block description"
+msgid "Switch between Cyrillic and Latin."
+msgstr "Пребацивање између ћирилице и латинице."
+
+#: blocks/prekidac/block.json
+msgctxt "block keyword"
+msgid "pismo"
+msgstr "писмо"
+
+#: blocks/prekidac/block.json
+msgctxt "block keyword"
+msgid "ћирилица"
+msgstr "ћирилица"
+
+#: blocks/prekidac/block.json
+msgctxt "block keyword"
+msgid "script"
+msgstr "писмо"
+
+#: blocks/prekidac/block.json
+msgctxt "block keyword"
+msgid "language"
+msgstr "језик"

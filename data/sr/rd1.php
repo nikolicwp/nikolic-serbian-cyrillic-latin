@@ -1,0 +1,34 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+rđa
+rđala
+rđali
+rđama
+rđanja
+rđav
+rđava
+rđave
+rđavi
+rđavih
+rđavije
+rđavim
+rđavima
+rđavo
+rđavog
+rđavoga
+rđavoj
+rđavom
+rđavome
+rđavost
+rđavosti
+rđavostima
+rđavošću
+rđavu
+rđavština
+rđe
+rđi
+rđo
+rđom
+rđu
+';

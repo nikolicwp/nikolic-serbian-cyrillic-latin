@@ -1,0 +1,32 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+kraken
+krakow
+kratom
+krauss
+kravitz
+krazy
+krebs
+kree
+kremlin
+krieger
+krill
+krishna
+krispy
+kristen
+kristy
+kroger
+kroll
+krone
+kronor
+kroos
+krueger
+kruger
+krugman
+kruse
+krusty
+krypton
+kryptonite
+krystal
+';

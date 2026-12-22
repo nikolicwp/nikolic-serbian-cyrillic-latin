@@ -1,0 +1,37 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+rj
+rja
+rje
+rječica
+rječicama
+rječici
+rječicu
+rječiti
+rječito
+rječnici
+rječnicima
+rječnik
+rječnika
+rječnike
+rječnikom
+rječniku
+rješava
+rješavaju
+rješavala
+rješavale
+rješavalo
+rješavamo
+rješavanja
+rješavanje
+rješavanjem
+rješavanju
+rješavao
+rješavati
+rješenja
+rješenje
+rješenjem
+rješenjima
+rješenju
+';

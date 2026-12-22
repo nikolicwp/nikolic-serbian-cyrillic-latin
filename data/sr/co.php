@@ -1,0 +1,30 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+co
+coca
+cogito
+cojl
+cokić
+cokićevoj
+cokiću
+coknu
+coktanja
+cokula
+cokulama
+cokule
+cokulom
+cokće
+col
+cola
+cole
+coli
+colić
+colove
+com
+con
+conić
+cotav
+covek
+coveka
+';

@@ -1,0 +1,31 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+žleb
+žleba
+žlebili
+žlebljene
+žlebom
+žlebova
+žlebovi
+žlebovima
+žlezda
+žlezdama
+žlezdana
+žlezdani
+žlezde
+žlezdi
+žlezdicama
+žlezdom
+žlezdu
+žlica
+žlice
+žlicu
+žlijezda
+žlijezde
+žličara
+žličica
+žljebom
+žljebove
+žljebovi
+';

@@ -1,0 +1,35 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+žban
+žbanovi
+žbica
+žbicu
+žbir
+žbira
+žbiri
+žbirima
+žbuka
+žbukati
+žbuke
+žbun
+žbuna
+žbunast
+žbunasta
+žbunaste
+žbunastih
+žbunastim
+žbune
+žbunić
+žbunića
+žbunići
+žbunja
+žbunje
+žbunjem
+žbunju
+žbunom
+žbunova
+žbunovi
+žbunovima
+žbunu
+';

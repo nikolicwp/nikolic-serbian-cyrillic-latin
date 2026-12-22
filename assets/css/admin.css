@@ -1,0 +1,11 @@
+/* The plugin: administration. WordPress gives the look and the layout (form-table, list
+   tables, notices, tabs, the two columns of the Dictionary); this file only keeps a few spaces. */
+.nwp-pismo-wrap .nav-tab-wrapper { margin-bottom: 16px; }
+/* A description belongs to the choice above it: room before the next choice. */
+.nwp-pismo-wrap .form-table td p.description:not(:last-child) { margin-bottom: 12px; }
+.nwp-pismo-wrap input[type=file] { max-width: 100%; }
+@media (max-width: 782px) {
+	.nwp-pismo-wrap .subsubsub li { white-space: normal; }
+	.nwp-pismo-wrap .nwp-pismo-fonts,
+	.nwp-pismo-wrap .nwp-pismo-bases { display: block; overflow-x: auto; }
+}

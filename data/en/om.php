@@ -1,0 +1,37 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+omb
+ombre
+ombudsman
+ombudsmen
+omegas
+omelet
+omelets
+omelette
+omelettes
+omen
+omens
+omfg
+omg
+ominous
+ominously
+omission
+omissions
+omit
+omits
+omitted
+omitting
+omni
+omnibuses
+omnipotence
+omnipotent
+omnipresence
+omnipresent
+omniscience
+omniscient
+omnium
+omnivore
+omnivores
+omnivorous
+';

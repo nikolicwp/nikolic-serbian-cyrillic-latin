@@ -1,0 +1,36 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+odd
+oddball
+oddballs
+odder
+oddest
+oddities
+oddity
+oddly
+oddness
+odds
+odell
+odes
+odessa
+odette
+odious
+odiously
+odis
+odisha
+odium
+odometer
+odometers
+odor
+odoriferous
+odorless
+odorous
+odors
+odour
+odourless
+odours
+odysseus
+odyssey
+odysseys
+';

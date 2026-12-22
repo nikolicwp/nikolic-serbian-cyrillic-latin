@@ -1,0 +1,33 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+pj
+pjacetu
+pjaci
+pjacola
+pjacole
+pjanić
+pjanoj
+pjanom
+pjanović
+pjanovića
+pjanovićem
+pjanoviću
+pjastera
+pjer
+pjera
+pjerluiđi
+pjero
+pjerom
+pjeru
+pjesma
+pjesme
+pjesmu
+pjevati
+pjongjang
+pjongjanga
+pjongjangu
+pjotr
+pjotra
+pjp
+';

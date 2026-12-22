@@ -1,0 +1,33 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return array(
+'dlaka'=>'29',
+'dlakast'=>'748',
+'dlakav'=>'749,989,991',
+'dlakavica'=>'25,1215',
+'dlakaviti'=>'1345',
+'dlakavljenje'=>'6',
+'dlakavost'=>'9',
+'dlakić'=>'437,1291',
+'dlan'=>'95',
+'dlanast'=>'748',
+'dlanić'=>'35',
+'dlačetina'=>'4',
+'dlačica'=>'25',
+'dlačić'=>'437,1291',
+'dlačji'=>'750',
+'dlačni'=>'746',
+'dlačurina'=>'4',
+'dletance'=>'169',
+'dletar'=>'11,1217',
+'dletast'=>'748',
+'dleto'=>'30',
+'dletovanje'=>'6',
+'dletovati'=>'1334',
+'dlijeto'=>'30',
+'dljetance'=>'169',
+'dljetar'=>'11,1217',
+'dljetast'=>'748',
+'dljin'=>'7,549,797,1057',
+'dlugoš'=>'70,1237'
+);

@@ -1,0 +1,37 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+bde
+bdejahu
+bdejaše
+bdela
+bdeli
+bdelo
+bdenija
+bdenije
+bdeniju
+bdenja
+bdenje
+bdenjem
+bdenjima
+bdenju
+bdeo
+bdeti
+bdeći
+bdi
+bdije
+bdijem
+bdijemo
+bdijenja
+bdijenjem
+bdijete
+bdiju
+bdijuće
+bdijući
+bdim
+bdimo
+bdio
+bdite
+bdiš
+bdjenja
+';

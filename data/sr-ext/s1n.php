@@ -1,0 +1,31 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return array(
+'šnajder'=>'10,1216',
+'šnajderaj'=>'38',
+'šnajderica'=>'25,1227',
+'šnajderka'=>'4,1215',
+'šnajderski'=>'745',
+'šnajer'=>'10,1216',
+'šnala'=>'1',
+'šnalica'=>'25',
+'šnaps'=>'174',
+'šnaucer'=>'10,1216',
+'šnaucerka'=>'4,1215',
+'šne'=>'59',
+'šnenokle'=>'47',
+'šnicla'=>'1',
+'šnir'=>'165',
+'šniran'=>'747',
+'šniranje'=>'6',
+'šnirati'=>'1336',
+'šnit'=>'',
+'šnita'=>'1',
+'šnjegota'=>'1,1236',
+'šnjegotina'=>'550,798,1060',
+'šnjofanjac'=>'21',
+'šnjofati'=>'1336',
+'šnjur'=>'165',
+'šnuftikla'=>'1',
+'šnur'=>'165'
+);

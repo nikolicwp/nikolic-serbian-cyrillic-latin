@@ -1,0 +1,31 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+šraf
+šrafa
+šrafciger
+šrafcigera
+šrafiran
+šrafiranja
+šrafiranje
+šrafova
+šrafovi
+šrafčić
+šrafčićima
+šrapnel
+šrapnela
+šrapneli
+šrapnelima
+šreder
+šredera
+šrederom
+šrederov
+šrederova
+šrederove
+šrederovog
+šrederovoj
+šrederovom
+šrederu
+šredinger
+šrif
+';

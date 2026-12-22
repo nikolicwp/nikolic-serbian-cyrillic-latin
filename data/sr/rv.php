@@ -1,0 +1,33 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+rv
+rvala
+rvali
+rvanja
+rvanje
+rvanju
+rvao
+rvati
+rvač
+rvača
+rvače
+rvači
+rvačica
+rvačima
+rvačka
+rvačke
+rvački
+rvačkim
+rvačkog
+rvačkom
+rvaše
+rve
+rvem
+rvemo
+rvi
+rvite
+rvović
+rvu
+rvući
+';

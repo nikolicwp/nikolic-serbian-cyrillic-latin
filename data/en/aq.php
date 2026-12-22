@@ -1,0 +1,32 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+aqsa
+aqua
+aquaculture
+aquaman
+aquamarine
+aquamarines
+aquanaut
+aquanauts
+aquaplane
+aquaplaned
+aquaplanes
+aquaplaning
+aquarium
+aquariums
+aquarius
+aquas
+aquatic
+aquatics
+aquavit
+aqueduct
+aqueducts
+aqueous
+aquifer
+aquifers
+aquila
+aquiline
+aquinas
+aquino
+';

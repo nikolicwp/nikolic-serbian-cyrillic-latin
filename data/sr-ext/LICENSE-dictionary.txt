@@ -1,0 +1,24 @@
+Extended Serbian dictionary (data/sr-ext): word stems and endings converted from the
+LibreOffice Serbian (Latin) spelling dictionary by Milutin Smiljanić,
+https://github.com/LibreOffice/dictionaries/tree/master/sr
+Used under the GNU GPL version 3 or later (one of the three licenses offered below).
+
+
+LibreOffice Spelling and Hyphenation
+extension package for Serbian (Cyrillic and Latin)
+
+This extension package includes the Hunspell dictionary and Hyphen hyphenation
+patterns for the Serbian language adapted for usage in LibreOffice.
+
+Serbian spelling dictionary is developed by Milutin Smiljanic <msmiljanic.gm@gmail.com>
+and is released under GNU LGPL version 3 or later / MPL version 2 or later / GNU GPL 
+version 3 or later, giving you the choice of one of the three sets of free software 
+licensing terms.
+
+Serbian hyphenation patterns are derived from the official TeX patterns for 
+Serbocroatian language (Cyrillic and Latin) created by Dejan Muhamedagić, 
+version 2.02 from 22 June 2008 adopted for usage with Hyphen hyphenation
+library and released under GNU LGPL version 2.1 or later.
+
+names-common.php: Serbian first names and surnames from the "Srpska imena" and "Srpska prezimena" lists
+by Fondacija Glasnik (https://github.com/fondacija-glasnik), MIT licence. Also merged into names.php.

@@ -1,0 +1,30 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+oće
+oćelavi
+oćelavio
+oćeš
+oći
+oćigledno
+oćijai
+oćima
+oćoravim
+oćtro
+oćtru
+oću
+oćuta
+oćutah
+oćutala
+oćutali
+oćutao
+oćutasmo
+oćutati
+oćutavši
+oćuteh
+oćuti
+oćutim
+oćutimo
+oćutite
+oćutiš
+';

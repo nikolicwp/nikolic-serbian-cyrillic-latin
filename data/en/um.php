@@ -1,0 +1,32 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+umar
+umass
+umbel
+umbels
+umber
+umbilical
+umbilici
+umbilicus
+umbrage
+umbrella
+umbrellas
+umiak
+umiaks
+uml
+umlaut
+umlauts
+umm
+ummm
+ump
+umped
+umping
+umpire
+umpired
+umpires
+umpiring
+umps
+umpteen
+umpteenth
+';

@@ -1,0 +1,35 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+oaf
+oafish
+oafs
+oahu
+oaken
+oakes
+oakland
+oakley
+oaks
+oakum
+oakville
+oakwood
+oar
+oared
+oaring
+oarlock
+oarlocks
+oars
+oarsman
+oarsmen
+oas
+oases
+oasis
+oat
+oaten
+oates
+oath
+oaths
+oatmeal
+oats
+oaxaca
+';

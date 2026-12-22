@@ -1,0 +1,37 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+žoao
+žoel
+žohar
+žohara
+žoldak
+žoldaku
+žoli
+žolt
+žong
+žongler
+žongleri
+žonglerima
+žonglerske
+žonglerski
+žonglerstvo
+žonglira
+žongliranja
+žongliranje
+žonglirati
+žongliraš
+žorda
+žoris
+žorž
+žorža
+žospen
+žospena
+žospenom
+žovijalan
+žoze
+žozea
+žozef
+žozefa
+žozi
+';

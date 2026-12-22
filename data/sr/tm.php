@@ -1,0 +1,31 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+return '
+tma
+tmaste
+tmasti
+tmastih
+tmastim
+tmasto
+tmastom
+tmice
+tmina
+tminama
+tmine
+tmini
+tminom
+tminu
+tmuli
+tmuran
+tmurna
+tmurne
+tmurni
+tmurnim
+tmurno
+tmurnog
+tmurnoj
+tmurnom
+tmuše
+tmuši
+tmušić
+';
